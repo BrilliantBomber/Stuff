@@ -161,6 +161,8 @@
     "688C10D94213786DF5B0D3B3D65BBA53": "FactCategoryText",
     "7BC1EF91495CE30F0A41BEA8E4D553CC": "機能例",
     "7DB4F10642BF6FC257A4A4BD4EF9D8F3": "Features Expo",
+    "84598A60482F7CC78BAEF4A7D43C25E8": "Feminine Large",
+    "84A981E44FAC502D6572E2A70634F7E6": "Feminine Medium",
     "B56407B344E6FFF2B183B493B47CB3E8": "フィールドの説明",
     "0E7DBB00444BE8CF8447C89E2B31929C": "全ての重複オブジェクトを見つける",
     "B8BB72764E9B15C054EA159233AD17C5": "オーバーラップを検出",
@@ -235,6 +237,8 @@
     "C9B487044608C555E2AFDB8115B8AF34": "ライトセーバーとフォースの力",
     "44879C174A60DB82AB62E8952784D36F": "ロードしています",
     "088881234BA876AB783D76A1B1E9F40A": "マイル/時",
+    "7818FE4C4D5B74AA009D32B2CCF219EE": "Masculine Large",
+    "6070B66646D0E33B000ADF8D68660D96": "Masculine Medium",
     "2AFA52E741175B7C1B7B4A89CD54CF31": "レベル内に配置された複数のポイントをプレイヤーが移動するのにかかる合計時間を計測する これらのアセットはゲーム内には表示されず、プロジェクトにも保存されません",
     "09464B1745644521BEA7018B162E626B": "メッシュには{1}個の頂点があります ",
     "0257F1DC499DDF88A7C1B78F1A108AC3": "メッシュ{0}はすでに散乱させるオブジェクトリストにあります。",
@@ -674,12 +678,23 @@
     "HiddenPlayerAnonymousNameFormat": "匿名[{0}]",
     "UnknownNPCName": "不明"
   },
+  "AthenaBattlePassOfferPriceRow": {
+    "InvalidCurrencyItemTemplate": "CurrencyItemTemplate is invalid. Please update to point at a valid item definition",
+    "InvalidCurrencyItemTemplateObject": "Unable to find object for CurrencyItemTemplate {0}. Please update to point at a valid item definition"
+  },
+  "AthenaSeasonItemDefinition": {
+    "ValidationFirstWinRewardDesc": "Season {0} SeasonFirstWinRewards index [{1}]",
+    "InvalidReleaseVersion": "UAthenaSeasonItemDefition is deprecated in release {0}. Please use USeasonPassItemDefinition."
+  },
+  "AthenaSeasonItemEntry": {
+    "PreviewData": "PreviewData at index {0}",
+    "MissingRewards": "Reward entry does not grant any rewards."
+  },
+  "AthenaSeasonalDecorEvent": {
+    "MissingPlaylistContextTagQuery": "{0} requires a PlaylistContextTagQuery. Set it to the playlist context tags of the product this event is for (e.g. Athena.Playlist.Core for Battle Royale)."
+  },
   "AuroraCore": {
     "ShowOffersDialogFallbackTitle": "オファーを閲覧"
-  },
-  "AuthoredNamePropertyAccess": {
-    "SetProperty": "セットプロパティ",
-    "SetReference": "参照を設定"
   },
   "BuildingActorEditorSettings": {
     "Material0OverrideWarningMessage": "マテリアル {0} を {1} に割り当てます。パフォーマンスに影響を及ぼす可能性があります。TextureData プロパティを使用するとパフォーマンスが向上します",
@@ -704,6 +719,9 @@
   "CameraModifierPicker": {
     "CameraModifierContext": "カメラモディファイア"
   },
+  "CanvasValkyrie": {
+    "IslandStorage": "Artifacts are stored with this island."
+  },
   "CatalogFulfillment": {
     "DualRecipientInvalidGrant": "DualRecipientGiftFulfillment {0} には、アセットに解決できないアイテム付与 {1} が含まれます",
     "DualRecipientMultiStackItem": "DualRecipientGiftFulfillment {0} には、非シングルトン アイテム {1} (MaxNumStacks={2}) が含まれます サポートされているシングルトン アイテムのみです",
@@ -721,9 +739,10 @@
     "MultipleSeasonMetaInfo": "{0} {1}に 1 つ以上の{2}がリストされています。この履行では対象キーに 1 メタフィールドだけを定義する必要があります"
   },
   "CharacterModifier_CosmeticSpawn": {
+    "UnknownCharacterCosmeticAssetIdDataRegistry": "Character Cosmetic Asset ID data registry '{0}' was not found in the Spawn Modifier!",
     "CharacterCosmeticLabel": "CharacterCosmetic",
     "MissingCharacterBlueprintDefinition": "スポーン モディファイアにキャラクター ブループリントがありません",
-    "MissingCharacterCosmeticAssetIdDataTable": "スポーン モディファイアにキャラクター コスメティック アセット ID データ テーブルが存在しないか、見つかりません",
+    "MissingCharacterCosmeticAssetIdDataTable": "Missing or not found Character Cosmetic Asset ID data table or data registry in the Spawn Modifier!",
     "MissingCharacterCosmeticDefinition": "スポーン モディファイアにキャラクタービジュアル定義が存在しないか、見つかりません",
     "MissingCompanionCosmeticDefinition": "スポーンモディファイアーにコンパニオンビジュアル定義が存在しないか見つかりません。",
     "SidekickCosmeticLabel": "SidekickCosmetic",
@@ -802,6 +821,7 @@
     "FortniteEditorCommands": "フォートナイトエディタ",
     "SpatialMetricsGridCommands": "グリッド",
     "SpatialMetricsHistogramCommands": "ヒストグラム",
+    "SelectorFileEditorTree": "Selector File Editor Tree",
     "SpatialMetricsViewerCommands": "空間メトリクスビューア",
     "MemoryCalculationCommands": "UEFN メモリ計算",
     "ValkyrieEditor": "Valkyrieエディタ"
@@ -871,6 +891,29 @@
     "EditView_AttachedActorsButton": "アタッチされたアクタを更新します",
     "CoopNotesImageWidget_UploadFailed": "アップロードできませんでした"
   },
+  "CosmeticModuleValueCustomization": {
+    "ChooseToolTip": "Choose one a Verse module defines.",
+    "MultipleValues": "Multiple Values",
+    "NoModuleValuesToolTip": "No Verse module defines an instance of this type.",
+    "NoValue": "None",
+    "NoModuleValues": "None defined",
+    "NotModuleValueToolTip": "This was created in the editor, so it matches nothing: choose one a Verse module defines.",
+    "NotModuleValue": "{0} (not defined in Verse)"
+  },
+  "CosmeticModuleValueMapCustomization": {
+    "AddEntryTransaction": "Add Map Entry",
+    "AddToolTip": "Adds an entry keyed by the first one a Verse module defines that has no entry yet",
+    "NothingToAddToolTip": "Every {0} a Verse module defines already has an entry",
+    "EmptyToolTip": "Removes all entries",
+    "MultipleMapsToolTip": "Select one object to add an entry",
+    "CategoryRestriction": "This category does not take this cosmetic"
+  },
+  "CosmeticVariant": {
+    "CosmeticVariant_NoValidImmutables": "Variant {0} [{1}] can not provide valid immutable variants. Check number of variant options and make sure that the variant doesn't provide a infinite range of variants to select",
+    "CosmeticVariant_FloatSliderForbidden": "Variant {0} [{1}] entry {2} uses FloatSlider tag ({3}) but is not a UFortCosmeticFloatSliderVariant type. Only UFortCosmeticFloatSliderVariant types can use FloatSlider tags. Please choose a different tag.",
+    "CosmeticVariant_NumericTagForbidden": "Variant {0} [{1}] entry {2} uses Numeric tag ({3}) but is not a UFortCosmeticNumericalVariant type. Only UFortCosmeticNumericalVariant types can use Numeric tags. Please choose a different tag.",
+    "CosmeticVariant_DeprecatedField": "Variant {0} is using the deprecated field MaterialToAlter (Owner:{1})"
+  },
   "CreateQuestAssetScreen": {
     "FolderComboToolTipText": "コンテンツ ディレクトリを選択します",
     "CloseWindow": "閉じる",
@@ -879,6 +922,11 @@
     "CreateQuestAssetNameTooltip": "クエスト名を入力",
     "CreateQuestName": "クエスト名",
     "CreateQuestPath": "クエストパス"
+  },
+  "CreativeDeviceEditorOperations": {
+    "AddEventBinding": "Add Device Event Binding",
+    "RemoveEventBinding": "Remove Device Event Binding",
+    "SetClassicDeviceOption": "Set Device Option"
   },
   "CustomMatchmakingOptions": {
     "CopyJsonOutput": "JSONをクリップボードにコピー",
@@ -989,11 +1037,16 @@
     "Unallowed": "許可されていません"
   },
   "DynamicUIInspector": {
+    "OpenReferencedAsset": "Click to open asset",
+    "SourceContextAsset": "Click to open asset",
     "DebugDisplayMode": "デバッグ表示モード",
     "ErrorNeedSlateDebugging": "エラー: このツールは WITH_DYNAMIC_UI_INSPECTOR が有効な場合にのみ動作します",
     "ForceRefresh": "強制更新",
+    "SourceGCed": "Garbage Collected",
+    "SourceNone": "None",
     "PickWidgetUnderMouse": "ウィジェットを選択",
     "PickingWidgetUnderMouse": "ウィジェットを選択しています...",
+    "SceneContextColumn": "Scene Context",
     "ShowConstraints": "コンストレイントを表示",
     "ShowFullscreenWidgets": "全画面ウィジェットを表示",
     "ShowInvalidConstraints": "無効なコンストレイントを表示",
@@ -1032,14 +1085,6 @@
     "CanCreateActorFrom.Error.NoStaticMesh": "有効なスタティックメッシュを指定しなくてはいけません。",
     "PlaceObjects": "オブジェクトを配置",
     "CanCreateActorFrom.Error.NoVersePath": "このファクトリには Verse パスが設定されておらず、アクタをスポーンできません"
-  },
-  "EntityToolset": {
-    "AddComponent": "コンポーネントを追加",
-    "CreateEntity": "エンティティを作成",
-    "DeleteEntity": "エンティティを削除",
-    "RemoveComponent": "コンポーネントを削除",
-    "ReparentEntity": "エンティティの再ペアレント化",
-    "SetEntityTransform": "エンティティトランスフォームを設定"
   },
   "ExcelImportUtilCustomization": {
     "ImagePickerDialogTitle": "Excelファイルを選択",
@@ -1090,6 +1135,16 @@
     "Title": "一時停止中",
     "Message": "プロセスは一時停止中です"
   },
+  "FCosmeticCustomizationInfoCustomization": {
+    "MultipleValues": "Multiple Values",
+    "NoChannel": "None",
+    "NoVariant": "None",
+    "SetVariantTransaction": "Set Variant",
+    "SetVariantChannelTransaction": "Set Variant Channel",
+    "ChannelTextFormat": "{0} ({1})",
+    "VariantTextFormat": "{0} ({1})",
+    "HeaderFormat": "{0} : {1}"
+  },
   "FDynamicUIEditorToolkit": {
     "FDynamicUIEditorToolkit_ToolTipText_NoScene": "動的な UI シーンの変更に使用するエディタです",
     "FDynamicUIEditorToolkit_ToolTipText": "シーン:{0}"
@@ -1111,6 +1166,46 @@
     "HostUITitle": "ホストUI",
     "InvalidSequenceDuration": "ウィジェットは UCommonActivatableWidget から継承する必要があります",
     "WidgetSectionTitle": "ウィジェット"
+  },
+  "FFortItemComponentData_AdditionalAssetsToLoad": {
+    "AdditionalAssetsToLoadValidation": "Fortnite Item Additional Assets To Load '{0}' invalid"
+  },
+  "FFortItemComponentData_AdditionalEditorReferences": {
+    "AdditionalHardReferenceMissing": "Fortnite Item Additional Item References: Hard Reference '{0}' invalid",
+    "AdditionalSoftReferenceMissing": "Fortnite Item Additional Item References: Soft Reference '{0}' invalid"
+  },
+  "FFortItemComponentData_AdditionalNonPrimaryAssetsToLoad": {
+    "AdditionalNonPrimaryAssetsToLoadValidation_Client": "Fortnite Item Additional Non-Primary Assets To Load '{0}' invalid, null entry detected in Additional Client Assets",
+    "AdditionalNonPrimaryAssetsToLoadValidation_Global": "Fortnite Item Additional Non-Primary Assets To Load '{0}' invalid, null entry detected in Additional Global Assets",
+    "AdditionalNonPrimaryAssetsToLoadValidation_Server": "Fortnite Item Additional Non-Primary Assets To Load '{0}' invalid, null entry detected in Additional Server Assets"
+  },
+  "FFortItemComponentData_EmoteInteractText": {
+    "InteractTextValidation": "Fortnite Interact Text name data '{0}' doesn't have a valid string"
+  },
+  "FFortItemComponentData_GeneratedSearchTagsIndexes": {
+    "SearchTagsDataAsset": "Reference to SearchTagsDataAsset is not valid.",
+    "GeneratedTagsIndexes": "Reference {0} did not refer to any localized text. See GameDataCosmetics::GeneratedSearchTagData"
+  },
+  "FFortItemComponentData_ItemLinking": {
+    "ItemLinkingValidation": "Fortnite Item Linking '{0}' invalid"
+  },
+  "FFortItemComponentData_MagpieEntitlementFallbackRewards": {
+    "InvalidFallbackReward": "Encountered a fallback reward at index %d that could not be loaded. Please either remove or update the reward.",
+    "InvalidFallbackRewardQuantity": "Encountered a fallback reward at index %d with an invalid quantity. Please update to be > 0."
+  },
+  "FFortItemComponentData_MaterialIcon": {
+    "MaterialIconValidation": "Fortnite material icon item data '{0}' doesn't have a valid MaterialIcon"
+  },
+  "FFortItemComponentData_MaxNumStacks": {
+    "InvalidNumStacks": "Base Item Definition Data '{0}' should not have negative a MaxNumStack! For unlimited num stacks, remove this component and the SingleStack trait.",
+    "SingleStack": "Base Item Definition Data '{0}' should not have the SingleStack trait on it if overriding num stacks with this component!"
+  },
+  "FFortItemComponentData_PlaceholderReward": {
+    "NotExportedToMcp": "Placeholder Reward item data is only supported on persistent account items that are exported to MCP. Please remove it from this item."
+  },
+  "FFortItemComponentData_Rarity": {
+    "RarityValidation_InvalidRarity": "Fortnite rarity data '{0}' doesn't have a valid rarity",
+    "RarityValidation_InvalidDefaultRarity": "Fortnite rarity item data '{0}' is set to the default value (Uncommon). Item data is unnecessary if it uses the default. Please remove the item data in this case, to use the default Uncommon rarity."
   },
   "FFortModularGatesCustomization": {
     "ModularGateEditor_EditValue": "{0} を編集",
@@ -1174,6 +1269,9 @@
     "SCCForceReleaseAllConfirm": "すべてのロックを解除",
     "SCCForceReleaseAll": "すべてのロックを解除 ({0})"
   },
+  "FSeasonPassItemComponentData_MultiProductSeason": {
+    "Invalid Calendar Event Name": "Calendar event name not defined. Non-BR seasons require a calendar event in order to properly calculate season duration."
+  },
   "FSessionViewModel": {
     "Cancel": "キャンセル",
     "DontSave": "保存しない",
@@ -1233,12 +1331,18 @@
     "DownloadingAsset": "{0}をダウンロード中",
     "ExtractFinished": "抽出が完了しました",
     "Extracting": "抽出中",
+    "BatchPartsFailed": "Failed to import {0} of {1} file(s), see the Output Log",
     "WebBrowserModuleNotEnabled": "プラグインの読み込みに失敗しましたEmporium を使用するには、プラグインマネージャで WebBrowserWindow を有効にしてください",
     "ImportError": "インポート エラー",
     "ImportFinished": "インポートが終了しました",
     "Importing": "インポートしています",
+    "InspectingFbx": "Inspecting fbx files",
+    "AnimationsWithoutSkeleton": "Skipped {0} animation(s): no imported character has their bones",
+    "AnimationsWithoutCharacter": "Skipped {0} animation(s): the pack has no character to play them on",
+    "EmptyAnimationsSkipped": "Skipped {0} fbx file(s): their animations are empty",
     "NoProjectInArchive": "ダウンロードには UEFN プロジェクトが含まれていません",
     "SourceAlreadyDownloading": "このアセットはすでにダウンロード中です",
+    "SourceAlreadyImporting": "This asset is already importing",
     "ProjectAlreadyImporting": "このソースはすでにダウンロード中です",
     "Fab.TooltipLoggedOut": "ログインして Fab からコンテンツを取得する必要があります"
   },
@@ -1249,7 +1353,7 @@
     "None": "なし"
   },
   "FileHelper": {
-    "RewoundDialogMessage": "古いリビジョンへの同期中に加えた変更は、その後のリビジョンに加えられる変更と競合する可能性があります (変更を次回に最新の内容に取り込むよう選択した場合)\n\n競合を最小化するには、変更を加える前に最新のリビジョンに同期します",
+    "RewoundDialogMessage": "Changes you make while synced to an older revision may conflict with changes made in later revisions, if you choose to bring your changes forward the next time you sync.\r\n\r\nTo minimize conflicts, sync to the latest revision before you make changes.",
     "RewoundDialog_CheckBoxText": "今後表示しない",
     "RewoundDialog_ConfirmText": "OK",
     "RewoundDialogTitle": "警告：巻き戻されたリビジョンへの変更"
@@ -1326,7 +1430,6 @@
   "FortAssetReferenceFilter": {
     "FailureRestrictedFolder": "ここでは「{0}」のアセットを参照できません制限付きフォルダです",
     "FailureEditorOnlyPlugin": "エディタのみのプラグインは、ここから参照できない場合があります",
-    "FailureInvalidExternalReferenceMultipleReferencers": "複数のマウント ポイントからプライベート アセットを参照することはできません",
     "FailureGameFeaturePluginActor": "「{0}」からのみアクタを参照することができます",
     "FailureEngine": "ここでは、「/Engine」からのアセットのみを参照できます",
     "FailureGame": "ここでは、「/Engine」、「/Game」、非 GameFeature プラグインからのアセットのみを参照できます",
@@ -1610,6 +1713,7 @@
     "HeaderChangeAssetValidation": "{0} が {1} 依存アセット チェックを追加しています"
   },
   "FortExposedAssetEditorUtils": {
+    "CannotChangeExposureForDirectExposurePluginAsset": "Cannot change game feature set exposure for '{0}', it belongs to a plugin that exposes assets by public menu entry instead",
     "ExposedAssetsCheckoutFailed": "以下ファイルをチェックアウトできませんでした。\n\n{Paths}\n\n最終エラー：{LastError}\n\nプロバイダ：{Provider}",
     "CannotExpose_PluginSaveTheWorld": "プラグインは世界を救えに属します ({0})",
     "CannotExpose_PluginNotPartOfBuild": "プラグインはインストールされたビルド一部ではありません ({0})",
@@ -1683,6 +1787,21 @@
     "NoExternalDataLayerForPlugin": "プラグイン「{0}」に関連付けられた外部データ レイヤーはありません 最初に「{1}」で「{2}」アクションを作成してください",
     "MissingExternalDataLayer": "ゲーム機能「{0}」のアクション「{1}」に対してワールド「{2}」内に一致する外部データ レイヤー「{3}」がありません"
   },
+  "FortGFPSyncBundles": {
+    "GFPSyncBundles_DeclineAutoSelect": "Not this profile - clear and restart",
+    "GFPSyncBundles_Dismiss": "OK",
+    "GFPSyncBundles_SelectProfile": "Select '{0}' profile (requires restart)",
+    "GFPSyncBundles_SwitchProfile": "Switch to '{0}' (requires restart)",
+    "GFPSyncBundles_SelectionMismatch": "The active GFP profile is '{0}', but this workspace's UnrealGameSync sync filter keeps a different bundle on disk. Plugins outside the synced bundle are missing locally, so content that references them fails to load or shows as missing.\n\nSwitch to the bundle's profile with the button below (restart required), or pick the preset that matches your profile in UnrealGameSync (Options > Sync Filter) and sync.",
+    "GFPSyncBundles_SelectionMismatchMissing": "The active GFP profile is '{0}', but this workspace's UnrealGameSync sync filter keeps {1} of its plugins off disk ({2}), so content that references them fails to load or shows as missing.\n\nSwitch to the bundle's profile with the button below (restart required), or pick the preset that matches your profile in UnrealGameSync (Options > Sync Filter) and sync.",
+    "GFPSyncBundles_NoMatch": "This workspace has filtered GameFeaturePlugin content but matches no known sync bundle. Some content may fail to load; check your UnrealGameSync sync filter.",
+    "GFPSyncBundles_SelectionMissingContent": "This workspace is missing content its sync bundle selection expects. Run a Sync in UnrealGameSync.",
+    "GFPSyncBundles_ProfilesDisabled": "This workspace is synced with the '{0}' bundle, but GameFeaturePlugin profiles are disabled. Enable them in Fort Developer Settings and select the '{1}' profile to avoid missing content.",
+    "GFPSyncBundles_Mismatch": "This workspace is synced with the '{0}' bundle, but the active GFP profile is '{1}'. Content outside the bundle may fail to load.",
+    "GFPSyncBundles_HeuristicSuggest": "This workspace looks like the '{0}' sync bundle. Until you select a GFP profile, plugins outside it may show as missing content.",
+    "GFPSyncBundles_SelectionProfilesDisabled": "This workspace syncs a bundle selection, but GameFeaturePlugin profiles are disabled. Enable them in Fort Developer Settings and select the '{0}' profile to avoid missing content.",
+    "GFPSyncBundles_SelectionAutoSelected": "This workspace's UnrealGameSync sync filter keeps only one GFP bundle on disk, so its editor profile '{0}' was made active for this session: the editor loads that bundle's plugins and skips the rest, which are not synced anyway.\n\nTo work on another bundle, pick its preset in UnrealGameSync (Options > Sync Filter) and sync, then restart. To choose the profile yourself, use Editor Preferences > Fortnite > GameFeaturePlugin Active Profile. The button below records that you do not want this profile and restarts with none."
+  },
   "FortGameFeatures": {
     "RootPluginList": "ルートプラグインに追加",
     "RootPluginList_Label": "ルートプラグインに追加",
@@ -1697,6 +1816,187 @@
     "MaterialsWarningFilter": "マップ UI データ フロントエンド マテリアル",
     "MaterialsWarningText": "フロントエンドに表示されるマップのマテリアルは、マップ UI データで構成する必要があります。マップ UI データが割り当てられている場合、以下のマテリアル フ ィールドはレガシー オーバーライドであり、無視されます"
   },
+  "FortItemComponentData_BulletWhipTrackerData": {
+    "BulletWhipTrackerData": "Fortnite BulletWhipTrackerData Template data '{0}' should have a BulletWhipTrackerData specified"
+  },
+  "FortItemComponentData_Disassembly": {
+    "DisassemblyRecipeValidation": "Fortnite disassembly data '{0}' doesn't have a valid Disassembly recipe"
+  },
+  "FortItemComponentData_DisplayCategoryOverrideTags": {
+    "CategoryOverrideTagsValidation": "Fortnite display category override tags data '{0}' doesn't have valid secondary or tertiary override tags"
+  },
+  "FortItemComponentData_EquippedCharacterParts": {
+    "InvalidEquippedCharacterPart": "Fortnite Equipped Character Parts data '{0}' has invalid equipped character part at index {1}",
+    "ArrayValidation": "Fortnite Equipped Character Parts data '{0}' should have at least one equipped character part specified"
+  },
+  "FortItemComponentData_InactiveItemIcon": {
+    "InactiveIconValidation": "Fortnite inactive icon item data '{0}' doesn't have a valid inactive icon"
+  },
+  "FortItemComponentData_InventoryFilterCategory": {
+    "InvalidFilterValidation": "Fortnite Inventory Filter Category data '{0}' doesn't have a valid Filter Category",
+    "DefaultFilterValidation": "Fortnite Inventory Filter Category data '{0}' has the same Filter Category as the default filter category for the ItemType. This item data is redundant and should be removed!"
+  },
+  "FortItemComponentData_LargeItemIcon": {
+    "LargeIconValidation": "Fortnite large icon item data '{0}' doesn't have a valid large icon",
+    "LargeIconSameAsSmallIconValidation": "Fortnite large icon item data '{0}' uses the same small icon as its large icon. Please use a different large icon or remove the redundant Large Icon Item Data."
+  },
+  "FortItemComponentData_LevelLimits": {
+    "DefaultValidation": "Fortnite level limits item data '{0}' uses default data. This item data is redundant!"
+  },
+  "FortItemComponentData_LevelRating": {
+    "LevelRatingValidation": "Fortnite level rating data '{0}' doesn't have a valid rating lookup row handle"
+  },
+  "FortItemComponentData_LootLevelMapping": {
+    "InvalidCategoryHandle": "Fortnite loot level mapping item data '{0}' doesn't have a valid category handle"
+  },
+  "FortItemComponentData_ModulePathOverrides": {
+    "NoOverrides": "Module path override has no fields overridden; remove to prevent data bloat.",
+    "EmptyString": "Module path override should have non-empty {0} (or be left unoverridden).",
+    "InvalidChars": "Module path override uses unsupported characters '{0}' in {1}."
+  },
+  "FortItemComponentData_OnHitAbility": {
+    "OnHitAbilityValidation": "Fortnite On Hit Ability data '{0}' should have an ability specified"
+  },
+  "FortItemComponentData_OverlayMaterialData": {
+    "DataValidation": "Fortnite Overlay Material data '{0}' should have a high or low quality material specified"
+  },
+  "FortItemComponentData_Pickup": {
+    "PickupActorComponentValidation": "Fortnite pickup data '{0}' has invalid pickup actor components",
+    "MinimapIconBrushValidation": "Fortnite pickup data '{0}' should have a MiniMapIconBrush set to an image |OR| Draw As should be set to None!",
+    "VisualRepresentationValidation": "Fortnite pickup data '{0}' should have a valid visual representation using either PickupStaticMesh, PickupSkeletalMesh or PickupEffectOverride"
+  },
+  "FortItemComponentData_PickupMaterialOverrides": {
+    "InvalidMaterialOverride": "Fortnite Pickup Material Override Data '{0}' has invalid material override at index {1}",
+    "EmptyMaterialOverride": "Fortnite Pickup Material Override Data '{0}' should have at least one material interface specified"
+  },
+  "FortItemComponentData_PreferredQuickbarSlot": {
+    "DefaultValidation": "Fortnite preferred quickbar slot item data '{0}' uses default data. This item data is redundant!"
+  },
+  "FortItemComponentData_ProjectileTemplate": {
+    "ProjectileTemplateValidation": "Fortnite Projectile Template data '{0}' should have a projectile template specified"
+  },
+  "FortItemComponentData_PurchaseLimit": {
+    "PurchaseLimitValidation": "Fortnite purchase limit data '{0}' doesn't have valid non-negative purchase limit"
+  },
+  "FortItemComponentData_QuantityDisplayName": {
+    "QuantityDisplayNameValidation": "Fortnite quantity display name data '{0}' doesn't have a valid quantity display name format"
+  },
+  "FortItemComponentData_QuestCategory": {
+    "QuestCategoryTagValidation": "Fortnite quest category item data '{0}' doesn't have a valid quest category tag"
+  },
+  "FortItemComponentData_ReloadAbility": {
+    "ReloadAbilityValidation": "Fortnite Reload Ability data '{0}' should have an ability specified"
+  },
+  "FortItemComponentData_RequiredEquipTags": {
+    "RequiredEquipTagsValidation": "Fortnite required equip tags item data '{0}' doesn't have any valid tags"
+  },
+  "FortItemComponentData_SearchTags": {
+    "SearchTagsValidation": "Fortnite search tags data '{0}' doesn't have any valid search tags"
+  },
+  "FortItemComponentData_Series": {
+    "SeriesValidation": "Fortnite series data '{0}' doesn't have a valid series"
+  },
+  "FortItemComponentData_ShellMesh": {
+    "ShellMeshDataValidation": "Fortnite Shell Mesh Item Data '{0}' should have a Shell Mesh Asset specified."
+  },
+  "FortItemComponentData_SpecialActorPickup": {
+    "SpecialActorPickupTagValidation": "Fortnite special actor pickup data '{0}' doesn't have a valid SpecialActorPickupTag"
+  },
+  "FortItemComponentData_Tier": {
+    "TierValidation": "Fortnite tier data '{0}' doesn't have a valid tier or max tier"
+  },
+  "FortItemComponentData_Tooltip": {
+    "CoreValidation": "Fortnite tooltip component in '{0}' doesn't have a valid tooltip class or stat list"
+  },
+  "FortItemComponentData_VariantChannelStyle": {
+    "DuplicateChannelTag": "Variant channel style: channel tag '{0}' appears in more than one descriptor within section '{1}'. The duplicate will be ignored at runtime."
+  },
+  "FortItemComponentData_VariantConflictSet": {
+    "FieldDisabledOptions": "DisabledOptions",
+    "RuleNoRestriction": "Variant conflict rule {0} has an empty DisabledOptions, so it can never flag anything.",
+    "RuleNoTrigger": "Variant conflict rule {0} has an empty WhenSelected, so it can never trigger.",
+    "RuleNoReason": "Variant conflict rule {0} has no ConflictReason, so the flagged option gives the player no explanation.",
+    "EntryDuplicated": "Variant conflict rule {0}, {1}[{2}] is a duplicate and has no effect.",
+    "EntryInvalidTags": "Variant conflict rule {0}, {1}[{2}] needs both a channel tag and a property tag.",
+    "ConflictSetNoRules": "Variant conflict set has no rules. Author at least one rule, or remove the Variant Conflict Set item data from the item definition.",
+    "NoConflictSetAssigned": "Variant conflict set item data has no conflict set assigned.",
+    "FieldWhenSelected": "WhenSelected"
+  },
+  "FortItemComponentData_VariantFilterSet": {
+    "FilterSetValidValidation": "Fortnite variant filter set item data doesn't have any valid filter set selected",
+    "FilterSetPrimaryTabsValidation": "Fortnite variant filter set item data doesn't have any valid primary tabs",
+    "FilterSetTabsIconValidation": "Fortnite variant filter set item data tab '{0}' doesn't have a valid Icon",
+    "FilterSetTabsLabelValidation": "Fortnite variant filter set item data tab '{0}' doesn't have a valid Label",
+    "FilterSetTabsIncludedChannelsValidation": "Fortnite variant filter set item data tab '{0}' is missing Included Variant Channels (or missing sub tabs if primary tab)",
+    "FilterSetPrimaryTabName": "Primary {0}",
+    "FilterSetSecondaryTabName": "Primary {0} Secondary {1}"
+  },
+  "FortItemComponentData_WeaponAttachedParticles": {
+    "ParticleDefsValidation": "Fortnite Weapon Attached Particles item data '{0}' should have at least one particle component def specified"
+  },
+  "FortItemComponentData_WeaponChargeToBurst": {
+    "CurveValidation": "Fortnite Charge to Burst data '{0}' should have valid data specifying either ChargeToBurstRoundsCurve or ChargeToBurstFireRateCurve"
+  },
+  "FortItemComponentData_WeaponGenericImpactSound": {
+    "ImpactSoundValidation": "Fortnite Weapon Generic Impact Sound item data '{0}' should have GenericImpactSound specified"
+  },
+  "FortItemComponentData_WeaponIdleEffect": {
+    "IdleEffectValidation": "Fortnite Weapon Idle FX item data '{0}' should have either IdleEffect or IdleEffectNiagara specified"
+  },
+  "FortItemComponentData_WeaponImpactEffects": {
+    "SurfaceEffectMapValidation": "Fortnite Weapon Melee Impact Effects item data '{0}' should have either ImpactNiagaraPhysicalSurfaceEffectsMap or ImpactPhysicalSurfaceEffectsMap populated"
+  },
+  "FortItemComponentData_WeaponImpactSounds": {
+    "ImpactSoundsValidation": "Fortnite Weapon Melee Impact Sounds item data '{0}' should have at least one Impact sound specified"
+  },
+  "FortItemComponentData_WeaponLockedModSlots": {
+    "LockedModSlotsValidation": "Fortnite Locked Mod Slots data '{0}' should have at least one locked mod slot specified"
+  },
+  "FortItemComponentData_WeaponMaterialOverrides": {
+    "InvalidMaterialOverride": "Fortnite Weapon Material Overrides data '{0}' has invalid material override at index {1}",
+    "ArrayValidation": "Fortnite Weapon Material Overrides data '{0}' should have at least one materiaal interface specified"
+  },
+  "FortItemComponentData_WeaponMeleeAnimClass": {
+    "AnimClassValidation": "Fortnite Weapon Melee Anim Class item data '{0}' should have AnimClass specified"
+  },
+  "FortItemComponentData_WeaponMeleeAnimTrails": {
+    "AnimTrailsValidation": "Fortnite Weapon Melee Anim Trails item data '{0}' should have either AnimTrails or AnimTrailsNiagara specified"
+  },
+  "FortItemComponentData_WeaponMeleeSingleAnimToPlay": {
+    "SingleAnimValidation": "Fortnite Weapon Melee Single Anim To Play item data '{0}' should have SingleAnimationToPlay specified"
+  },
+  "FortItemComponentData_WeaponMeleeSwingEffect": {
+    "SwingEffectValidation": "Fortnite Weapon Melee Swing Effect item data '{0}' should have either SwingEffect or SwingEffectNiagara specified"
+  },
+  "FortItemComponentData_WeaponModSlots": {
+    "ModSlotsValidation": "Fortnite Weapon Mod Slots data '{0}' should have at least one mod slot specified"
+  },
+  "FortItemComponentData_WeaponPrimaryFireSounds": {
+    "PrimaryFireSoundsValidation": "Fortnite Weapon Primary Fire Sounds item data '{0}' should have at least one primary fire sound specified"
+  },
+  "FortItemComponentData_WeaponProjectileSoundLibraries": {
+    "InvalidEquippedCharacterPart": "Fortnite Projectile Sound Libraries data '{0}' has invalid sound library at index {1}",
+    "ArrayValidation": "Fortnite Projectile Sound Libraries data '{0}' should have at least one sound library specified"
+  },
+  "FortItemComponentData_WeaponRechargeAmmo": {
+    "CurveValidation": "Fortnite Weapon Recharge Ammo data '{0}' should have valid data changing either WeaponRechargeAmmoRate or WeaponRechargeAmmoQuantity or WeaponRechargeCooldown"
+  },
+  "FortItemComponentData_WeaponReloadSounds": {
+    "ReloadSoundsValidation": "Fortnite Weapon Reload Sounds item data '{0}' should have at least one reload sound specified"
+  },
+  "FortItemComponentData_WeaponSoundLibraries": {
+    "InvalidRichWeaponSoundLibrary": "Fortnite Weapon Sound Libraries data has an empty element in RichWeaponSoundLibraries at index {0}",
+    "InvalidWeaponOwnerSoundLibrary": "Fortnite Weapon Sound Libraries data has invalid sound in WeaponOwnerSoundLibraries at index {0}",
+    "InvalidWeaponSoundLibrary": "Fortnite Weapon Sound Libraries data has invalid sound in WeaponSoundLibraries at index {0}",
+    "SoundValidation": "Fortnite Weapon Sound Libraries data should have at least one library in either WeaponSoundLibraries, RichWeaponSoundLibraries, or WeaponOwnerSoundLibraries"
+  },
+  "FortItemComponentData_WideItemIcon": {
+    "WideIconValidation": "Fortnite wide icon item data '{0}' doesn't have a valid wide icon"
+  },
+  "FortItemDefinition": {
+    "ValidationInvalidItemComponent": "Disallowed item component of type {0} exists in the components array. Please remove the component!",
+    "NeverPersistedLabel": "Never Persisted"
+  },
   "FortItemDefinitionAssetToolkit": {
     "ClickingOnActors": "アクタをクリック",
     "FortItemDefinitionAssetToolkitLabel": "アイテム定義アセットエディタ",
@@ -1708,6 +2008,16 @@
   },
   "FortItemDefinitions": {
     "ErrorIfCookedInWrongReleaseVersion": "このアセットはクックしません。{0} バージョンは現在のリリースよりも新しいバージョンです"
+  },
+  "FortItemMatchingPolicy_GroupScopedRequireAny": {
+    "ValidationError_Group": "Invalid Group",
+    "ValidationError_Rule": "Invalid Rule"
+  },
+  "FortItemRankingPolicy_GroupScopedPriorityOrder": {
+    "ValidationError": "Invalid Group"
+  },
+  "FortItemRankingRule_GroupMembership": {
+    "ValidationError": "Invalid grouping policy"
   },
   "FortLevelEditorDragDropHandler": {
     "ChangedCurrentLevel": "現在のレベルが{0}に変更",
@@ -1725,6 +2035,15 @@
   "FortPlaylistUserOptions": {
     "ValidationError.DefaultValueOutOfBounds": "クラス '{1}' のプロパティ '{0}' に対するユーザーオプションの 'デフォルト値' {2} が指定された範囲 {3}～{4} を超えています",
     "ValidationError.DefaultValueMissingFromValueEntries": "クラス '{1}' のプロパティ '{0}' に対するユーザーオプションの 'デフォルト値' {2} が '値のエントリ'に存在しません"
+  },
+  "FortPlaysetItemDefinition": {
+    "ApproxSizeLabel": "Approximate Size"
+  },
+  "FortPlaysetPropItemDefinition": {
+    "ApproxSizeLabel": "Approximate Size"
+  },
+  "FortPlaysetWithIslandSettingsAndConflictItemDefinition": {
+    "ConvertChannelLinks": "Convert Channel Links to Event Bindings"
   },
   "FortPrefabLiveEdit": {
     "PropagatePrefabEdits": "プレハブ編集を反映する"
@@ -1856,6 +2175,13 @@
   "FortStreamMediaSourceFactory": {
     "FortStreamedMediaSource_Name": "Fort Stream Media Source"
   },
+  "FortTableOverrideEditorNotifier": {
+    "CannotSaveOverriddenTable": "Cannot save [{0}] - its rows are currently overridden by [{1}] for the running session. End the session and save again.",
+    "OverrideEndedToast": "Override on [{0}] ended. The table has been restored to its original rows and can be edited and saved again.",
+    "TablePatchedToast": "Rows of [{0}] are now overridden by [{1}] for the running session. The open editor is showing session data, not source data. Do not edit - saving is blocked until the session ends.",
+    "PatchedTableBanner": "This table's rows are currently overridden by [{0}] for the running session. It is showing session data, not source data. Do not edit - saving is blocked until the session ends.",
+    "UnknownOverrideDescription": "a playlist/game feature override"
+  },
   "FortTheaterDetails": {
     "Left": "<",
     "Right": ">",
@@ -1877,6 +2203,14 @@
     "CircularHardRefDep": " 循環ハード参照依存関係があります ある参照をソフト参照 (TSoftObjectPtr) に変換するか、その参照を削除することで、このループを解除します",
     "UserGeneratedText.Error.UnlocalizableText": "「Set Property」ノードである「{0}」は、自動「文字列 -> テキスト」変換を経由してユーザーオプションテキストプロパティ「{1}」を変更しています。このテキストはローカライズ不可能になるため、テキストを適切に設定するには代わりに「テキストソースストリングを編集」の使用を検討するか、ローカライズ不可能にすることを想定している場合は「不変テキストを作成」の使用を検討してください",
     "UserGeneratedText.Error.UnverifiedTextSource": "「Set Property」ノードである「{0}」は、未検証の方法を経由してユーザーオプションテキストプロパティ「{1}」を変更しています。これにより、生成されたテキスト履歴をその結果のテキストに格納する可能性があるため、代わりに他の方法 (「テキストソースストリングを編集」など) を使用してテキストを設定することを検討してください",
+    "VerseApiExposedAssets.Fix.CannotSatisfy": "'{0}' cannot be exposed as '{1}' within its plugin.",
+    "VerseApiExposedAssets.Fix.FailedToLoad": "'{0}' could not be loaded.",
+    "VerseApiExposedAssets.Fix.AlreadyExposed": "'{0}' is already exposed enough.",
+    "VerseApiExposedAssets.Fix.NotDirectlyExposing": "'{0}' is no longer within a plugin that is directly exposing its assets.",
+    "VerseApiExposedAssets.NotAProvider": "'{0}' is referenced as an exposed asset provider, but does not implement IFortExposedAssetProvider.",
+    "VerseApiExposedAssets.ReferenceNotExposed": "'{0}' is required by '{1}' ({2}), but it {3}",
+    "VerseApiExposedAssets.FailedToLoadProvider": "'{0}' is required by the IFortExposedAssetProvider of '{1}', but could not be loaded to validate the references it exposes.",
+    "VerseApiExposedAssets.Fix.Applied": "'{0}' was set to '{1}'. Save it to keep the change.",
     "SoundRef_PropertyNotFound": "「{0}」：構成済みのプロパティ「{1}」は、このアセットで見つかりませんでした オーディオ検証設定で PropertyName をチェックします",
     "ValidationError.GameFeature_SunsetAfter_Version": "(SunsetVer:{0}) は、以下の後にサービス終了になります",
     "ValidationError.GameFeature_SunsetAfter_Enabled": "(SunsetVer:{0})。これにより、有効にすべきでないリリース バージョンで、{1} が有効になります。この依存関係を削除するか、これらのいずれかまたは両方のプラグインの SunsetFortReleaseVersion を変更し、{0} が {1} の後でサービス終了にならないようにしてください",
@@ -1901,11 +2235,13 @@
     "SkeletalMeshes_RefPoseUnnormalizedRotation": "ボーン{0}には正規化されていない回転があります",
     "SkeletalMeshes_SkeletonRefPoseNaN": "参照スケルトンのボーン{0}にはNaNが含まれます",
     "SkeletalMeshes_SkeletonRefPoseUnnormalizedRotation": "参照スケルトンのボーン{0}には正規化されていない回転があります",
+    "VerseApiExposedAssets.ReferenceKind.TextureDataDependency": "BuildingTextureData dependency",
     "SkeletalMeshes_BasePoseFailure": "LOD {0} に対してポーズ メッシュをバインドできません",
     "SkeletalMeshes_ProfilePoseFailure": "スキンの重量「{1}」のLOD {0}のメッシュを提示できません",
     "SkeletalMeshes_DefaultPoseFailure": "{1}スキンの重量のLOD {0}のメッシュを提示できません",
     "StaticMesh_CannotAccessHiResMeshDescription": "スタティックメッシュの HiResMeshDescription にアクセスできません",
     "StaticMesh_CannotAccessMeshDescription": "スタティックメッシュの MeshDescription にアクセスできません",
+    "VerseApiExposedAssets.AssetRegistryLoading": "Cannot validate exposed asset references while the asset registry is still scanning.",
     "CheckOutPlugin": "プラグインをチェックアウトしています",
     "ValidationError.GameFeature_CloudCookedIsolation_Request": "クラウドでクックされたプラグインは完全に分離する必要があります。これらのプラグインに依存できるのは、他のクラウドでクックされたプラグインのみですこの依存関係を削除してください",
     "PlaylistAthenaValidator_CompetitivePointClampLte0": "Is Tournament が true の場合、Competitive Point Clamp ({0}) を 0 以下にすることはできません",
@@ -1944,6 +2280,7 @@
     "ValidationError.SparksPlugins_SparksSongTemplates": "GameFeaturePlugin ",
     "MissingGameplayCueNotify": "GameplayCue タグ「{0}」は宣言されますが、GameplayCueNotify は登録されていません ランタイム時にトリガーしても何も行われません 通知を追加するか、タグを削除します",
     "DuplicateGameplayCueNotify": "GameplayCue タグ「{0}」は、複数の通知によって登録されます この通知 ({1}) は {2} と競合します 複数の GameplayCueNotify アセットが同じキュー タグを取得することはできません - エンジンはランタイム時のもの以外を全てサイレントにドロップします このキュー タグの名前を変更するか、複製通知を削除します",
+    "VerseApiExposedAssets.ReferenceKind.ExposedAssetProvider": "IFortExposedAssetProvider reference",
     "IllegalReference_CookedEditorDisabledPlugin": "クック済みエディタアセットで無効化する無効な参照",
     "IllegalReference_HardDependency": "不正なハードリファレンス{0}",
     "IllegalReference_AssetFilterFail": "不正なアセット リファレンス {0}. {1}",
@@ -1984,6 +2321,7 @@
     "TextureValidator_TooBig": "非シネマティック テクスチャが大きすぎます{0}x{1} ですLODBias を使用して、サイズを {2} 以下に縮小してください",
     "PreCookCheck_NullEmitter": "Nullエミッタアセット",
     "CreativeCostValidator": "OldCost({DoNotLocalizeOldCost}kb) NewCost({DoNotLocalizeNewCost}kb)。アセットは {DoNotLocalizeChangePercent}% 増加しました質問は Eric.Knapik を参照してください\n代わりにソフト参照を使用することで、ハード参照の数を削減できる可能性があります\n修正するか、Creative Team の承認を得て実行してください。Zak Phelps または Carlos Cuello の承認が必要です\n[/Script/FortniteEditor.FortValidator_CreativeCost] の下の「DefaultEngine.ini」に次の行を追加すると、アセットの検証を無視できます\n+ClassesToSkipValidator=(Class={DoNotLocalizeAssetName},PercentIncreased={DoNotLocalizeChangePercent})\n",
+    "MaterialInstanceOverrideCount": "Overrides {0} parameters, above the expected maximum of {1}. Every runtime copy of this material flattens all of them on the game thread.{2}",
     "UFortValidator_ShellMeshData.PartSkeletalMeshMissing": "パーツには、散弾メッシュのビジュアル パーツ データはありますが、スケルタル メッシュがありません。 ",
     "UFortValidator_ShellMeshData.PartShellMeshAssetMissing": "パーツのビジュアル パーツ データに ShellMeshAsset がありません。 ",
     "UFortValidator_ShellMeshData.SkeletalMeshMismatch": "パーツのスケルタル メッシュが、散弾メッシュ データのスケルタル メッシュと一致しません。 次を参照してください。 ",
@@ -1993,6 +2331,7 @@
     "FailedToWriteDescriptor": "プラグイン「{0}」が見つかりませんでした",
     "PrimaryAsset_PluginMissingScanRules": "プラグイン「{0}」は、型「{1}」のアセットをスキャンするよう設定されていません この型をGameFeatureDataの[アセットマネージャ/スキャンする主なアセットタイプ]に追加し、このアセットのフォルダ「{2}」を指定します",
     "PluginNotFoundTitle": "プラグインが見つかりません",
+    "ExposedAssetListInDirectlyExposingPlugin": "Plugin {0} directly exposes assets (VerseAPI), so it cannot contain a FortExposedAssetList. Use asset access specifiers (Public/Private) instead.",
     "ChangelistTagDepRegression": "プラグイン {0} は、プラグイン {2} で宣言されているゲームプレイタグ ({1}) を参照していますが、{0} の .uplugin は {2} で直接依存関係を宣言していません {0} の  .uplugin に依存関係を追加する か、{0} の依存関係閉鎖にすでにあるプラグインにタグを移動してください",
     "PhysicsAsset_TooManyPhysicsCollisionPolys": "物理コリジョン形状のポリゴン数が {0} バジェットを超えています現在、{1} 個あります{2} 未満に減らしてください",
     "ValidationError.AssetPathLength_BrowserUtils": "アセット {0} の潜在的クック パスが長すぎるために、一部のプラットフォームでパスの最大長を超える可能性があります。パス全体の長さを {1} 文字減らしてください",
@@ -2004,12 +2343,15 @@
     "SunsetTagReference": "バージョン {2} に日没があるプラグイン {1} で宣言されているゲームプレイ タグ {0} を参照しています 現在のバージョンは {3} です このタグはクック時に使用できません 代替タグに移行するか、参照を削除してください",
     "SourceControl_DifferentChangelist": "CL {1} でチェックされた {0} を参照しますが、このアセットは {2} 内にあります",
     "SourceControl_NotMarkedForAdd": "ソースコントロールに追加するようにマークされていない参照{0}",
+    "PluginModuleDenialReference": "References {0}, which [FortPluginModuleDenials] excludes from Shipping clients on {1}, so the reference is dropped at load there. Remove the reference, or remove the module from the deny list.",
     "ValidationError.GameFeature_EncryptedPlugin": "ルートプラグイン",
+    "AssetOptionValueRowNotExposed": "Row [{0}] references an asset that no FortExposedAssetList exposes, so UEFN cannot use the row. Expose the asset from the FortExposedAssetList of the plugin that owns it, or remove the row.",
     "LootTableReferencesMissingAsset": "列 [{0}] は存在しないアセット [{1}] を参照しています 列を削除してください",
     "LootTableReferencesFuturePluginVersion": "列 [{0}] はアセット [{1}] を参照していますが、これは将来のリリース [{3}] に設定されていませんたプラグイン [{2}] にありません テーブル データはリリース バージョン [{4}] です 列を削除するか、一致するようにプラグインのリリース バージョンを更新してください",
     "LootTableReferencesFutureItemVersion": "列 [{0}] はアセット [{1}] を参照していますが、これは将来のリリース [{2}] に設定されていません テーブル データはリリース バージョン [{3}] です 列を削除するか、一致するようにアイテムのリリース バージョンを更新してください",
     "UFortValidator_SkeletalMeshMorphDataBase.MorphDataMissing": "必須モーフィング ターゲット ('{1}') の不足している SKM {0}。次を参照してください：",
     "UFortValidator_SkeletalMeshMorphDataBase.SkinWeightsMissing": "スキン ウェイト プロファイル：('{1}') の不足している SKM {0}。次を参照してください：",
+    "VerseApiExposedAssets.SetAccessSpecifierFix": "Set '{0}' to {1}",
     "AnimSharingSetup_NullProcessor": "SharingStateProcessor は、セットアップ インデックス {0} で設定されていません",
     "UFortValidator_ShellMeshData.ShellSkeletalMeshMissing": "散弾メッシュ アセットにスケルタル メッシュがありません。 次を参照してください。 ",
     "SkeletalMeshes_MissingBones": "スケルタル メッシュに、そのスケルトンに見つからないボーンが含まれています ({0})：{1}",
@@ -2046,8 +2388,12 @@
     "Particles_SkelVertSurface": "Fortnite では、SkelVertSurface Cascade モジュールの使用は許可されていません。BoneSocket モジュールに交換してくださいエミッタ：{0}",
     "PaperSprite_CollisionDomain": "フォートナイトでは、Paper スプライトで物理を使用することは許可されていません。アセット：{0}",
     "DataValidation.LoadWarnings": "アセット {0} のロード中の警告",
+    "PickaxeTimeToEquip_AboveExpected": "Weapon Blueprint {0} has TimeToEquip {1}, above the expected {2}, so this pickaxe starts harvesting later than other pickaxes.",
+    "PickaxeTimeToEquip_BelowExpected": "Weapon Blueprint {0} has TimeToEquip {1}, below the expected {2}, so this pickaxe can start harvesting sooner than other pickaxes. Set TimeToEquip to {2} on {0}.",
+    "PickaxeTimeToEquip_Negative": "Weapon Blueprint {0} has TimeToEquip {1}. A negative TimeToEquip disables the equip time floor and ceiling, so the equip montage alone decides when this pickaxe can start harvesting. Set TimeToEquip to {2} on {0}.",
     "ValidationError.GameFeature_Enabled_Reference": "ただし有効化された参照ではありません。 [Enabled] を「true」に設定してください。 これは「ルート」GameFeaturePlugin に必要ですが、後のリリースや廃止予定のプラグインを有効にすることはありません。",
     "ValidationError.GameFeature_Optional_Reference": "しかし、任意の参照ではありません。「任意」を「true」に設定してください。これは「ルート」ゲーム機能プラグインでは必須です",
+    "VerseApiExposedAssets.MissingReference": "could not be found in the asset registry.",
     "AnimationBlueprint_DefaultMeshSimulation": "デフォルトのメッシュ物理アセット",
     "ValidationError.GameFeature_Enabled_DependsOn": "は次のものに依存しています",
     "ValidationError.GameFeature_NoRedist_Depends": "は次のものに依存しています:",
@@ -2057,6 +2403,7 @@
     "ValidationError.GameFeature_Disallowed_DependsOn": "は、不許可プラグインに依存しています",
     "ValidationError.GameFeature_Encrypted_NewerReleaseDepends": "は、暗号化されたプラグインに依存しています",
     "ValidationError.GameFeature_EncryptedPlugin_Depends": "暗号化されたプラグインに依存 ",
+    "VerseApiExposedAssets.ReferenceKind.ExposedActorReference": "exposed actor reference",
     "UFortValidator_SkeletalMeshMorphDataBase.MorphDataMissingCP": "次のキャラクターパーツ： ",
     "UFortValidator_SkeletalMeshMorphDataBase.SkinWeightsMissingCP": "次のキャラクターパーツ： ",
     "UFortValidator_ShellMeshData.ShellSkeletalMeshMissingCP": "CharacterPart から： ",
@@ -2064,7 +2411,14 @@
     "ValidationError.GameFeature_CookBehaviorState_Installed": "クラウドでクック済み (コンテンツワーカー) であるため、BuiltInInitialFeatureState 「インストール済み」に設定する必要がありますこれにより、他のプラグインがそれに依存しない限り登録またはスキャンされなくなります",
     "ValidationError.GameFeature_NoRootAssociation": "は、ルートの GameFeaturePlugin に関連付けられていません。新しい依存関係として、{0} を適切なルートに追加してください。すべての GameFeaturePlugin は、EditorOnly、NoRedist、または Encrypted とマークされていない限り、1 つ以上のルートに関連付ける必要があります",
     "ValidationError.GameFeature_EditorOnly_Depends": "は、エディタ専用ではありませんが、次のものに依存しています",
+    "VerseApiExposedAssets.NotExposed": "is not exposed to UEFN via the sentry manifest or the exposed asset lists.",
+    "VerseApiExposedAssets.ExcludedFromPluginAPI": "is not included in the plugin API (eg, it is a redirector).",
     "ValidationError.GameFeature_SunsetUnset_Depends": "は、サービス終了ではありませんが、次のものに依存しています",
+    "VerseApiExposedAssets.InsufficientAccessSpecifier": "is only exposed as '{0}' when it must be at least '{1}'.",
+    "VerseApiExposedAssets.ReferenceKind.PlaysetActorVariant": "playset actor variant",
+    "VerseApiExposedAssets.ReferenceKind.PlaysetDependency": "playset dependency",
+    "VerseApiExposedAssets.ReferenceKind.PropDependency": "prop dependency",
+    "VerseApiExposedAssets.ReferenceKind.TrapDependency": "trap dependency",
     "ValidationError.GameFeature_EditorOnly_Enabled": "はエディタ専用です。これにより、有効にすべきでないリリース バージョンで、{0} が有効になります。この依存関係を削除し、{1} をエディタ専用にするか、または {0} をエディタ専用ではないようにします",
     "ValidationError.GameFeature_NoRedist_Referenced": "これは NoRedist としてフラグされています。Root プラグインは NoRedist プラグインに依存することを許可していないため、この依存関係を削除してください",
     "ValidationError.GameFeature_Sealed_Reference": "シールされています シールされたプラグインに依存することが許可されたプラグインがないため、この依存関係を削除してください",
@@ -2072,14 +2426,20 @@
     "IllegalReference_FailFmt": "{0}\n親{1}: {2}",
     "IllegalRefPattern_WithManager": "{0} (マネージャー:{1} バージョン:{2})",
     "IllegalRefPattern_NoManager": "{0} (バージョン:{1})",
+    "VerseApiExposedAssets.CannotFixAccessSpecifier": "{0} It cannot be changed automatically: {1}",
     "RestrictedPluginRef_NoPrevious": "{0} アセット {1} には、制限されたプラグイン コンテンツ {3} への {2} 参照があり、前のリビジョンが見つかりませんでした これは {4} ポリシーによって許可されていません",
     "RestrictedPluginRef_Grandfathered": "{0} アセット {1} には、ポリシー違反となるプラグイン {4} に制限されたプラグイン コンテンツ {3} への {2} 参照がありますが、すでに前のリビジョンに存在していました",
     "RestrictedPluginRef_NewReference": "{0} アセット {1} は、制限されたプラグイン コンテンツ {3} への新しい {2} 参照を導入します これは {4} ポリシーによって許可されていません",
     "RestrictedPluginRef_RedirectorFixup": "移動されたアセットのリダイレクタ修正のため、{0} アセット {1} には、ポリシー違反となるプラグイン {4} に制限されたプラグイン コンテンツ {3} への {2} 参照があります",
     "ValidationWarning.GameFeature_DeprecatedDependency": "{0} は {2} で非推奨で、近日中に削除される {1} に依存しています この依存関係をアップデートします",
+    "AssetOptionValueRowsNotExposedRemaining": "{0} further row(s) reference assets that no FortExposedAssetList exposes and were not listed individually.",
     "ValidationError.GameFeature_NoCode": "{0} は NoCode としてマークされていますが、{1} モジュールを宣言します モジュールを削除するか、「NoCode」プラグイン記述子プロパティをクリアします",
     "SkeletalMeshes_MissingLODs": "{0} に LOD がありません：{1}",
-    "ValidationWarning.GameFeature_Deprecated": "{0} は {1} で非推奨であったため、近日中に削除されます このプラグインを移行してください"
+    "ValidationWarning.GameFeature_Deprecated": "{0} は {1} で非推奨であったため、近日中に削除されます このプラグインを移行してください",
+    "VerseApiExposedAssets.ErrorWithValidatorName": "{0}. ({1})",
+    "DataRegistriesNotInitialized": "{0}: data registries were not initialized, so whether this table sources one could not be determined.",
+    "ExposedAssetsNotDiscovered": "{0}: exposed asset lists were still being discovered, so row exposure could not be checked.",
+    "ExposedAssetSubsystemMissing": "{0}: the exposed asset subsystem was not available, so row exposure could not be checked."
   },
   "FortValidatorNewPackage": {
     "FortValidatorNewPackage.PluginLoadErrors": "アセット {0} のロード中のエラー",
@@ -2100,11 +2460,26 @@
   "FortValidator_Localization": {
     "LocalizationError_LocalizationValidationErrorsDetected": "アセット検証中にローカライゼーションの問題が検出されました ローカライゼーションの問題に関するセルフサービス ガイドライン (https://epicgames.atlassian.net/wiki/spaces/FORT/pages/165118322/Localization+Issue+Self-Service) に従って、これらの問題を修正するか、Slack の #loc-general-ext チャンネルでお問い合わせください"
   },
+  "FortValidator_PreloadExcludedGameplayCues": {
+    "NotPreloadedByAction": "{0} is in ExcludePreloadGameplayCueNotifyPaths, but no Preload Excluded Gameplay Cues action in plugin {1} preloads its folder. It will only load the first time it plays, and play late."
+  },
   "FortValidator_SkeletalMeshes": {
     "ErrorIfSkeletalMeshHasTooManyVerts": "LOD にある頂点が多すぎます：バジェット {1} 個に対して {0} 個。現在 {2} 個あります。{3} 個未満に減らしてください"
   },
   "FortVehicleCosmeticsItemDefinitions": {
     "ErrorItemTypeTagEmpty": "アイテムの定義を有効にするには {0} アイテム タイプのタグが必要です"
+  },
+  "FortWeaponAimFromMuzzleAudit": {
+    "Cancelled": "Audit was cancelled, results are partial.",
+    "LoadingItemDefinitions": "Auditing ranged weapon item definitions...",
+    "MissingProperty": "Could not find bAimFromMuzzleAtCloseRange or bAlwaysAimFromMuzzle on AFortWeaponRanged. Update this audit to match the renamed properties.",
+    "AssetRegistryLoading": "The asset registry is still scanning, try again once it has finished.",
+    "MessageLogLabel": "Weapon Aim From Muzzle Audit",
+    "WeaponFlagDisabled": "has Should Aim From Muzzle At Close Range and Always Aim From Muzzle both disabled. Item definitions: {0}",
+    "Summary": "{0} hitscan weapon classes have Should Aim From Muzzle At Close Range and Always Aim From Muzzle both disabled ({1} of {2} ranged item definitions checked)."
+  },
+  "FortWorldPartitionProceduralGrassBuilder": {
+    "GrassPreviewRegionLabel": "Grass Preview"
   },
   "Fortnite": {
     "FortniteStaticMeshCollisionDataChangeDetected_Message": "再インポートすると、既存のコリジョン データが変更およびオーバーライドされます。再インポートを続行してよろしいですか？",
@@ -2121,21 +2496,29 @@
     "CreativeTag_Duplicate": "(重複タグ)",
     "CreativeTag_Invalid": "(無効なタグ)",
     "TokenMessage_Fort_WorldPartition_ReferenceStreamingDeviceFromNonStreaming": ". ストリーミング用としてマークされていないコンテンツや仕掛けは、ストリーミング コンテンツや仕掛けを参照できません",
+    "FortPlaysetItemDefinition_AllPlaysetsPassedValidation": "All playsets passed validation",
     "PlaysetCannotContainMinigameSettings": "{1} がプレイセットとしてマークされている {0} タイプのアクタが見つかりました。このアクタ タイプはプレイセット マップでは許可されていません",
     "BuildHLODButtonText": "レベルHLODをビルド",
     "BuildLevelHLOD": "BuildLevelHLOD",
     "ClearDebugActorDescMutator": "デバッグをクリア",
     "LoggedInClientFailure": "クライアントがログインに失敗。 {0}",
     "LoggedInClient": "クライアントがログインしました",
+    "ExportedCalendarPayload": "Copied calendar payload to enable {0} to the clipboard",
     "ValidateActorForPlacement_NoCurrentWorld": "アクタ配置を検証できませんでした。レベルにはアウター ワールドがありません",
     "ValidateActorForPlacement_NoWorldLevel": "アクタ配置を検証できませんでした。ワールドに現在のレベルがありません",
     "ValidateActorForPlacement_NoWorld": "アクタ配置を検証できませんでした。有効なワールドが提供されていません",
     "DebugColor": "デバッグカラー",
+    "SeasonPageGrid_Deprecated": "Deprecated",
     "AskToReimport": "ホットフィックス データを生成する前にアセットを再インポートしますか？",
     "TokenMessage_Fort_WorldPartition_RemoveReferenceOrChangeStreaming": "ストリーミング コンテンツへの参照を削除するか、参照するコンテンツを非ストリーミングとしてマークしてください",
     "FortDataTable_ExportHotfixDialogTitle": "ホットフィックスデータをエクスポート...",
     "FailedToFindBaseMaterial": "ベース マテリアルが見つかりませんでした：{0}",
     "ForceBuildHLODButtonText": "レベルHLODのビルドを強制",
+    "FortPlaysetItemDefinition_LoadSourceWorld": "Loading World {0}...",
+    "LoadAllPlaysetAssets": "Loading all playsets in Creative",
+    "LoadAllPlaysetAssets_LoadPlayset": "Loading playset item {0}",
+    "LogPlaysetGrenadeReferencers": "Logging Playset Grenade Referencers...",
+    "LogPlaysetGrenadeReferencers_Step": "Logging Playset Grenade Referencers...\n{0}",
     "MaterialInstanceConstantFromBaseMaterialFactoryDescription": "ベースマテリアルからのマテリアルインスタンス定数",
     "MoveAssetsToPluginTitle": "アセットを/Game/に移動",
     "MoveAssetsToPluginTooltipText": "ディレクトリ構造を維持する /Game/ に選択したアセットを移動します",
@@ -2153,10 +2536,31 @@
     "CannotHaveMultipleMinigameSettings": "マップには、IslandSettings のインスタンス (アクタ タイプ {0}) は 1 つしか存在できません。{2} には現在 {1} 個のインスタンスがあります",
     "ExposedAssetWarning_Fortnite": "このアセットはUEFNクリエイターに公開されていますこれを変更すると、依存するエクスペリエンスが機能しなくなったり、再クックが必要になったりする可能性があります依存アセットに影響するプロパティは変更しないでください",
     "ExposedAssetWarning_UEFN": "これは公開されているアセットです他のプロジェクトや体験で参照できます",
+    "TransferPlaysetGrenadeMetaData": "Transfering Playset Grenade MetaData...",
+    "TransferPlaysetGrenadeMetaData_Step": "Transfering Playset Grenade MetaData...\n{0}",
+    "ValidatePlaysetGrenadeUniqueReference": "Validating Playset Grenade Unique Reference...",
+    "ValidatePlaysetGrenadeUniqueReference_Step": "Validating Playset Grenade Unique Reference...\n{0}",
+    "FortPlaysetItemDefinition_ValidatingPlaysets": "Validating Playsets...",
+    "FortPlaysetPropItemDefinition_ValidatingPlaysetProps": "Validating playset props for {0}",
+    "FortPlaysetItemDefinition_ValidatingPlayset": "Validating {0}...",
+    "FortPlaysetPropItemDefinition_ValidatingPlaysetProp": "Validating {0}...",
     "WorldPartitionActorDescMutatorLabel": "WorldPartitionアクタ記述ミューテーター",
     "TokenMessage_WorldPartition_References": "参照しています",
     "RewardLevelRowHeadingLv": "{0} レベル {1}",
     "RewardLevelRowHeadingReward": "{0}報酬{1}",
+    "FortPlaysetItemDefinition_PlaysetFailedValidation": "{0} did not pass validation!",
+    "FortPlaysetItemDefinition_InvalidSmallPreviewImage": "{0} does not have a Icon Image set! Set Icon Image in the Icon Item Data to the desired thumbnail.",
+    "FortPlaysetItemDefinition_InvalidLargePreviewImage": "{0} does not have a Large Icon Image set! Set Large Icon Image in the Large Icon Item Data to the desired thumbnail.",
+    "FortPlaysetItemDefinition_InvalidDescription": "{0} does not have a description! Set Description to something sensible.",
+    "FortPlaysetPropItemDefinition_EmptyPlaysetPropDisplayName": "{0} does not have a display name set! Set this to something sensible.",
+    "FortPlaysetItemDefinition_InvalidDisplayName": "{0} does not have a display name! Set Display Name to something sensible.",
+    "CannotExportCalendarPayload": "{0} does not have a required event tag and cannot be activated via a calendar",
+    "FortPlaysetItemDefinition_InvalidShortDescription": "{0} does not have a short description! Set Short Description to something sensible.",
+    "FortPlaysetItemDefinition_InvalidCreativeTags": "{0} does not have any Creative Tags set! This should be set to something sensible.",
+    "FortPlaysetItemDefinition_InvalidItemType": "{0} does not have the correct Item Type set! Set Item Type to Playset.",
+    "FortPlaysetPropItemDefinition_InvalidPlaysetPropSmallPreviewImage": "{0} has an invalid icon image! May need to generate thumbnails.",
+    "FortPlaysetPropItemDefinition_InvalidPlaysetPropReleaseVersion": "{0} has an invalid release version set compared to {1} [{2} vs {3}]! Set release version to {3} or below.",
+    "FortPlaysetPropItemDefinition_InvalidPlaysetProp": "{0} references a null playset prop item definition!",
     "CreativeTag_Index_Desc": "{0} {1}",
     "RandomAnimRow_Index_Desc": "{0}: {1}",
     "UnknownFileType": "ファイル タイプ {Filename} はサポートされていませんデータ テーブルと曲線テーブルのみがサポートされていますスキップしています"
@@ -2309,6 +2713,13 @@
   "ItemComponentData_ItemTypeInventoryLimit": {
     "LimitAmount": "LimitAmount アイテム データ「{0}」が冗長です。これは、LimitAmount が 0 より大きい場合にのみ必要です"
   },
+  "ItemComponentData_RetroactiveDurabilityCost": {
+    "InvalidItemDefinition": "Item retroactive durability cost data '{0}' currently only works with weapon item definitions.",
+    "InvalidDurabilityCostCondition": "Item retroactive durability cost data '{0}' has an invalid condition (probably left as None accidentally)!",
+    "MissingHasDurabilityTrait": "Item retroactive durability cost data '{0}' is expected to be used with an item that has durability, but the HasDurability trait is missing.",
+    "InvalidNumberOfConditions": "Item retroactive durability cost data '{0}' should have durability cost conditions listed!",
+    "InvalidDurabilityCostValue": "Item retroactive durability cost data '{0}' should only have positive durability cost values!"
+  },
   "ItemComponentData_SlotSize": {
     "SlotSize": "スロット サイズのアイテム データ「{0}」が冗長です。SlotSize が 1 でない場合にのみ必要です"
   },
@@ -2379,22 +2790,23 @@
   "LoreAssetsTracker": {
     "WarningTitleChangesUndone": "編集できないアセット",
     "Conflicted_Locked_Single": "{1} がチェックアウトした「{0}」を編集できません",
-    "Conflicted_Not_Latest_Single": "新しいバージョンが利用可能な「{0}」を編集できません - 最新バージョンを同期し、再試行してください",
+    "Conflicted_Not_Latest_Single": "Cannot edit '{0}' that has a newer version available - sync, and try again",
     "Conflicted_Locked": "他のユーザーがチェックアウトした {0} アセットを編集できません",
-    "Conflicted_Not_Latest": "新しいバージョンが利用可能な {0} アセットを編集できません - 最新バージョンを同期し、再試行してください",
+    "Conflicted_Not_Latest": "Cannot edit {0} assets that have a newer version available - sync, and try again",
     "Conflicted_Warning_Generic": "チェックアウトに失敗しました詳細については、出力ログを確認してください",
     "CloseButton": "閉じる",
     "SuppressCheckBox": "今後表示しない",
-    "UndoneNotCurrentConflictText": "プロジェクトは最新のリビジョンに同期されているため、次のアセットは編集できません\n\n変更は自動的にロールバックされます これらのアセットを変更する必要がある場合、まずは最新のリビジョンに同期してください\n\n<RichTextBlock.BoldHighlight>ヒント</>：今後この問題を回避するには、常に最新バージョンに同期し、変更を定期的にチェックインしてください",
-    "UndoneLockedByOtherConflictText": "次のアセットは、別のユーザーによってチェックアウトされているため、編集できません\n\n変更は自動的にロールバックされます これらのアセットを変更する必要がある場合、チームメイトと調整してチェックインし直すよう依頼してください"
+    "UndoneNotCurrentConflictText": "You cannot edit the following assets because the project is not synced to the latest revision.\r\n\r\nYour changes will be automatically rolled back. If you need to change these assets, sync the latest revision first.\r\n\r\n<RichTextBlock.BoldHighlight>Tip</>: To avoid this issue in the future, always sync to the latest version and commit changes regularly.",
+    "UndoneLockedByOtherConflictText": "You cannot edit the following assets because they are checked out by another user.\r\n\r\nYour changes will be automatically rolled back. If you need to change these assets, coordinate with your teammate to commit them."
   },
   "LoreSourceControl": {
+    "FResolve_NotMergeable": "'{0}' is not mergeable; resolve it with Resolve Mine or Resolve Theirs.",
     "LoreMigrationAborted": "リポジトリを Lore の最新バージョンにアップグレードするときにエラーが発生しました 最適なサポートが受けられるように、ヘルプ メニューから問題を報告してください プロジェクト: {0}",
     "MessageBranchArchive": "「{0}」をアーカイブしました。",
-    "MessageSave": "「{1}」に{0}個のファイルがバックアップされました",
+    "MessageSave": "Backed up {0} {0}|plural(one=file,other=files) for '{1}'.",
     "Tab_BranchExplorer_DisplayName": "ブランチエクスプローラ",
     "Tab_BranchHistory_DisplayName": "ブランチ履歴",
-    "LoreCreateBranchErrorPendingChanges": "保留中の変更があるため、ブランチ「{Branch}」を作成できません これを解決するには、変更をチェックインするか、元に戻してください",
+    "LoreCreateBranchErrorPendingChanges": "Can't create branch '{Branch}' because there are pending changes. To solve this, Commit or Revert these changes.",
     "LoreMigrateClone": "リポジトリをクローンできません",
     "MessageCheckOut": "{0} ファイルを「{1}」にチェックアウトしました。",
     "Tab_ConflictResolution_DisplayName": "競合の解決",
@@ -2408,27 +2820,29 @@
     "LoreNoAccessToken": "Lore サーバーで認証できませんでした エディタにログインしていますか？",
     "LoreNoSingleRoot": "予期しない数の入力ファイルがあるため、リポジトリをクローンできませんでした",
     "LoreNoConclude": "現在の状態では競合を終了できませんでした\nこれを解決するには、「すべて元に戻す」を使用してください",
+    "NoCommit": "Could not create an unexpected revision.",
     "LoreCannotDeleteExistingFile": "ファイル「{Filename}」を削除できませんでした",
     "CacheErrorBranchName": "ブランチ「{0}」の名前を決定できませんでした - ブランチはすでに削除されている可能性があります",
     "FDownloadFile_TempFileReadFailed": "一時ファイル「{TempFile}」を再び読み取ることはできなかったため、「{Filename}」をダウンロードできませんでした",
-    "NoCommit": "想定されていないチェックインを実行できませんでした。",
     "NoSyncPreview": "想定されていない同期プレビューを実行できませんでした。",
     "NoSync": "想定されていない同期を実行できませんでした。",
     "CacheErrorBranch": "ブランチ「{0}」のキャッシュをアップデートできませんでした",
     "CacheErrorRevision": "「{0}」のリビジョン キャッシュをアップデートできませんでした",
-    "LoreCheckInWithoutPushSuccess": "ローカルリビジョンが作成されました",
-    "LoreCheckInWithoutPushSuccessWithId": "ローカルリビジョン「{0}」が作成されました",
-    "LoreCheckInWithoutPushSuccessWithSequence": "ローカルリビジョン{0}が作成されました",
-    "LoreCheckInWithPushSuccess": "リビジョンを作成しました",
-    "LoreCheckInWithPushSuccessWithId": "リビジョン「{0}」を作成しました",
-    "LoreCheckInWithPushSuccessWithSequence": "リビジョン{0}を作成しました",
+    "LoreCheckInWithoutPushSuccessWithId": "Created local revision '{0}' for '{1}'",
+    "LoreCheckInWithoutPushSuccess": "Created local revision for '{0}'",
+    "LoreCheckInWithoutPushSuccessWithSequence": "Created local revision {0} for '{1}'",
+    "LoreCheckInWithPushSuccessWithId": "Created revision '{0}' for '{1}'",
+    "LoreCheckInWithPushSuccess": "Created revision for '{0}'",
+    "LoreCheckInWithPushSuccessWithSequence": "Created revision {0} for '{1}'",
     "LoreMigrateDatabase": "データベースを開けませんでした",
     "LoreMigrateDatabaseId": "データベースに「ProjectId」がありません",
     "LoreMigrateDatabaseSequence": "データベースに「SnapshotSequence」がありません",
     "MessageDelete": "{0} ファイルが削除済み。",
+    "LoreMirrorDeleteFailed": "Failed to delete '{0}' while recreating the personal branch.",
     "FDownloadFile_TempFileDownloadFailed": "「{Filename}」を「{TempFile}」にダウンロードできませんでした",
     "FDownloadFile_TempFileMoveFailed": "「{TempFile}」を「{DestFile}」に移動できませんでした",
     "FGetFile_WriteFailed": "リビジョン「{Revision}」で「{Filename}」を取得できませんでした",
+    "LoreMirrorWriteFailed": "Failed to write '{0}' while recreating the personal branch.",
     "LoreCheckoutErrorNotCurrent": "ファイル「{Filename}」には、利用可能な新しいリビジョンがあります",
     "LoreCheckoutErrorLockedBranch": "ファイル「{Filename}」は、別のユーザーによって「{Branch}」でチェックアウトされています。",
     "LoreCheckoutErrorLockedUsername": "ファイル「{Filename}」は、{Username}によって「{Branch}」にチェックアウトされています。",
@@ -2440,27 +2854,34 @@
     "Tab_BranchExplorer_ToolTip": "エクスプローラーブランチへのタブを開く",
     "Tab_ConflictResolution_ToolTip": "インエディタの衝突を解決するタブを開きます",
     "Tab_BranchHistory_ToolTip": "インエディタでリビジョンを切り替えるタブを開きます",
+    "MessagePrepareMirrorPersonal": "Prepared '{0}' - mirrored personal branch at revision '{1}'.",
+    "MessagePrepare": "Prepared '{0}' - remained at branch '{1}' on revision '{2}'.",
+    "MessagePrepareReset": "Prepared '{0}' - reset on branch '{1}' to revision '{2}'.",
+    "MessagePrepareSwitch": "Prepared '{0}' - switched to branch '{1}' at revision '{2}'.",
+    "MessagePrepareSwitchPersonal": "Prepared '{0}' - switched to personal branch '{1}' at revision '{2}'.",
+    "MessagePrepareSync": "Prepared '{0}' - synced on branch '{1}' to revision '{2}'.",
     "LorePruneEmptyDirectory": "削除されたディレクトリ「{0}」をプルーニング中",
     "MessageClone": "リポジトリ「{0}」がクローンされました",
+    "FResolve_Resolved": "Resolved '{0}' because it no longer has conflict markers.",
     "LoreProjectEncounteredMissingUrc": "リビジョンコントロールのデータディレクトリを復元中です。 この処理には時間がかかることがあります...",
     "FGetFile_TooManyFiles": "ファイルのリビジョンを取得するには、ファイルを1つだけ指定する必要があります",
     "FGetFile_ShelveUnsupported": "Loreでは、ファイルのリビジョンをシェルフから取得することはサポートされていません",
     "FGetFile_MissingArguments": "ファイルのバージョンを取得するには、ファイルとリビジョンが必要です",
     "MessageRevert": "{0} ファイルを元に戻す。",
-    "MessageCheckInLocal": "「{1}」にローカルに作成されたリビジョン{0} - {2} ファイルが送信されました。",
+    "MessageCheckInRemote": "Revision {0} created for '{1}' on '{2}' - {3} {3}|plural(one=file,other=files) submitted.",
+    "MessageCheckInLocal": "Revision {0} created locally for '{1}' on '{2}' - {3} {3}|plural(one=file,other=files) submitted.",
     "MessagePromote": "「{1}」で作成されたリビジョン{0} - リビジョン{2}を復元しています。",
-    "MessageCheckInRemote": "「{1}」に作成されたリビジョン{0} - {2} ファイルが送信されました。",
     "MessageSyncMergeConflict": "「{1}」で取得されたリビジョン{0} - {2} ファイルが更新されました - 競合の解決を待機しています。",
     "MessageSyncMerge": "「{1}」で取得されたリビジョン{0} - {2} ファイルが更新されました - マージを待機しています。",
     "MessageSync": "「{1}」で取得されたリビジョン{0} - {2} ファイルが更新されました。",
     "MessageSwitch": "「{0}」に切り替えました。",
     "AutoSave_BranchState": "Lore プロジェクトのブランチ状態が「{0}」のキャッシュ内にありませんでした",
     "LoreProjectEncounteredCasing": "Lore プロジェクトに想定外のケーシングされた変更が含まれています 修正中...",
-    "AutoSave_BranchOwned": "Lore プロジェクトはすぐに使用できません\nチェックインされていない「{0}」からローカルで変更されています\nこれを解決するには、プロジェクトを「{0}」として開き、「変更のチェックイン」または「全て元に戻す」のいずれかを実行してください",
-    "LoreProjectDivergent": "Lore リポジトリに互いに矛盾するコミットが含まれています",
+    "AutoSave_BranchOwned": "The Lore project is not usable right now.\nThere are local changes from '{0}' that have not been committed.\nTo resolve this, please open the project as '{0}' and either COMMIT or REVERT ALL.",
+    "LoreProjectDivergent": "The Lore repository contains divergent revisions.",
     "UrcOutOfSyncError": "Lore リポジトリには「{0}」のプロジェクト データがありません",
     "LoreProjectUnstageFailed": "Lore リポジトリにアンステージングできなかったステージング済みの変更が含まれています",
-    "LoreProjectEncounteredDivergent": "Lore リポジトリに想定外の互いに矛盾するコミットが含まれています プッシュ中...",
+    "LoreProjectEncounteredDivergent": "The Lore repository contains unexpected divergent revisions. Pushing...",
     "LoreProjectEncounteredMerged": "Lore リポジトリに想定外のマージされた変更が含まれています 中断中...",
     "LoreProjectNotMerged": "Lore リポジトリにマージされていない変更が含まれています",
     "LoreProjectNotAvailable": "リモート サーバーが利用できないため、Lore リポジトリにアクセスできませんでした ネットワーク接続を確認してください",
@@ -2474,16 +2895,20 @@
     "LoreProjectEncounteredLive": "Lore リポジトリは「Live」向けに構成されています 「LiveTesting」にパッチ適用中...",
     "LoreProjectEncounteredLiveTesting": "Lore リポジトリは「LiveTesting」向けに構成されています 「Live」にパッチ適用中...",
     "LoreProjectVerifyFailed": "Lore リポジトリはすぐに使用できません",
+    "LoreMirrorFailed": "The personal branch could not be recreated: {0} file delete(s) and {1} file write(s) failed.",
+    "FResolve_NoMerge": "There are no conflicts to resolve: no merge is in progress.",
     "LoreNotEnabled": "Lore リポジトリが初期化されていません",
     "LoreTrackEmptyDirectory": "空のディレクトリ「{0}」を追跡しています",
     "LoreMigrateLock": "プロジェクト フォルダをロックできません。別のエディタを開いていますか？",
     "MessageBranchUnarchive": "「{0}」をアーカイブ解除しました",
     "MessageUnlock": "{0} ファイルがアンロック済み。",
+    "FResolve_Unresolved": "Unresolved '{0}' because it has conflict markers.",
     "UpdateAssetRegistry": "アセットレジストリを更新中...",
     "UpdateStates": "リビジョン制御キャッシュを更新中...",
     "LoreAutoSave": "[自動バックアップ] {Count} 変更",
     "LoreAutoSaveMerge": "[マージ元] ブランチ「{0}」",
     "LoreAutoSaveMergeResolved": "[マージ元] ブランチ「{0}」(解決済み)",
+    "LoreAutoSaveMirror": "[Mirror From] Revision '{0}'",
     "LoreAutoRestore": "[最新として復元] リビジョン{0}",
     "LoreAutoSaveRevert": "[元に戻す] {Count} 変更",
     "DefaultUser": "[不明なユーザー]",
@@ -2519,6 +2944,7 @@
   "LoreSourceControlBranchExplorerController": {
     "ArchiveBranch_ConfirmTitle": "ブランチをアーカイブ",
     "ArchiveBranch_ConfirmMessage": "本当に「{0}」をアーカイブしますか？\n\nこのブランチがマージされていない場合、アーカイブ後に回復不可能になりません マージされている場合、必要に応じて復元できます",
+    "ArchiveBranchPersonal_ConfirmMessage": "Are you sure you want to archive personal branch '{0}'?\n\nAny pending changes saved on this branch will be permanently lost. Personal branches can't be restored after archiving.",
     "CanArchiveBranchMain": "ブランチ「{0}」をアーカイブできません",
     "CanArchiveBranchAlreadyArchived": "ブランチはすでにアーカイブされています",
     "CanUnarchiveBranchNotArchived": "ブランチはアーカイブされていません",
@@ -2526,7 +2952,7 @@
     "CreateBranch": "ブランチを作成中...",
     "ArchivedBranchToast_Dismiss": "却下",
     "ArchivedBranchToast_Dismiss_Tooltip": "この通知を却下する",
-    "ArchivedBranchToast_Message": "現在のブランチ「{0}」はサーバーでアーカイブ済みです 新しい変更をチェックインすると復元されます"
+    "ArchivedBranchToast_Message": "The current branch '{0}' has been archived on the server. Committing new changes will restore it."
   },
   "LoreSourceControlBranchHistoryController": {
     "SyncLatestWhileRewoundDialog_CheckinText": "自分の変更を取り込んで同期する",
@@ -2537,8 +2963,12 @@
     "UnarchiveOnRestoreAsLatestDialog_CancelText": "キャンセル",
     "FurtherRewindDialogTitle": "巻き戻し中に加えられた変更",
     "SyncLatestWhileRewoundTitle": "巻き戻し中に加えられた変更",
-    "CheckInDialogTitle": "巻き戻し前にチェックインしてください",
-    "CheckInDialog_CheckinText": "変更をチェックインする",
+    "CheckInDialogTitle": "Commit Before Rewinding",
+    "CheckInDialog_CheckinText": "Commit my changes",
+    "LockedByOtherUserError": "Could not complete Restore as Latest because some of the affected files are locked by other users.\r\nAsk your team members to release their locks and try again.",
+    "SnapshotStaleError": "Could not complete Restore as Latest because the latest known revision provided is no longer the most recent.\r\nPlease try again.",
+    "RevisionsToSkipError": "Could not complete Restore as Latest because the revision list could not be retrieved. See the log for further information.",
+    "GenericError": "Could not complete Restore as Latest. See the log for further information.",
     "FurtherRewindDialog_ConfirmText": "自分の変更を破棄して{0}に巻き戻す",
     "SyncNotCompatibleTitle_DismissText": "却下",
     "SyncNotOnBranchTitle_DismissText": "却下",
@@ -2558,22 +2988,20 @@
     "UnarchiveOnCheckInDialog_ContinueText": "復元して続行",
     "UnarchiveOnRestoreAsLatestDialog_ContinueText": "復元して続行",
     "ErrorPromoting": "最新として復元できませんでした",
+    "RestoreAsLatestDefaultDescription": "Restore revision {0} as Latest",
     "WindowTitle": "リビジョン{0}を最新として復元",
     "CheckInDialog_RevertText": "自分の変更を元に戻して続行する",
     "SyncLatestWhileRewound_RevertText": "自分の変更を元に戻して同期する",
     "SyncNotOnBranchTitle": "リビジョン ブランチに互換性がありません",
-    "LockedByOtherUserError": "一部の影響を受けるファイルが他のユーザーによってロックされているため、リビジョンの復元が中断されました\nチームメンバーにロックを解除するよう依頼し、もう一度試してください。",
-    "SnapshotStaleError": "指定された最新の既知のリビジョンがもう直近のものではないため、リビジョンの復元が中断されました\nもう一度お試しください",
-    "GenericError": "リビジョンの復元を完了できませんでした 詳細についてはログを確認してください",
     "SyncNotOnBranchMessage": "リビジョン {0} は、現在扱っているブランチ (「{2}」) とは別のブランチ (「{1}」) で作成されたものです",
     "UnarchiveOnCheckInTitle": "ターゲット ブランチはアーカイブ済みです",
     "UnarchiveOnRestoreAsLatestTitle": "ターゲット ブランチはアーカイブ済みです",
     "UnarchiveOnRestoreAsLatestMessage": "ブランチ「{0}」は現在サーバーでアーカイブされています\n\nリビジョンを最新として復元するには、まずブランチを復元する必要があります続行すると、リビジョンの復元前にブランチが復元されます\n\nブランチを復元して続行しますか？",
     "UnarchiveOnRestoreAsLatestMessage1": "現在、以下のブランチがサーバー上でアーカイブされています:\n",
-    "UnarchiveOnRestoreAsLatestMessage2": "変更をチェックインするには、先にブランチを復元する必要があります続行すると、変更のチェックイン前にブランチが復元されます\n\nブランチを復元して続行しますか？",
-    "CheckInDialogMessage": "まだチェックインされていないローカルの変更があります古いバージョンに巻き戻す前に、これらのローカルの変更をチェックインするか、元に戻す必要があります",
-    "FurtherRewindDialogMessage": "リビジョン {0} への巻き戻し中に変更を加えました\n\n異なるリビジョンにすぐに巻き戻すには、まずは変更を破棄する必要があります\n\n変更を保持する場合は、この操作をキャンセルしてください 次に、最新のリビジョンに同期するか、リビジョン {0} を最新として復元します 最後に、変更をチェックインします",
-    "SyncLatestWhileRewoundMessage": "リビジョン {0} への巻き戻し中に変更を加えました 変更内容を最新のスナップショットにも取り込むか、変更内容を元に戻して最新のリビジョンのクリーン コピーを同期させるかのいずれかを選択できます",
+    "UnarchiveOnRestoreAsLatestMessage2": "To commit your changes, the branch(es) must first be restored. If you continue, the branch(es) will be restored before committing the changes.\n\nDo you want to restore the branch(es) and continue?",
+    "CheckInDialogMessage": "You have local changes that are not yet committed. Before you can rewind to an older revision, you must either commit or revert these local changes.",
+    "FurtherRewindDialogMessage": "You have made changes while rewound to revision {0}.\r\n\r\nTo rewind to a different revision immediately, you must first discard your changes.\r\n\r\nTo keep your changes, cancel this operation. Then, either sync to the latest revision or restore revision {0} as the latest. Finally, commit your changes.",
+    "SyncLatestWhileRewoundMessage": "You have made changes while rewound to revision {0}. You can either bring your changes forward alongside the latest revision, or revert your changes and sync a clean copy of the latest revision.",
     "SyncNotCompatibleMessage": "エディタ バージョン ({0}) にはリビジョン {1} が ({2}) で作成されたバージョンとの互換性がありません エディタを更新してください",
     "SyncNotCompatibleMessageWithoutContext": "エディタのバージョン ({0}) は、最新のリビジョンが作成されたバージョンと互換性がありませんエディタをアップデートしてください"
   },
@@ -2600,10 +3028,11 @@
   "LoreSourceControlHandlers": {
     "RevertAllModifiedFiles": "全てのローカルの変更を元に戻してよろしいですか？ 続行すると、ローカルの変更が破棄され、最後に同期されたリビジョンの状態が復元されます",
     "CanArchiveBranchPersonalPending": "保留中の変更がある場合、ブランチをアーカイブできません",
-    "CanArchiveBranchPersonal": "個人ブランチをアーカイブできません",
+    "CanArchiveBranchPersonalNotOwned": "Can't archive a personal branch owned by another user.",
     "CanArchiveBranchIsCurrent": "現在同期されている変更をアーカイブできません",
+    "CanArchiveBranchPersonalIsCurrent": "Can't archive the personal branch you are currently on.",
     "CanCreateBranchAlreadyExists": "すでに存在するブランチを作成できません",
-    "CanCreateBranchPendingChanges": "チェックインが必要な変更が残っている場合、ブランチを作成できません",
+    "CanCreateBranchPendingChanges": "Can't create branch if there are changes left to commit.",
     "CanCreateBranchConflict": "保留中の競合がある間はブランチを作成できません",
     "CanMergeBranchNoSource": "ブランチのマージ元が見つかりません",
     "CanMergeBranchConflict": "保留中の競合がある間はブランチをマージできません",
@@ -2638,22 +3067,13 @@
     "CanUnarchiveBranchNoBranch": "ターゲット ブランチが存在しません"
   },
   "LoreSourceControlModuleMenuBuilder": {
-    "ModuleModified": "このリポジトリにはチェックインされていない変更があります",
+    "ModuleModified": "This repository has changes that have not been committed.",
     "ModuleRewound": "このリポジトリは以前のリビジョンに巻き戻されています"
-  },
-  "LoreSourceControlPrivateOperations": {
-    "LoreSourceControl_BranchCreate": "リビジョンコントロールでブランチを作成中...",
-    "LoreSourceControl_BranchMerge": "リビジョンコントロールでブランチをマージ中...",
-    "LoreSourceControl_BranchMergePreview": "リビジョンコントロールでブランチマージをプレビュー中...",
-    "LoreSourceControl_BranchSwitchPreview": "リビジョンコントロールでブランチをプレビュー中...",
-    "LoreSourceControl_BranchInfo": "リビジョンコントロールでブランチを照会しています...",
-    "LoreSourceControl_BranchUnarchive": "リビジョンコントロールでブランチを復元しています...",
-    "LoreSourceControl_BranchSwitch": "リビジョンコントロールでブランチを切り替え中..."
   },
   "LoreSourceControlProvider": {
     "ConflictWarningModal_No": "キャンセル",
-    "AcquireConflictTitle": "チェックインが失敗しました：アセットはすでにチェックアウトされています",
     "CloseButton": "閉じる",
+    "AcquireConflictTitle": "Committing Failed: Assets Already Checked Out",
     "ConfirmSubmit": "{0}への送信を確認",
     "ConflictWarningModal_Title": "競合する変更",
     "ConflictWarningModal_CheckBoxText": "今後表示しない",
@@ -2662,7 +3082,7 @@
     "UnsupportedOperation": "操作「{OperationName}」はリビジョン コントロール プロバイダ「{ProviderName}」でサポートされていません",
     "LoreStatusText": "ProjectRoot：{ProjectRoot}",
     "LoreStatusTextWithBranch": "ProjectRoot: {ProjectRoot}\nブランチ: {Branch}",
-    "LoreStatusTextList": "ProjectRoots:\n",
+    "LoreStatusTextList": "Projects:\n",
     "ConflictWarningModal_Yes": "競合を確認",
     "ConflictWarningModal_Message": "一部の変更が最新のリビジョンと競合しています\n\n続行するには、競合を確認し、保持する変更を決定してください",
     "LoreEditorLoggedOut": "Lore 環境に接続していません\nエディタにログインしてください",
@@ -2671,7 +3091,7 @@
     "LoreProjectMissing": "Lore プロジェクトが初期化されていません",
     "LoreServerMaintenance": "Lore サーバーは現在メンテナンス中です",
     "NoSCCThreads": "リビジョン コントロール コマンドの処理に利用できるスレッドがありません",
-    "AcquireConflictText": "別のユーザーによってチェックアウト済みの次のアセットに変更を加えました この問題を解決するには：\n\n\t<RichTextBlock.BoldHighlight>1</>.  チームメイトに変更をチェックインするように依頼します\n\t<RichTextBlock.BoldHighlight>2</>.  最新のリビジョンに同期します。 これにより、ローカルの変更と、チームメイトによって加えられた変更の間の競合が発生します。\n\t<RichTextBlock.BoldHighlight>3</>.  競合を解決します。\n\t<RichTextBlock.BoldHighlight>4</>.  変更をチェックインします。\n\n<RichTextBlock.BoldHighlight>ヒント</>：今後の競合を回避するには、常に最新バージョンに同期し、チェックアウトしてから変更作業を開始します"
+    "AcquireConflictText": "You made changes to the following assets that are checked out by someone else. To resolve this issue:\r\n\r\n\t<RichTextBlock.BoldHighlight>1</>. Ask your teammate to commit their changes.\r\n\t<RichTextBlock.BoldHighlight>2</>. Sync to the latest revision. This will produce conflicts between your local changes and the changes made by your teammate.\r\n\t<RichTextBlock.BoldHighlight>3</>. Resolve the conflicts.\r\n\t<RichTextBlock.BoldHighlight>4</>. Commit your changes.\r\n\r\n<RichTextBlock.BoldHighlight>Tip</>: To avoid conflicts in the future, always sync to the latest version and check out assets before you start making changes."
   },
   "LoreSourceControlSlate": {
     "LoreSourceControlSlateTitle": "Lore",
@@ -2848,7 +3268,8 @@
     "StopMemoryProfiling": "メモリプロファイリングの停止"
   },
   "MetricStatusViewModel": {
-    "NotEnabled": "無効"
+    "NotEnabled": "無効",
+    "Paused": "Paused"
   },
   "MinimapCaptureRequirements": {
     "NoCapturingFutureVersions": "ミニマップのキャプチャ要件はシッピング バージョンに関連付ける必要があります",
@@ -2907,6 +3328,9 @@
     "MissingDefinition": "{0}：参加者定義{1} がありません",
     "InvalidDefinition": "{0}：参加者定義 {1} はこの使い方では無効です"
   },
+  "PawnPluginLoadingNotification": {
+    "LoadingPawn": "Loading pawn..."
+  },
   "Perk Asset Creation Tool": {
     "PerkCreationFailed": "Perk 作成中にエラーが発生しました。出力ログを確認してください"
   },
@@ -2915,9 +3339,27 @@
     "PerkDirectoryPicker": "Perk ディレクトリ",
     "Instructions": "以下の Perk 情報を入力してください。すべての情報が正しく入力されていることを確認してから、下部にある [Create Assets... (アセットを作成...)] でアセットを作成します"
   },
-  "PrefabToolset": {
-    "BreakPrefabInstance": "プレハブインスタンスを分割",
-    "ResetPrefabInstance": "プレハブインスタンスをリセット"
+  "PlayerAugment": {
+    "DataValidation.PlayerAugment.CollectionEntryTagMismatch": "CollectionEntryTag does not match 'PlayerAugment.Collection'."
+  },
+  "PlaysetGeneration": {
+    "PlaysetExcludedActor": "'{0}' {1} actor was excluded from the {2} playset",
+    "PlaysetGenerationDuringAssetDiscovery": "Cannot generate playset during asset discovery",
+    "GeneratePlayset_UpdateProps": "Creating/updating playset props...",
+    "WorldPlaysetGenerationQueue": "Generating World Playset(s)...",
+    "GenerateAllPlaysetsInTheGame": "Generating all playsets in the game",
+    "PlaysetGenerationQueue": "Generating multiple playsets...",
+    "GeneratePlayset": "Generating playset from level {0}",
+    "GeneratePlayset_UpdateProp": "Generating playset prop {0}",
+    "PlaysetPropsGenerationQueue_GeneratePlayset": "Generating playset {0} ({1} of {2})",
+    "GeneratePlayset_SaveRecords": "Generating save records...",
+    "GeneratePlaysetPropThumbnail": "Generating thumbnail for playset prop {0}",
+    "PPIDThumbnailGenerationQueue": "Generating {0} playset props thumbnails",
+    "PlaysetPropsGenerationQueue_LoadLevel": "Loading playset level {0} ({1} of {2})",
+    "GenerateAllPlaysetsInTheGame_LoadPlayset": "Loading playset {0}",
+    "PlaysetGenerationLog": "Playset Generation",
+    "PlaysetGenerationPage": "Playset Generation",
+    "GeneratePlayset_SavingProps": "Saving {0} playset props..."
   },
   "PriorityColumnEditor": {
     "Edit Float Value": "浮動小数値を編集",
@@ -2975,6 +3417,7 @@
   },
   "QuestDefinitionAsset": {
     "EmptyTemplateId": "1つ以上の目標、報酬、拡張のテンプレートIDが空になっています。IDが生成されるまで、永続化に使用する照合キーがありません",
+    "InvalidStaticStorageLocation": "StaticStorageLocation '{0}' is invalid; it must be 1-30 lowercase letters, digits, and underscores only.",
     "DuplicateTemplateId": "このクエスト内で、テンプレートID「{0}」が{1}回使用されています。IDは一意である必要がありますIDの比較では大文字と小文字は区別されません"
   },
   "QuestEditorBulkEditViewModel": {
@@ -2985,6 +3428,9 @@
   "QuestEditorHeader": {
     "CreateNewQuestAsset": "クエストを新規作成",
     "MakeNextInTheSeries": "シリーズの次を作成"
+  },
+  "QuestViewTests": {
+    "OptionalDisplayText": "Localized quest display text"
   },
   "ResetToDefaultsButton": {
     "ResetToDefaultToolTip": "このプロパティをデフォルト値にリセットします"
@@ -3106,11 +3552,13 @@
     "ShowTooltip": "グリッドの要素の可視性を切り替え"
   },
   "SGridView": {
-    "TooltipCell": "セル: X={0} Y={1}",
+    "TooltipCellBounds": "Cell Bounds: {0}",
+    "TooltipCellCenter": "Cell Center: {0}",
+    "TooltipCellIndex": "Cell Index: X={0} Y={1}",
     "EnergySaverDisable": "無効化",
     "WarningPopupDismiss": "閉じる",
-    "EnergySaverBanner": "エネルギー節約モードが有効になっているため、パフォーマンス追跡に影響が出る可能性があります最高の結果を得るには、オフにしてください",
-    "TooltipLocation": "位置: {0}",
+    "EnergySaverBanner": "Energy Saving Mode is enabled, so sensitive metrics are paused. Turn it off to resume.",
+    "TooltipSampleLocation": "Location: {0}",
     "WorldPartitionBannerSampled": "マップ メモリは、可能な限り少ないサンプル数で World Partition セルの交差でサンプリングされます",
     "TooltipNormalizedValue": "NormVal: {0}",
     "WorldPartitionBannerDismiss_ToolTip": "この警告の表示を停止します",
@@ -3118,9 +3566,9 @@
     "PublishMemoryWarning": "マップが許可されている以上のメモリを使用しています\nメモリ計算を開いて、どのアセットが最も多くのメモリを使用しているかを確認してください",
     "FrameTimeWarning": "この位置はしきい値が許可するよりも高くなっています\nTiming Insights のキャプチャを開始し、ボトル ネックがどこにあるかを調査してください",
     "MemoryUsageWarning": "この位置はしきい値が許可するよりも多くのメモリを平均で使用しました\nメモリ スナップショット を開き、どのアセットが最も多くのメモリを消費しているかを確認します",
-    "EnergySaverDisable_ToolTip": "パフォーマンス追跡を改善するため、クライアントでエネルギー節約をオフにします\nゲーム内設定メニューから再度有効にすることができます",
+    "EnergySaverDisable_ToolTip": "Turn off Energy Saving in the client to resume the paused metrics.\nYou can re-enable it from the in-game Settings menu.",
     "TooltipValue": "値:{0}",
-    "WorldPartitionBanner": "ワールド ストリーミングが無効ですヒートマップはマップ全体に対して 1 つのセルを表示しています",
+    "WorldPartitionBanner": "World Streaming is disabled. Map memory is shown as one sample point for the whole map.",
     "WarningPopupGenericMessage": "プレイリストはこの位置でしきい値が許可するよりも平均で高くなっています",
     "ZoomSpeed": "ズーム速度: {0}x",
     "ZoomLevel": "{0}x"
@@ -3208,11 +3656,11 @@
     "MergeBranch_ToLabel": "変更後：",
     "BranchCurrentBackup": "現在、この個人のバックアップの変更を扱っています",
     "BranchCurrent": "現在このブランチで作業しています",
-    "BranchPending": "まだチェックインされていない個人のバックアップの変更があります",
+    "BranchPending": "You have changes on personal backups here that are not yet committed.",
     "ArchivedBranchLabel": "[アーカイブ済み] {0}",
     "UnknownBranchName": "[不明]",
     "CreateBranch_OtherProjects_FromBranch": "{0}から",
-    "BranchBackup": "{0}\nチェックインされていない変更を含む個人のバックアップ",
+    "BranchBackup": "{0}\nA personal backup containing changes that have not been committed.",
     "CreateBranch_OtherProjects_SelectedCount": "{Count}個のプロジェクトが選択されました"
   },
   "SLoreSourceControlBranchHistory": {
@@ -3296,7 +3744,7 @@
     "Button_Diff_ToolTip": "このアセットの競合するバージョン間の変更を参照してください",
     "Button_FocusReferenceViewer_ToolTip": "他のコンテンツが使用するものを確認するか、このアセットを参照します",
     "Summary_Size": "サイズ",
-    "ConflictsUpcoming": "一部のローカルの変更がプロジェクトの最新のリビジョンと競合しています これらの問題を確認して対処するために、最新の状態と同期するか、変更をチェックインしてください",
+    "ConflictsUpcoming": "Some of your local changes conflict with later revisions on the project. Sync or Commit to review and address these issues.",
     "ExpandableArea_Summary": "サマリ",
     "Header_AllMine_ToolTip": "「{1}」のリビジョン {0} の変更よりもローカルの競合する変更が優先されます",
     "Header_AllTheirs_ToolTip": "「{1}」のリビジョン {0} の変更はローカルの競合する変更を上書きします",
@@ -3311,6 +3759,8 @@
     "Revision_Text_Extended": "{0}@{1}"
   },
   "SLoreSourceControlSettings": {
+    "AutoBackupOnExternalSave": "Automatically backup changes on external edits",
+    "AutoBackupOnExternalSave_Tooltip": "Automatically backup changes when a file is edited outside the editor, such as Verse or localization files. When disabled, those changes are backed up with the next editor save.",
     "AutoBackup": "保存するたびに自動的に変更内容をバックアップ",
     "AutoBackup_Tooltip": "保存するたびに自動的に変更内容をバックアップします 無効にすると、バックアップは特定のソース管理インタラクションが行われた場合にのみ実行されます",
     "AutoCheckout": "編集時にファイルを自動的にチェックアウト",
@@ -3318,7 +3768,8 @@
     "AutoUndo_Tooltip": "チェックアウトできないアセットに対する操作を自動的に元に戻します",
     "AutoUndo": "チェックアウト失敗時に操作を自動的に元に戻す",
     "AutoCheckOutDisabled_ToolTip": "この設定は適用されず、巻き戻された状態では変更できません",
-    "AutoUndoDisabled_ToolTip": "この設定は適用されず、巻き戻された状態では変更できません"
+    "AutoUndoDisabled_ToolTip": "この設定は適用されず、巻き戻された状態では変更できません",
+    "AutoBackupOnExternalSaveDisabled_ToolTip": "This setting requires automatic backups to be enabled."
   },
   "SLoreSourceControlWidgets": {
     "InvalidComboEntryText": "<<Invalid option>>"
@@ -3336,6 +3787,16 @@
     "FieldSize": "サイズ",
     "FieldType": "タイプ",
     "FieldVersePath": "Verseパス"
+  },
+  "SMemoryCalculationGridView": {
+    "LegendBudget": "Budget",
+    "NoResult": "Calculate memory to view the spatial grid",
+    "LegendModeToolTip": "Choose how sample point memory maps to the legend colors",
+    "LegendBudgetToolTip": "Colors are relative to the memory budget, with points over budget shown past the threshold",
+    "LegendSampleRangeToolTip": "Colors run from the lowest to the highest sample point",
+    "PointToolTip": "Memory loaded here: {0}",
+    "LegendSampleRange": "Sample Range",
+    "ClusterToolTip": "{0} sample points, up to {1} loaded"
   },
   "SMemoryCalculationPanel": {
     "PeakUnknown": "--",
@@ -3366,7 +3827,6 @@
     "FooterWorstLocationTip": "{0}\nアクティブなビューポートをメモリ使用量が最も多い場所に移動しますアクティブなビューポートをメモリ使用量が最も多い場所に移動します。テーブルの対象範囲やフィルターの影響は受けません",
     "FooterAlwaysLoaded": "{0} が常にロードされます",
     "VerdictAvailable": "{0} モリが利用可能です",
-    "FooterBudgetUsage": "予算のうち {0} が使用されています",
     "VerdictOver": "{0}メモリ制限を超えています",
     "FooterSamples": "{0} 個の位置がサンプリングされています",
     "FooterPackages": "{0} 個のパッケージ",
@@ -3381,6 +3841,11 @@
     "AllScope_Tip": "ロードされる場所に関係なく、マップ上の全てのパッケージを表示します",
     "WaitingForCalculation": "計算を待機中...",
     "PeakScope": "最悪の場所"
+  },
+  "SMemoryCalculationToolbarLabel": {
+    "UnknownMapMemory": "???",
+    "MapMemoryToolTip": "Displays the peak map memory usage of your cooked project.\nClick to open Memory Calculation.",
+    "MapMemoryLabel": "Map Memory:"
   },
   "SMetricsTreeView": {
     "HeaderCheckBoxTooltip": "全てのメトリクスを有効または無効にします",
@@ -3445,7 +3910,7 @@
     "TakeALookButton": "見てみる",
     "CaptureSourceDescription": "セッションの起動時にアップデートされます",
     "EmptyHeaderWaitingForGameMode": "ゲーム モードを待機中",
-    "PopupStatusEnergySaver": "省エネルギー モードのソースを検出しました サンプリングしたメトリクスが調整され、信頼できなくなる可能性があります！",
+    "PopupStatusEnergySaver": "We detected a source that is in Energy Saving Mode. Sensitive metrics are paused until it is turned off.",
     "PopupStatus": "プレイテスト中にパフォーマンスの問題を検出しました"
   },
   "SProfilerView": {
@@ -3453,7 +3918,7 @@
     "ModeSegmentedControl_Live_ToolTip": "実行中のゲーム インスタンスに接続して空間メトリクスをキャプチャします",
     "ModeSegmentedControl_Publish_Label": "エディタ",
     "EnergySaverIndicator_Label": "省電力モード",
-    "EnergySaverIndicator_ToolTip": "省エネルギー モードが検出されました サンプリングしたメトリクスが信頼できない可能性があるため、監視が停止します\nクライアントを再フォーカスするか、ゲーム設定で省エネルギーを無効にします",
+    "EnergySaverIndicator_ToolTip": "Energy Saving Mode has been detected. Sensitive metrics are paused as their samples may be unreliable.\nPlease refocus the client or disable Energy Saving in the Game Settings.",
     "ModeSegmentedControl_Live_Label": "ライブ",
     "ClientSessionSelector_NoRemote": "ライブ セッションが利用できません",
     "ClientSessionSelector_ToolTip_NoRemote": "ライブ セッションが利用できません",
@@ -3503,34 +3968,44 @@
   "STagValidationDialog": {
     "MultipleValues": "(複数の値)",
     "NoneOption": "(なし)",
+    "AIApprovalLabel": "AI Approval Status",
     "ApplyButton": "適用",
     "DialogTitle": "検証タグを割り当て",
     "CancelButton": "キャンセル",
     "ExcludeLabel": "除外",
     "ExcludeLabelTooltip": "タグ検証チェックからこのアセットを除外します",
     "GeneralSection": "一般",
+    "AIGeneratedLabel": "Is AI Generated",
     "ProtoLabel": "プロトタイプである",
     "ProtoLabelTooltip": "このアセットをプロトタイプとしてマークし、タグ検証の対象から除外します",
     "NoneTagTooltip": "検証タグが割り当てられていません",
     "OptionsSection": "オプション",
+    "AIApprovalLabelTooltip": "Review state of the AI-generated content. Only editable once Is AI Generated is Yes.",
     "TagLabel": "検証ログ",
+    "AIGeneratedLabelTooltip": "Whether this asset was produced with AI assistance. Unknown means nobody has assessed it yet.",
     "TagTooltipFormat": "{0}\n\n使用回数:          {1}\n頂点複雑度:    {2}\nコリジョン複雑度: {3}"
   },
   "SValkyrieCreateBuildOptionsDialog": {
     "NativeLanguageToolTip.Projects": "\nこれは次のプロジェクトに影響します：",
-    "UploadToForkWarning.Footer": "\nこの操作は、このフォークを利用しているユーザーに影響します",
     "NativeLanguageToolTip.Project": "  • {0}",
     "CommitMessageLabel": "このバージョンのコンテンツの説明を追加します (任意指定)",
-    "UploadToForkWarning.Header": "次のコンテンツをフォーク「{0}」にアップロードしますか？\n",
     "MemoryCheckWarning": "クリエイター ポータルで公開する前に、メモリ計算を起動する必要があります。\n最終的なプライベート バージョンを作成し、プロジェクトのメモリをチェックしてからここに戻ってください。\nクリエイター ポータルでメモリ計算結果が更新され、プロジェクトを公開できるようになります。\n<a id=\"memory_management_docs\" href=\"{0}\" style=\"ValkyrieEditor.HyperlinkStyle\">詳細情報</>",
     "BuildLocalizationLabel": "ローカライゼーションのビルド",
+    "ForkUpload.BuildLocalizationLabel": "Build Localization",
     "ValidationError.NoNativeLanguage": "ローカライゼーションのビルドが有効になっていますが、ネイティブ言語が指定されていません\n[ローカライゼーションのビルド]を無効にするか、[ネイティブ言語]を選択してください。",
     "Button.Cancel": "キャンセル",
     "NativeLanguageToolTip": "ソース テキストが作成されている言語を選択します",
     "Button.Continue": "続ける",
     "Title": "ビルドを作成",
-    "MemorySamplingWarning": "プライベート バージョンがアップロードされるとメモリ計算が自動的に開始されます。",
+    "ForkUpload.DescriptionLabel": "Description (Optional)",
+    "ForkUpload.DestinationForkLabel": "Destination Fork",
+    "MemorySamplingWarning": "Memory calculation will automatically launch after the project is uploaded.",
+    "ForkUpload.NativeLanguageLabel": "Native Language",
     "NativeLanguageLabel": "ネイティブ言語：",
+    "UploadToForkNotice": "Pushing content to the selected fork below will impact other users. Ensure you have reviewed the content you are about to push.",
+    "ForkUpload.ProjectNameColumn": "Source Projects",
+    "ForkUpload.ForkSelectionToolTip": "The fork the projects will be pushed to",
+    "ForkUpload.VersePathColumn": "Verse Path",
     "BuildLocalizationToolTip": "プロジェクト コンテンツをアップロードする前にローカライゼーション データをエクスポートし、自動ローカライゼーションを実行するかどうか\n注：これをプロジェクトで無効にするには、[Project Settings (プロジェクト設定)] -> [Automatically Build Localization (ローカライゼーションの自動ビルド)] を参照してください",
     "PreparePlatformDataNotice": "プロジェクトのコンテンツは、サポートされているすべてのプラットフォームで使用できるように準備されます。これには数分かかる場合があります"
   },
@@ -3587,6 +4062,8 @@
   },
   "SValkyrieProjectSize": {
     "UnknownDownloadSizePlaceholder": "???",
+    "BaseGameDownloadSizeLabel": "Base Game Download:",
+    "BaseGameDownloadSizeTooltip": "Base game content this project uses that players download on demand.\nIt does not count toward the Download Size limit.",
     "MenuTooltip.Browse": "選択したアイテムへ移動",
     "MenuLabel.Browse": "ブラウズ...",
     "EngineVersionMismatchPlaceholder": "別のエンジン バージョンでビルドされています セッションを起動してリフレッシュします",
@@ -3663,7 +4140,10 @@
     "SetVersePathButton": "Verseパスを設定"
   },
   "SValkyriePublishingReport": {
+    "ValidatedUpload_OutOfDate": "A newer upload has not been validated.",
     "ReportWaitingText": "アップロード待機中",
+    "ReportWaitingForValidationText": "Awaiting Validation",
+    "LastUpload_ValidateTooltip": "Check whether the last upload is ready to publish",
     "ReportWarningText": "警告付きで完了",
     "ContextMenu_Copy": "コピー",
     "PrivateLinkCode_CopyButton": "コピー",
@@ -3671,6 +4151,10 @@
     "CheckHeaderWarningAndFailureText": "クリエイターポータルへの公開が以下の問題によりブロックされています:",
     "ReportFailText": "失敗、対応が必要",
     "ReportIPText": "処理中...",
+    "PublishingReport_LastUploadLabel": "Last Upload: ",
+    "WaitingOnLastUploadText": "Launch or update a session, or push to a fork, then validate the last upload.",
+    "LastUpload_ValidateDisabledTooltip": "Launch or update a session, or push to a fork, to have an upload to validate",
+    "LastUpload_None": "No Recent Upload",
     "PrivateLinkCode_None": "最近のアップロードはありません",
     "MemoryCheck_OpenMemoryCalculation": "メモリ計算を開く",
     "MemoryCheck_OpenMemoryCalculationToolTip": "メモリ計算を開いて、どのアセットが最も多くのメモリを使用しているかを確認してください",
@@ -3678,13 +4162,15 @@
     "MemoryCheck_OpenSpatialProfilerToolTip": "空間プロファイラを開いて、マップのどの部分でメモリが使用されているかを確認します",
     "ReportPassText": "合格、公開可能",
     "PublishingReport_PrivateLinkCodeLabel": "プライベートリンクコード: ",
-    "PublishingReportDisabled_ChecksHeader": "レポートの公開は現在無効です 以下のデータは最新ではありません",
-    "Unavailable": "レポートの公開は一時的に利用できません 後でもう一度お試しください",
     "ReportHeaderText": "公開検証",
-    "PublishingReportDisabled_Header": "検証の公開: 現在無効です",
     "CheckHeaderIPText": "チェックが完了すると結果は自動的に更新されます",
     "WaitingOnUploadText": "公開可能かどうかを確認するにはビルドをアップロードしてください",
+    "LastUpload_ValidateButton": "Validate",
+    "ValidatedUpload_Project": "Validated version {0}, uploaded at {1}",
+    "ValidatingUpload_Project": "Validating version {0}, uploaded at {1}",
     "CheckHeaderWaitingText": "検証では以下の項目を確認します:",
+    "LastUpload_Project": "Version {0}, uploaded at {1}",
+    "LastUpload_ValidateUploadingTooltip": "Wait for the upload in progress to finish",
     "CheckHeaderPassText": "プロジェクトは公開可能な状態です",
     "ReportJoinedText": "{0}: {1}"
   },
@@ -3798,6 +4284,9 @@
     "ToolTip_Cooking": "全てのモジュールがクックされ、サーバーがコンテンツをロードするまでお待ちください",
     "StepToolTipFormat": "{0}: {1}\n{2}"
   },
+  "SValkyrieTeamPicker": {
+    "TeamSearchHint": "Search"
+  },
   "SVerbDebugger": {
     "AdditionalFilters": "追加フィルター",
     "Clear": "クリア",
@@ -3865,14 +4354,10 @@
     "VkContentResolutionTree": "コンテンツの解決ツリー",
     "VkContentResolutionViewer": "コンテンツの解決ビューアー",
     "VkContentResolutionViewerCopyAllInfo": "全ての情報をコピー",
-    "VkForkCommands_CopyForkId": "フォークIDをコピー",
-    "VkForkCommands_CopyInfo": "フォーク情報をコピー",
     "VkContentResolutionTree_CopyInfo": "情報をコピー",
     "VkContentResolutionTree_CopyModuleId": "モジュール ID をコピー",
     "VkContentResolutionTree_CopyVersePath": "Verse パスをコピー",
     "VkContentResolutionViewerCopyAllInfoTooltip": "全てのコンテンツの解決情報をクリップボードにコピーします",
-    "VkForkCommands_CopyForkIdTooltip": "選択されたフォーク ID をクリップボードにコピーします",
-    "VkForkCommands_CopyInfoTooltip": "選択されたフォーク情報をクリップボードにコピーします",
     "VkContentResolutionTree_CopyModuleIdTooltip": "選択したモジュールの ID をクリップボードにコピー",
     "VkContentResolutionTree_CopyVersePathTooltip": "選択したモジュールの Verse パスをクリップボードにコピー",
     "VkContentResolutionTree_CopyInfoTooltip": "選択されたモジュール情報をクリップボードにコピーします",
@@ -3881,14 +4366,13 @@
     "BuildForkError": "ビルドフォーク「{0}」が見つかりませんでした",
     "ModuleCreationDateTime": "作成日付:{0}",
     "PillDepsLive": "ライブ公開された依存関係:",
-    "PillDepsFork": "フォークにアップロードされた依存関係{0}：",
+    "PillDepsFork": "Dependencies pushed to fork {0}:",
     "ModuleDeps": "依存関係:",
     "ModuleDescription": "説明:{0}",
     "WsIdHint": "フォークIDを入力",
     "OrgWsNameHint": "フォーク名を入力",
     "ContentIdHint": "Verse パスを入力、島のコードまたはモジュール ID",
     "ForkHeader": "フォーク",
-    "FVkForkStack": "フォークスタック",
     "WsActiveDesc": "コンテンツを解決するためにエディタが使用するフォーク",
     "ModuleFork": "フォーク:{0}",
     "InvalidForkId": "無効なフォークID 有効な GUID を入力してください",
@@ -3926,10 +4410,6 @@
     "ModuleVersePath": "Verseパス:{0}",
     "VkContentResolutionTree_ViewOnContentService": "コンテンツサービスに表示",
     "VkContentResolutionTree_ViewOnEpicenter": "Epicenterで表示",
-    "VkForkCommands_ViewOnContentService": "コンテンツサービスで表示",
-    "VkForkCommands_ViewOnEpicenter": "Epicenterで表示",
-    "VkForkCommands_ViewOnContentServiceTooltip": "コンテンツ サービス ウェブサイトの選択されたフォークを表示します",
-    "VkForkCommands_ViewOnEpicenterTooltip": "Epicenterウェブサイトで選択したフォークを表示",
     "VkContentResolutionTree_ViewOnContentServiceTooltip": "コンテンツ サービスウェブサイトに選択されたモジュールを表示します",
     "VkContentResolutionTree_ViewOnEpicenterTooltip": "Epicenterウェブサイトで選択したモジュールから解決されたコンテンツを表示します",
     "NotLoggedIn": "このツールを使用するにはログインする必要があります",
@@ -3939,11 +4419,15 @@
   },
   "SVkForkSelector": {
     "LastUsedForkTag": "(最後に使用)",
+    "ActiveForkChanged": "Active fork changed to '{0}'",
     "ForkGroupBackend": "バックエンド",
     "ForkGroupBuild": "ビルド",
     "ForkGroupById": "ID別 ({0})",
+    "ChangingFork": "Changing fork...",
     "ForkGroupCommandLine": "コマンドライン",
+    "ActiveForkChangeFailed": "Could not change the active fork",
     "EnteredForkLookupFailed": "そのフォークを検索できませんでしたもう一度お試しください",
+    "CreateForkEntryText": "Create a fork",
     "LoadMoreForks": "さらに読み込み",
     "LoadingMoreForks": "ロード中...",
     "EnteredForkNotFound": "その ID のフォークはありません",
@@ -3953,6 +4437,7 @@
     "ForkSearchHint": "検索",
     "ForkSearchOrIdHint": "名前またはIDで検索",
     "ForkGroupTeam": "チーム",
+    "ForkSelectorNotLoggedInTooltip": "You are not logged in. Log in to select a fork.",
     "EnteredForkAccessDenied": "そのフォークにアクセス権がありません"
   },
   "SVkProjectDuplicationDialog": {
@@ -3986,6 +4471,287 @@
   "SearchableStringComboBox": {
     "Input": "入力"
   },
+  "SelectorFileDiagnosticCodes": {
+    "DuplicateNameDisplay": "Duplicate Name",
+    "HostPlatformCaveatDisplay": "Host Platform Caveat",
+    "InvertedMeshLodDisplay": "Inverted Mesh LOD",
+    "MalformedBulkDataDisplay": "Malformed Bulk Data",
+    "MalformedTextureLodGroupDisplay": "Malformed Texture LOD Group",
+    "MissingDocumentDisplay": "Missing Document",
+    "MissingNameDisplay": "Missing Name",
+    "MoveOnDemandWithMoveToPakDisplay": "Move On Demand With Move To Pak",
+    "MoveOnDemandWithoutFiltersDisplay": "Move On Demand Without Filters",
+    "MoveToPakWithoutNameDisplay": "Move To Pak Without Name",
+    "NoOpFilterDisplay": "No-Op Filter",
+    "StrippedSyntaxDisplay": "Stripped Syntax",
+    "UnexpectedValueTypeDisplay": "Unexpected Value Type",
+    "UnknownBulkDataPropertyDisplay": "Unknown Bulk Data Property",
+    "UnknownKeyDisplay": "Unknown Key",
+    "UnopenableDocumentDisplay": "Unopenable Document",
+    "UnresolvedClassPathDisplay": "Unresolved Class Path"
+  },
+  "SelectorFileDiagnostics": {
+    "UnknownBulkDataProperty": "A bulkData object accepts only minIndex and maxIndex. The extra property was dropped on load, so saving removes it.",
+    "EmptyClassPath": "A class-path entry is empty, so it names no class and would be written to the file as an empty string. Pick a class for it, or delete the row.",
+    "MissingName": "A policy must be named. The name is also the tag the policy's captures are recorded under, so there is no default worth inventing.",
+    "StrippedSyntaxFormat": "Authored text carried {0}. Every reader in the pipeline accepts it, but this editor cannot preserve it - saving rewrites the file without it.",
+    "UnresolvableClassPath": "Class path \"{0}\" does not resolve to a class. If that class exists but is not in this workspace yet, sync and press Validate again. If it has been deleted, the entry has to go: the assigner silently captures nothing for a class it cannot find, so a policy that reads as scoped is not.",
+    "UnopenableDocument": "Document yielded no model and opened read only: {0}",
+    "InvertedMeshLod": "Filter {0} has meshLod minLod {1} greater than maxLod {2}, which selects nothing and is refused outright.",
+    "NoOpFilter": "Filter {0} selects no payload, so it is ignored. classes and recursive are a viable-class gate, not a selection - the filter needs bulkData, bulkOptional, textureDimensions, nanite, meshLod, textureLodGroup, or assetData as well.",
+    "DuplicateName": "Policy name '{0}' is already used by policy {1} in this file, and names must be unique within a file.",
+    "MissingDocument": "Registered path resolves to no readable file: {0}",
+    "UnknownKeyNamed": "The schema declares no key '{0}' at this level, and the assigner refuses an unmapped member outright. It was dropped on load, so saving removes it.",
+    "UnknownKey": "The schema declares no such key at this level, and the assigner refuses an unmapped member outright. It was dropped on load, so saving removes it.",
+    "UnexpectedValueType": "The value is not of the type the schema accepts here. It was coerced on load, where the assigner would have refused it - check what the field now reads before saving.",
+    "StrippedComment": "a comment",
+    "StrippedBoth": "a comment and a trailing comma",
+    "StrippedTrailingComma": "a trailing comma",
+    "MalformedBulkData": "bulkData must be a boolean or an object. The value was dropped, so this filter now selects no bulk payload at all.",
+    "MoveOnDemandWithMoveToPak": "moveOnDemand and moveToPak are mutually exclusive, and this policy sets both. Remove one - moveToPak overrides moveOnDemand where the reader accepts them at all.",
+    "MoveOnDemandWithoutFilters": "moveOnDemand is set but this policy has no filters. It captures and tags packages, and moves no payloads.",
+    "MoveToPakWithoutName": "moveToPak needs a name. It is a postfix appended to each payload's assigned chunk - 'MyCustomPak' turns pakchunk50 into pakchunk50MyCustomPak.",
+    "MalformedTextureLodGroup": "textureLodGroup must be a string or an array of strings. The value was dropped.",
+    "CodedMessageFormat": "{0}: {1}"
+  },
+  "SelectorFileEditor": {
+    "SelectorFileEditorTabToolTip": "Edit the on-demand selector files registered under [OplogChunkAssignment].",
+    "PolicyTabToolTip": "Edit the selected file's policies.",
+    "SimulateTabDeferred": "Not yet implemented - see UE-392406 follow-up.",
+    "SimulateTabToolTip": "Not yet implemented - see UE-392406 follow-up.",
+    "PolicyTab": "Policy",
+    "SelectorFileEditorTabTitle": "Selector File Editor",
+    "SimulateTab": "Simulate",
+    "SimulateDeferred": "Simulating a selector file against an oplog is not implemented yet.\n\nThe tab is present so the strip's geometry does not shift when simulation lands."
+  },
+  "SelectorFileEditorSession": {
+    "SaveFailed": "Could not write '{0}'. The file may be read-only or not checked out.",
+    "CreateWriteFailed": "Could not write {0}.",
+    "SaveFailedWrite": "This document yielded a model that failed to write.",
+    "SaveNotEditable": "This document yielded no model, so there is nothing to save.",
+    "HostPlatformCaveat": "This list is the editor host platform's resolution of [OplogChunkAssignment] +SelectorFile. Another target platform's <Platform>Game.ini may add entries to the array or clear it.",
+    "CreateExistsInConfig": "{0} already exists in a config. Open it instead, or choose another name.",
+    "CreateExists": "{0} already exists. Open it instead, or choose another name.",
+    "CreateOutsideProject": "{0} is outside the project directory, so it could not be registered.",
+    "CreateReopenFailed": "{0} was written but did not open: {1}"
+  },
+  "SelectorFileMessageLog": {
+    "NavigateActionName": "Go to policy",
+    "SelectorFileLog": "Selector Files",
+    "NavigateActionDescription": "Show this diagnostic's policy in the Selector File Editor.",
+    "SourceFormat": "{0} at {1}",
+    "CodedMessageFormat": "{0}: {1}"
+  },
+  "SelectorFileNotImplemented": {
+    "Title": "Not Implemented"
+  },
+  "SelectorFileStatusBar": {
+    "CountSeparator": " | ",
+    "ConfigLocation": "Config/DefaultGame.ini | [OplogChunkAssignment]",
+    "RcAvailable": "Connected to {0}.",
+    "NoDiagnostics": "No diagnostics",
+    "RevisionControl": "Revision Control",
+    "RevisionControlSection": "Revision Control",
+    "RcDisabled": "Revision control is not connected.",
+    "RevisionControlToolTip": "Revision control state for the workspace. Read only - checking a file out is not available here.",
+    "ConfigLocationToolTip": "The +SelectorFile array this window lists is read from the [OplogChunkAssignment] section of Config/DefaultGame.ini, as the editor host platform's config hierarchy resolves it.",
+    "RcReadOnly": "The selected file's state is shown in the toolbar. Checking a file out is not available here.",
+    "DiagnosticClusterToolTip": "Warnings and errors across every open file. Click to open the Selector Files message log, which the toolbar's Validate and each save write into.",
+    "RcUnavailable": "{0} is configured but not reachable.",
+    "ModifiedCount": "{0} modified",
+    "ErrorCount": "{0} {0}|plural(one=error,other=errors)",
+    "FileCount": "{0} {0}|plural(one=file,other=files)",
+    "PolicyCount": "{0} {0}|plural(one=policy,other=policies)",
+    "WarningCount": "{0} {0}|plural(one=warning,other=warnings)"
+  },
+  "SelectorFileToolbar": {
+    "BlockingCaptionEditorOnly": "Both readers tolerate an unresolved class path. This editor refuses it anyway, so a deleted class is forced out of the file rather than sitting in it unnoticed.",
+    "ScCheckedOut": "Checked out",
+    "ScCheckedOutOther": "Checked out by {0}",
+    "RevertEnabled": "Discard unsaved changes to {0} and reload it from disk.",
+    "Help": "Help",
+    "RevertNoSelection": "No file is selected in the Policy tab.",
+    "SaveNoSelection": "No file is selected in the Policy tab.",
+    "ScNoSelection": "No file selected",
+    "SaveAllNothingDirty": "No open file has unsaved changes.",
+    "ScUnknownToolTip": "No revision control state is cached for this file yet. Refreshing it is a revision control operation, which this window does not perform.",
+    "ScNotInDepot": "Not in depot",
+    "ScReadOnly": "Read only",
+    "ValidateToolTip": "Revalidate every open file and show the results in the Message Log.",
+    "Revert": "Revert",
+    "ScOffToolTip": "Revision control is not connected, so no state is available for the selected file.",
+    "ScOff": "Revision control off",
+    "Save": "Save",
+    "SavePage": "Save",
+    "SaveAll": "Save All",
+    "SaveBlockedPage": "Save Blocked",
+    "SaveAllEnabled": "Save every open file that has unsaved changes.",
+    "SaveEnabled": "Save {0}.",
+    "ScNoSelectionToolTip": "Select a file in the Policy tab to see its revision control state.",
+    "HelpToolTip": "Selector files are registered under [OplogChunkAssignment] +SelectorFile in Config/DefaultGame.ini, and the schema they must satisfy is Engine/Source/Programs/AutomationTool/Scripts/Oplog/SelectorFile.cs. This listing shows the editor host platform's resolution of that array only.",
+    "ScUnknown": "State unknown",
+    "BlockingCaptionAssignerRefuses": "The assigner refuses a file in this state outright, so saving it would break the build rather than produce something it could read.",
+    "HelpDeferred": "There is no documentation page for the selector-file schema to open yet.\n\nSelector files are registered under [OplogChunkAssignment] +SelectorFile in Config/DefaultGame.ini, and the schema they must satisfy is Engine/Source/Programs/AutomationTool/Scripts/Oplog/SelectorFile.cs.",
+    "ScWritableToolTip": "This file is in revision control and not checked out, but it is writable on disk.",
+    "ScReadOnlyToolTip": "This file is in revision control and not checked out, so it is read only on disk and a save will fail. Checking it out is not available here.",
+    "ScNotInDepotToolTip": "This file is not in revision control. Saving writes it in place.",
+    "Validate": "Validate",
+    "ValidatePage": "Validate",
+    "ScWritable": "Writable",
+    "ScCheckedOutToolTip": "You have this file checked out, so a save can write it.",
+    "WithheldToolTipFormat": "{0}\n\n{1}",
+    "BlockedByRootDiagnostic": "{0} blocks saving {1}: {2}",
+    "RevertNotDirty": "{0} has no unsaved changes to discard.",
+    "SaveNotDirty": "{0} has no unsaved changes.",
+    "ScCheckedOutOtherToolTip": "{0} has this file checked out. Saving may fail, and resolving it is not something this window does.",
+    "SaveMissing": "{0} is registered under +SelectorFile but resolves to no readable file.",
+    "BlockedByPolicyDiagnostic": "{0} on policy '{1}' blocks saving {2}: {3}",
+    "SaveNotEditable": "{0} yielded no model, so it opened read only and there is nothing to write."
+  },
+  "SelectorFileTree": {
+    "UnregisteredFile": "(not registered)",
+    "UnnamedPolicy": "(unnamed)",
+    "AddFile": "Add File",
+    "AddPolicy": "Add Policy",
+    "AddPolicyTransaction": "Add Selector Policy",
+    "AllowEnginePaths": "Allow Engine Paths",
+    "AddPolicyToolTip": "Append a policy to the selected file.",
+    "AddFileFailedTitle": "Could Not Create Selector File",
+    "AddFileDialogTitle": "Create Selector File",
+    "AddFileToolTip": "Create a selector file and open it. Registering it under +SelectorFile is still manual.",
+    "AddFileRegisterByHand": "Created {0}.\n\nNothing reads it yet. To make it live, add this line under [OplogChunkAssignment] in Config/DefaultGame.ini:\n\n{1}\n\nRegistering from the editor is not implemented yet, so this step is manual. The file is marked 'not registered' in the tree until you reopen the editor with the entry in place.",
+    "DeleteItem": "Delete",
+    "DeleteSelection": "Delete Selected {0}|plural(one=Policy, other=Policies)",
+    "FooterFileLabel": "File",
+    "AddFileExistsTitle": "File Already Exists",
+    "ActionInstalledToolTip": "Forces the payloads this policy selects into the installed build.",
+    "SearchPoliciesToolTip": "Hide rows that do not match. Order is never changed - it is load-bearing to the assigner.",
+    "ItemActionsHeading": "Modify Policy",
+    "ActionOnDemandToolTip": "Moves the payloads this policy selects on-demand.",
+    "ActionUnsetToolTip": "No on-demand opinion. Unset leaves baseline placement alone.",
+    "AllowEnginePathsCaption": "Off excludes /Engine and engine plugins. Inert on the EVO assigner.",
+    "RefreshConfigToolTip": "Re-read [OplogChunkAssignment] +SelectorFile from Config/DefaultGame.ini on disk. Use this after registering a file by hand. Discards unsaved changes, and asks first if there are any.",
+    "RefreshConfig": "Refresh Config",
+    "DeleteItemTooltip": "Remove the selected item.",
+    "ReorderPolicyTransaction": "Reorder Selector Policy",
+    "SearchPolicies": "Search Policies",
+    "FooterNoDocument": "Select an editable file to author its document-scope fields.",
+    "AddFileCreatedTitle": "Selector File Created",
+    "FramHeaderTitle": "Selector Files",
+    "UnregisteredFileToolTip": "This file is not listed under [OplogChunkAssignment] +SelectorFile, so nothing reads it - not the cook, and not the chunk assigner. Add the entry to Config/DefaultGame.ini to make it live.",
+    "TogglePolicyEnabledTransaction": "Toggle Selector Policy Enabled",
+    "RefreshConfigDirtyTitle": "Unsaved Changes",
+    "PolicyEnabledToolTip": "Whether resolution honours this policy. The cook-time class harvest does not read it.",
+    "RowDiagnosticToolTip": "{0}\n\nOpen the Selector Files message log for every diagnostic on this file.",
+    "DirtyFileNameFormat": "{0} *",
+    "AddFileAlreadyExists": "{0} already exists.\n\nThis editor will not overwrite a selector file. Open it from the tree if it is registered, or choose another name.",
+    "RefreshConfigDiscardsEdits": "{0} selector {0}|plural(one=file has,other=files have) unsaved changes. Reloading the configuration re-reads every file from disk and will discard them.\n\nReload anyway?"
+  },
+  "SelectorPlatformPicker": {
+    "IniPlatformName": "\"{0}\" is an ini-platform name. Expected an UnrealTargetPlatform: {1}. Author \"{2}\" instead - an unrecognized name is a hard parse failure that fails the build.",
+    "UnknownPlatformName": "\"{0}\" is not an UnrealTargetPlatform this editor knows about. Expected one of: {1}. It may also be a platform this machine has no SDK for - an unrecognized name is a hard parse failure that fails the build.",
+    "AddPlatformTransaction": "Add Selector Platform",
+    "AllPlatforms": "All platforms",
+    "NoPlatformsLeft": "Every platform this editor knows about is already listed.",
+    "AddExcludeToolTip": "Exclude another platform.",
+    "AddIncludeToolTip": "Gate this policy to another platform.",
+    "NoneExcluded": "No platforms excluded",
+    "PlatformMenuSection": "Platforms",
+    "RemovePlatformTransaction": "Remove Selector Platform",
+    "RemovePlatform": "Remove this platform.",
+    "IncludePillToolTip": "This policy applies on {0}.",
+    "ExcludePillToolTip": "This policy is skipped on {0}.",
+    "PlatformExamples": "Win64, Android, IOS"
+  },
+  "SelectorPolicyCustomizations": {
+    "UnresolvedClassToolTip": "\"{0}\" names no class this editor has loaded, so the picker above shows None. The path itself is kept exactly as authored. Saving resolves it for real - if it still does not resolve then, the save is blocked and the diagnostic says whether to sync or to remove the entry.",
+    "BandAtMost": "<= {0}{1}",
+    "BandAtLeast": ">= {0}{1}",
+    "BulkDataFormRangeTooltip": "A bounded band of payload slots. Saves as an object.",
+    "ClassesCaption": "A gate, never a selection. Classes narrow which assets the criteria below may act on; a filter carrying only classes selects nothing at all.",
+    "BulkDataFormAll": "All",
+    "BulkDataCaption": "An empty bulk-data object selects NOTHING - it is the same state as `false`. That is the opposite of an empty texture-dimensions object below.",
+    "TextureLodGroupEmptyState": "Any",
+    "ClassesLabel": "Classes (Gate)",
+    "ClearPayloadSlotBoundTransaction": "Clear Payload Slot Bound",
+    "ClearTextureWidthBoundTransaction": "Clear Texture Width Bound",
+    "ClearMinWidthToolTip": "Clear the lower bound, leaving the band unbounded below.",
+    "ClearMaxWidthToolTip": "Clear the upper bound, leaving the band unbounded above.",
+    "ClearPayloadSlotBoundTooltip": "Clear this bound, leaving that end unbounded.",
+    "BulkDataFormAllTooltip": "Every bulk payload of the asset. Saves as \"bulkData\": true.",
+    "FilterRowFilterString": "Filter",
+    "FilterIndexLabel": "Filter {0}",
+    "MeshLodCaption": "Inclusive LOD indices, and implies StaticMesh. Reads like the texture band above, not like bulk data: authoring it at all IS the selection, and with both bounds empty it matches every LOD payload.",
+    "TextureDimensionsCaption": "Inclusive pixel widths, and implies Texture. Authoring the band at all IS the selection: with both bounds empty it matches every mip. Clear the whole row to select no mip.",
+    "PayloadSlotsCaption": "Inclusive, positional - these count payload slots, not pixels. An empty bound is unbounded, and a range with neither bound selects nothing, exactly as None does.",
+    "CriterionOneLodGroup": "LOD group {0}",
+    "CriterionNanite": "Nanite payloads",
+    "BulkDataFormNoneTooltip": "No bulk payload. Saves as \"bulkData\": false. The filter can still select other payloads.",
+    "EmptyClassRowToolTip": "No class picked. An empty entry blocks saving - pick a class, or delete the row with the button at the end of it.",
+    "BulkDataFormNone": "None",
+    "PayloadSlotsLabel": "Payload Slots",
+    "PayloadSlotsSearch": "Payload Slots",
+    "BulkDataFormRange": "Range",
+    "ResolvedClassToolTip": "Resolves to {0}.",
+    "NaniteCaption": "Selects only payloads tagged as Nanite streaming data, and implies StaticMesh. A selection in its own right, ANDed with the rest of the filter.",
+    "BulkOptionalCaption": "Selects only the optional `.uptnl` payloads and leaves the resident `.ubulk` ones alone. A selection in its own right, ANDed with the rest of the filter.",
+    "SetBulkDataFormTransaction": "Set Bulk Data Form",
+    "SetPayloadSlotBoundTransaction": "Set Payload Slot Bound",
+    "SetSelectorClassTransaction": "Set Selector Class",
+    "SetTextureWidthBoundTransaction": "Set Texture Width Bound",
+    "FilterSummaryToolTip": "The criterion this filter is named after. Criteria within one filter are ANDed; across filters they are ORed.",
+    "FilterSummaryNoActionToolTip": "This filter names no payload, so it selects nothing and the resolver ignores it. Classes and Recursive only gate what the other criteria may act on.",
+    "AssetDataCaption": "Unset and false mean the same thing to the resolver. The optional exists only so an authored `false` survives a no-op save.",
+    "CriterionBulkAll": "all bulk payloads",
+    "BoundUnbounded": "any",
+    "PayloadSlotUnbounded": "any",
+    "CriterionAssetData": "asset data",
+    "LodAny": "at any level",
+    "CriterionBulkRange": "bulk slots {0}",
+    "WidthBandUnboundedNote": "matches every mip",
+    "MaxWidthLabel": "max",
+    "PayloadSlotMaxLabel": "max",
+    "CriterionMeshLod": "mesh LODs {0}",
+    "MinWidthLabel": "min",
+    "PayloadSlotMinLabel": "min",
+    "CriterionBulkNone": "no bulk payload",
+    "GateNone": "no class gate",
+    "CriterionNone": "no payload criteria",
+    "WidthAny": "of any width",
+    "CriterionBulkOptional": "optional bulk payloads",
+    "UnitPixels": "px",
+    "CriterionWidth": "textures {0}",
+    "SlotsAny": "unbounded",
+    "ToolTipLinePair": "{0}\n\n{1}",
+    "FilterSummary": "{0} - {1}",
+    "CriterionLodGroups": "{0} LOD groups",
+    "GateSeveral": "{0} classes",
+    "BandBetween": "{0}-{1}{2}"
+  },
+  "SelectorPolicyDetails": {
+    "NoPolicyHeader": "No policy selected",
+    "UnnamedPolicyHeader": "Policy {0} (no name)"
+  },
+  "SelectorPolicyLayout": {
+    "ActionsCategory": "Actions",
+    "FiltersExplainer": "Criteria within one filter are ANDed. Across `filters[]` they are ORed.",
+    "PlatformsCaption": "Empty means all platforms.",
+    "TagWithCaption": "Empty still applies the policy name as a tag.",
+    "FiltersCategory": "FILTERS - WHICH PAYLOADS",
+    "IncludeExactCaption": "Neither `folder` nor `paths` ever matches a package at exactly that path (includeExact: false).",
+    "AssetsEmptyState": "No exact package names",
+    "FolderCaption": "Non-recursive roots. Never matches a package at exactly that path.",
+    "PlatformGatesCategory": "Platform Gates",
+    "PolicyCategory": "Policy",
+    "MoveToPakCaption": "Routes the selection's payloads to a postfixed pak chunk - 'MyCustomPak' turns pakchunk50 into pakchunk50MyCustomPak. The name is required. Mutually exclusive with moveOnDemand above: setting both is refused outright, not resolved in favour of either.",
+    "SelectionCategory": "SELECTION - WHICH ASSETS",
+    "NoPolicySelected": "Select a policy in the files list to edit it.",
+    "PlatformVocabularyCaption": "UnrealTargetPlatform names such as `Win64`, not ini-platform names such as `Windows`.",
+    "EnabledCaption": "Unset defaults to enabled. Honoured by resolution only - the cook-time class harvest does not read it.",
+    "MoveOnDemandCaption": "Unset leaves baseline placement alone. False forces the payload installed.",
+    "PathsCaption": "`*` / `?` glob within a segment - trailing `...` recurses - `regex:` prefix",
+    "SelectionExplainer": "`assets[]` unions in. `searchClasses` intersects with `folder[]` / `paths[]` - that intersection is what keeps a class seed scoped."
+  },
   "SidecarSys": {
     "NoServicePerms": "サーバーに対するサービス権限が見つかりません"
   },
@@ -4001,11 +4767,7 @@
     "ColumnVariable": "変数"
   },
   "SourceControl": {
-    "SourceControl_ResolvingConcluding": "リビジョン コントロールのファイルを解決中...",
-    "SourceControl_GetSnapshotFileList": "リビジョンコントロールでリビジョンのデルタリストを取得しています…",
-    "SourceControl_ResolvingMine": "リビジョン コントロールのファイルを解決中...",
-    "SourceControl_ResolvingTheirs": "リビジョン コントロールのファイルを解決中...",
-    "SourceControl_PromoteSnapshot": "リビジョンを最新の内容に復元しています..."
+    "SourceControl_GetSnapshotFileList": "リビジョンコントロールでリビジョンのデルタリストを取得しています…"
   },
   "SourceControl.HistoryWindow.Menu": {
     "GetRevision": "このリビジョンを同期",
@@ -4123,6 +4885,7 @@
     "AllSupportedFiles": "すべてのサポート済みファイル",
     "CSVProfilerFiles": "CSVプロファイラファイル",
     "LoadingFiles": "ファイルをロード中...",
+    "WorldBounds2DFmt": "Min=({0}) Max=({1})",
     "OpenFilesTitle": "ファイルを開く...",
     "OpenFileTitle": "ファイルを開く...",
     "SampleFiles": "サンプルファイル",
@@ -4170,25 +4933,20 @@
     "TagValidationSectionLabel": "タグ検証"
   },
   "TagValidationContentBrowserFilter": {
+    "AIApprovedFilterName": "AI Approved",
+    "IsAIGeneratedFilterName": "AI Generated",
+    "AIGeneratedUnknownFilterName": "AI Provenance Unknown",
     "CategoryTooltip": "割り当てられた検証タグ、またはそれらに設定された検証フラグによってアセットをフィルタリングします",
     "IsProtoFilterName": "プロトタイプである",
+    "IsAIGeneratedFilterTooltip": "Show only assets marked as produced with AI assistance.",
     "IsProtoFilterTooltip": "プロトタイプとしてマークされたアセットのみを表示します。タグ検証はスキップされます",
+    "AIGeneratedUnknownFilterTooltip": "Show only assets nobody has assessed for AI provenance yet.",
+    "AIApprovedFilterTooltip": "Show only assets whose AI approval status is Approved.",
     "CategoryName": "タグ検証"
   },
   "TrapAssetForm": {
     "SubmitForm": "トラップアセットを作成...",
     "Instructions": "これはテンプレート フォームですご自身で作成しているトラップの最低の希少性とティアであると想定して記入してください。すべての情報が正しく入力されていることを確認してから、下部にある [Create Assets... (アセットを作成...)] でアセットを作成します"
-  },
-  "TypeAdapterUtilities": {
-    "FieldToolTip": "このフィールドにバインドします",
-    "BindingTypeName": "内部バインディング",
-    "NoBindingName": "バインディングがありません",
-    "NoSelectedFieldMenuItemToolTip": "内部フィールドが選択されていません",
-    "NoSelectedTypeText": "なし",
-    "NoSelectedField": "バインドされていない",
-    "NoSelectedFieldMenuItem": "バインドされていない",
-    "NoBindingToolTip": "このフィールドはバインドされていません。",
-    "InternalFieldFormat": "{0} ({1})"
   },
   "UAFVerseTypeGlue": {
     "VerseClassSettingsTabLabel": "クラス設定",
@@ -4261,6 +5019,26 @@
     "PostFixupReport.DirtiedPackages": "{0} 個のパッケージ が検証に失敗しましたが、メモリ内で修正する問題はないようです。これらのパッケージを再保存すると、検証の問題が解決する場合があります",
     "PostFixupReport.UnloadedPackages": "パッケージ {0} 個がロードされず、自動的に修正できませんでした。これらのパッケージを手動で修正することを検討してください"
   },
+  "UFortDeferredItemGrantDefinition": {
+    "ValidationGiftboxToUseIsSetButShouldUseGiftboxIsFalse": "Deferred Item Grant has a giftbox specified in GiftboxToUse but bUseGiftBox is false. Either remove the giftbox data or set bUseGiftBox to true.You may need to temporarily set bUseGiftBox to true in order to see the GiftboxToUse field and clear it.",
+    "ValidationGiftboxToUseIsNOTSetButUseGiftboxIsTrue": "Deferred Item Grant has bUseGiftBox set to true, but no giftbox is specified in GiftboxToUse. Either specify one or set bUseGiftBox to false.",
+    "InvalidTemplateIdGrant": "{0} is attempting to grant an item with templateID {1} which can't be resolved to an asset. Please fix or remove this template id."
+  },
+  "UFortDelilahShopTokenType": {
+    "ValidationEndDate": "EndDate is not set.",
+    "ValidationDateOrder": "EndDate must be after StartDate.",
+    "ValidationStartDate": "StartDate is not set."
+  },
+  "UFortGiftBoxItemDefinition": {
+    "ValidationDeferralBehavior": "Deferral behavior is not set for this giftBox and is required. Please update accordingly."
+  },
+  "UFortLootPackage.Text": {
+    "CountRange": "CountRange Max {0} lower than Min {1}"
+  },
+  "UFortLootTier.Text": {
+    "NumLootPackageDrops_InvalidRange": "NumLootPackageDropsRange Max {0} lower than Min {1}",
+    "NumLootPackageDrops_FractionalMin": "NumLootPackageDropsRange Min does not support fractional numbers ({0})"
+  },
   "UFortQuestItemDefComponentEditor_Objective": {
     "ObjectiveDataText": "{0}拡張データを追加"
   },
@@ -4271,6 +5049,12 @@
     "FortQuestPropPropagatorCDO": "プロップ アクタ クラス参照が無効なクラス デフォルト オブジェクトを返したため、クエスト プロップ アクタを作成できません",
     "FortQuestPropPropagatorCDOPackage": "指定されたクラスの参照クラスのデフォルト オブジェクトに有効なアセット データがないため、クエストの小道具アクタを作成できません。これは、エディタでアセットのインデックスを作成しているときに発生することがあります"
   },
+  "UFortTokenType": {
+    "ValidationCleanupBehavior": "Cleanup behavior is not set. For all Athena tokens, it must be explicitly set to either automatic or manual. Please update accordingly.",
+    "ValidationMaxStackExceeded": "Found number of quest rewards for this token ({0}) exceeds MaxStackSize ({1}). This may result in rewards being lost, please define a large enough max stack size (or use -1 for no max) to accommodate all possible rewards",
+    "ValidationMaxStackUnbounded": "Found repeatable (unbounded) quest rewards for this token while also defining MaxStackSize ({1}). This may result in rewards being lost, please define max stack size as -1 to accommodate all possible rewards",
+    "ValidationMysteryTokenMissingPlaceholderReward": "Mystery tokens are placeholder rewards. They must have the \"Placeholder Reward (Never Grant)\" item data so MCP never grants them. Please add it to the Data List."
+  },
   "UFortValidator_LevelHLOD": {
     "FortValidator_LevelHLOD_HLODLevelCheckedOutInAnotherChangelist": "レベルHLOD {0}はそのレベル以外のチェンジリストでチェックアウトされています",
     "FortValidator_LevelHLOD_HLODLevelAddInAnotherCL": "レベルHLOD {0}はそのレベル以外のチェンジリストで追加対象に設定されています",
@@ -4278,6 +5062,9 @@
     "FortValidator_LevelHLOD_HLODLevelNotMarkedForAdd": "レベルHLOD {0}はソースコントロールに追加する必要があります",
     "FortValidator_LevelHLOD_NoSCState": "レベルHLOD {0}ソースコントロール状態は取得できません",
     "FortValidator_LevelHLOD_HLODLevelMustBeRebuilt": "レベルHLODは古い(または存在しない)ため再ビルドする必要があります"
+  },
+  "UFortVariantTokenType": {
+    "InvalidCosmeticItem": "Variant Tokens cannot reference other variant tokens."
   },
   "UICommands.CoopNotes": {
     "AddAnchoredNote": "アンカー付きメモを追加",
@@ -4327,9 +5114,11 @@
   },
   "UICommands.MemoryCalculationCommands": {
     "BrowseToAsset": "アセットにブラウズ",
+    "JumpToWorst": "Jump to Worst",
     "SelectInOutliner": "アウトライナーで選択",
     "SelectInOutliner_ToolTip": "レベル内のアクタを選択します",
-    "BrowseToAsset_ToolTip": "コンテンツ ブラウザを選択したパッケージに同期しますディスク上のアセットがないパッケージ (生成されたセル、VerseDebugData など) はスキップされます"
+    "BrowseToAsset_ToolTip": "コンテンツ ブラウザを選択したパッケージに同期しますディスク上のアセットがないパッケージ (生成されたセル、VerseDebugData など) はスキップされます",
+    "JumpToWorst_ToolTip": "Zoom to the sample point with the most memory loaded and select it."
   },
   "UICommands.SGridView": {
     "ShowAxes": "軸",
@@ -4397,6 +5186,10 @@
     "StopRecording": "サンプリングの停止",
     "StopRecording_ToolTip": "サンプリングの停止"
   },
+  "UICommands.SelectorFileTree": {
+    "DeleteSelectedTreeItems": "Delete",
+    "DeleteSelectedTreeItems_ToolTip": "Remove the selected policies from their file."
+  },
   "UICommands.ValkyrieEditorCommands": {
     "ToggleValkyrieRestrictiveMode_ToolTip": "Valkyrie制限モードを有効化/無効化",
     "ToggleValkyrieMode_ToolTip": "Valkyrieモードを有効化/無効化",
@@ -4447,6 +5240,64 @@
     "Compile": "コンパイル",
     "Compile_ToolTip": "コンパイル"
   },
+  "UICommands.WidgetPrefabEditorCommands": {
+    "ToggleDashedOutlines": "Dashed Outlines",
+    "DrawTool": "Draw",
+    "DrawTool_ToolTip": "Draw new widgets on the artboard",
+    "InsertButtonWidget_ToolTip": "Insert a new button_widget",
+    "InsertFlexContainer_ToolTip": "Insert a new flex_container",
+    "InsertGridContainer_ToolTip": "Insert a new grid_container",
+    "InsertImageWidget_ToolTip": "Insert a new image_widget",
+    "InsertOverlayContainer_ToolTip": "Insert a new overlay_container",
+    "InsertTextWidget_ToolTip": "Insert a new text_widget",
+    "MoveAndResizeTool": "Move and Resize Mode",
+    "ToggleDashedOutlines_ToolTip": "Outline every widget with a dashed line",
+    "WrapWithViewMore_ToolTip": "Pick any container to wrap the selection in",
+    "ReplaceWithViewMore_ToolTip": "Pick any widget to replace the selection with",
+    "ReplaceWithButtonWidget_ToolTip": "Replace the selection with a button_widget",
+    "ReplaceWithFlexContainer_ToolTip": "Replace the selection with a flex_container",
+    "ReplaceWithGridContainer_ToolTip": "Replace the selection with a grid_container",
+    "ReplaceWithWidget_ToolTip": "Replace the selection with a plain widget, which lays its children out by their own transforms",
+    "ReplaceWithTextWidget_ToolTip": "Replace the selection with a text_widget",
+    "ReplaceWithImageWidget_ToolTip": "Replace the selection with an image_widget",
+    "ReplaceWithOverlayContainer_ToolTip": "Replace the selection with an overlay_container",
+    "ZoomToActualSize_ToolTip": "Return the view to a one to one zoom",
+    "RotateTool": "Rotate Mode",
+    "RotateTool_ToolTip": "Rotate the selected widgets' layout transform",
+    "ScaleTool": "Scale Mode",
+    "ScaleTool_ToolTip": "Scale the selected widgets' layout transform",
+    "MoveAndResizeTool_ToolTip": "Select widgets, move them and resize them",
+    "TranslateTool": "Translate Mode",
+    "TranslateTool_ToolTip": "Translate the selected widgets' layout transform",
+    "ReplaceWithViewMore": "View More...",
+    "WrapWithViewMore": "View More...",
+    "WrapWithFlexContainer_ToolTip": "Wrap the selection in a new flex_container",
+    "WrapWithGridContainer_ToolTip": "Wrap the selection in a new grid_container",
+    "WrapWithOverlayContainer_ToolTip": "Wrap the selection in a new overlay_container",
+    "ZoomIn": "Zoom In",
+    "ZoomOut": "Zoom Out",
+    "ZoomIn_ToolTip": "Zoom one level further in",
+    "ZoomOut_ToolTip": "Zoom one level further out",
+    "ZoomToFit_ToolTip": "Zoom the view so the whole prefab is in sight",
+    "ZoomToActualSize": "Zoom to 100%",
+    "ZoomToFit": "Zoom to Fit",
+    "InsertButtonWidget": "button_widget",
+    "ReplaceWithButtonWidget": "button_widget",
+    "InsertFlexContainer": "flex_container",
+    "ReplaceWithFlexContainer": "flex_container",
+    "WrapWithFlexContainer": "flex_container",
+    "InsertGridContainer": "grid_container",
+    "ReplaceWithGridContainer": "grid_container",
+    "WrapWithGridContainer": "grid_container",
+    "InsertImageWidget": "image_widget",
+    "ReplaceWithImageWidget": "image_widget",
+    "InsertOverlayContainer": "overlay_container",
+    "ReplaceWithOverlayContainer": "overlay_container",
+    "WrapWithOverlayContainer": "overlay_container",
+    "InsertTextWidget": "text_widget",
+    "ReplaceWithTextWidget": "text_widget",
+    "ReplaceWithWidget": "widget"
+  },
   "UIContextViewer": {
     "EmptyEntryValue": "(空)",
     "Quantity": "({0})",
@@ -4470,6 +5321,11 @@
   "UIStateTree": {
     "RunParallelUIRich": "<b>並列UIを実行</>{Asset}",
     "RunParallelUI": "並列UIを実行{Asset}"
+  },
+  "UMGWidgetEntityDetails": {
+    "BrowseToWidgetBlueprint": "Browse to the Widget Blueprint in the Content Browser",
+    "OpenWidgetBlueprint": "Open the Widget Blueprint",
+    "WidgetBlueprintRowFilter": "Widget Blueprint"
   },
   "UObjectDisplayNames": {
     "E_TravelTime_SpeedPresets.NewEnumerator21": "ADS しゃがんで後退",
@@ -4570,6 +5426,7 @@
     "E_CollectionChoices_TextureHealth.E_CollectionChoices_MAX": "Eコレクション選択MAX",
     "E_CreateVolume_VolumeChoices.E_CreateVolume_MAX": "Eボリュームの作成MAX",
     "E_HelperAssets_AssetChoices.E_HelperAssets_MAX": "EヘルパーアセットMAX",
+    "E_BodyArchetype.E_MAX": "E MAX",
     "E_Precision_FindOverlap.E_Precision_MAX": "EプレシジョンMAX",
     "E_SnapToTarget_BoundSide.E_SnapToTarget_MAX": "EターゲットにスナップMAX",
     "E_TravelTime_DistUnits.E_TravelTime_MAX": "E移動時間MAX",
@@ -4592,6 +5449,8 @@
     "CharacterModifier_Emotes_C": "エモートモディファイア",
     "CharacterModifier_DefaultBehavior_C": "空の動作",
     "E_3DSelect_FilterOptions.NewEnumerator2": "除外",
+    "E_BodyArchetype.NewEnumerator3": "Feminine Large",
+    "E_BodyArchetype.NewEnumerator2": "Feminine Medium",
     "E_CreateVolume_VolumeChoices.NewEnumerator10": "発砲ボリューム",
     "E_CreateVolume_VolumeChoices.NewEnumerator18": "砦の地下ボリューム",
     "E_CreateVolume_VolumeChoices.NewEnumerator19": "砦水域除外区域",
@@ -4617,6 +5476,8 @@
     "E_TravelTime_DistUnits.NewEnumerator0": "M",
     "E_TravelTime_SpeedUnits.NewEnumerator1": "M/s",
     "E_TravelTime_SpeedUnits.NewEnumerator0": "マイル/時",
+    "E_BodyArchetype.NewEnumerator1": "Masculine Large",
+    "E_BodyArchetype.NewEnumerator0": "Masculine Medium",
     "E_TravelTime_TimeUnits.NewEnumerator0": "最小",
     "E_CollectionChoices_StaticMeshHealth.NewEnumerator2": "マイナー",
     "E_CollectionChoices_TextureHealth.NewEnumerator2": "マイナー",
@@ -4917,6 +5778,11 @@
     "AssetMigrationDocumentation_ToolTip": "Unreal Engine からのアセットの移行に関するドキュメントを開きます",
     "UnsupportedAssetSectionLabel": "サポートされていないアセット"
   },
+  "ValkyrieAssetLiveCompile": {
+    "MessageLogLabel": "Asset Live Compile",
+    "PushNiagaraTooltip": "Compile this system and push it to the connected live-edit clients. Simulations restart.",
+    "PushAsset": "Push to Session"
+  },
   "ValkyrieAssetReferencerTreeView": {
     "EntityReferencerTooltip": "このアセットを直接参照するシーン グラフ エンティティ\n\n{0}",
     "OtherWorldTooltip": "アクタがこのアセットを参照している、エディタで開いているレベル以外のレベル開いて再スキャンし、個々の配置を確認して対応してください",
@@ -5060,14 +5926,14 @@
     "ArchiveProject": "プロジェクト「{0}」をアーカイブ中...",
     "ArchiveProjects": "プロジェクトをアーカイブ中...",
     "ConfirmProjectArchiving": "次のプロジェクトを本当にアーカイブしますか？",
-    "ConfirmForkDelete": "本当にフォーク「{0}」を削除しますか？\n\nこのフォークを利用するユーザーに影響を与えます",
-    "ConfirmForkReset": "フォーク「{0}」にアップロードされた全てのコンテンツを削除しますか？\n\nこの操作は、このフォークを利用しているユーザーに影響します",
-    "ConfirmForkRemove": "フォーク「{1}」からプロジェクト「{0}」を削除しますか？\n\nこの操作は、このフォークを利用しているユーザーに影響します",
+    "ConfirmForkDelete": "Are you sure you want to delete fork '{0}'?\n\nThis will impact users who utilize this fork.",
+    "ConfirmForkReset": "Are you sure you want to remove all content pushed to fork '{0}'?\n\nThis will impact users who utilize this fork.",
+    "ConfirmForkRemove": "Are you sure you want to remove project '{0}' from fork '{1}'?\n\nThis will impact users who utilize this fork.",
     "ErrorArchivingProject": "プロジェクトのアーカイブエラー",
     "ErrorGatheringProjects": "プロジェクト収集中のエラー",
     "FoundProject": "「{0}」が見つかりました",
     "NoProjectToArchive": "アーカイブするプロジェクトが見つかりませんでした",
-    "GatheringForkContent": "フォークコンテンツを収集中...",
+    "GatheringForkContent": "Gathering fork content...",
     "GatheringForks": "フォークを収集しています...",
     "GatherProjects": "プロジェクトを収集しています...",
     "ProjectArchivingListItem": "[{0}]{1}"
@@ -5131,7 +5997,6 @@
     "UploadProjectsParallelNoSession": "有効なセッションを解決できませんでした",
     "VerseVersion.DocHyperlink": "Verse バージョンの詳細はこちらで確認できます",
     "MemoryTestResults": "メモリテスト結果",
-    "MemorySamplingAlreadyRunning": "メモリ サンプリングはすでに実行中です！",
     "VerseVersion.Title": "利用可能な新しいVerseバージョン",
     "VerseVersion.RemindMeLater.Tooltip": "次回開いたときにこのプロジェクトが最新の安定した Verse バージョンを使用していない場合は、再度通知します",
     "AssetDelete_VerseCode": "1 つ以上のアセットが Verse コードで使用されています！",
@@ -5188,8 +6053,9 @@
     "SaveAssets.Message.SaveDirty": "変更が保存されていないアセットは保存する必要があります",
     "SaveAssets.Message.SaveDirtyAndAdditional": "変更が保存されていないアセットは保存する必要があり、その他のアセットは再保存する必要があります",
     "UploadProject.Error.FailedToValidateSourceContent_Remote": "1つ以上のモジュールでリモート検証に失敗しました",
-    "StartMemorySamplingFlow.Cancel": "キャンセル",
     "CancelValkyrieProjectUploads": "進行中の Valkyrie プロジェクトのアップロードをキャンセルしますか？",
+    "UploadProject.CanceledByEditorClose": "Canceled because the editor is closing",
+    "UploadProject.CanceledFromProgressWindow": "Canceled from the progress window",
     "PrepareProjectSourceDataForUpload.BuildScripts": "Verseをコンパイル中...",
     "ContactPlayerSupport": "プレイヤーサポートに問い合わせる",
     "LocalizeProject.Title.WarnAboutDirtyPackages": "変更を保存しないまま続行しますか？",
@@ -5221,12 +6087,9 @@
     "UploadProject.ValidationSession_Initialize": "検証セッションを初期化中...",
     "Initializing": "初期化中...",
     "LocalizeProject.Settings.Default.LanguagesToGenerate": "生成する言語: {0}",
-    "StartMemorySamplingFlow.Message": "メモリ計算を起動中...",
     "SanitizePublicApi.LoadingPackages": "プライベート化する必要があるパッケージをロード中...",
     "PrepareProjectSourceDataForUpload.LoadingPackages": "再保存する必要があるパッケージをロード中...",
     "LocalizeProject.Error.ExportFailed": "{0}のローカライゼーションのエクスポートが失敗しました。詳細についてはログを確認してください",
-    "StartMemorySamplingFlow.Canceled": "メモリ計算をキャンセルしました",
-    "StartMemorySamplingFlow.Success": "メモリ計算が起動されました",
     "FixMissingGameFeatureData.Canceled": "プロジェクト「{0}」をアップロードする前に不足している GameFeatureData を修正する必要があります",
     "LocalizeProject.Settings.Default.NativeLanguage": "ネイティブ言語: {0}",
     "CreateBuild.PreparePlatformData.MessageLog.Label": "準備されたプラットフォーム データ",
@@ -5269,8 +6132,7 @@
     "CreateBuild.PreparePlatformData.MessageLog.CookSuccess": "{0}: {1}用データの準備に成功しました"
   },
   "ValkyrieEditorMemoryCalculation": {
-    "MemoryRatioUnitsMb": "{0} / {1}",
-    "MemoryRatio": "{0}/{1}"
+    "MemoryRatioUnitsMb": "{0} / {1}"
   },
   "ValkyrieEditorMenus": {
     "FixValidationIssues.ActorOptions.Tooltip": "これらのアクタにおける特定の検証の問題を自動的に解決しようとします",
@@ -5281,7 +6143,7 @@
     "LiveEditWarningWindowText": "プロジェクトを変更してセッションを開始すると、新しいプロジェクトの内容がコラボレーターに公開される可能性があります。これを防ぐには、別のプロジェクトをロードする前に、このPCで実行されているすべてのフォートナイト クライアントを閉じます。新しいプロジェクトをロードする前に、キャンセルを押してフォートナイト クライアントを終了します",
     "ValkyrieCloseProject": "プロジェクトを閉じる",
     "CloseSourceProjectLabel": "ソースコンテンツを閉じる",
-    "CloseSourceProjectTooltip": "選択したソースプロジェクトを閉じ、アップロードされたクック済みコンテンツで置き換えます",
+    "CloseSourceProjectTooltip": "Close the selected source projects and replace them with their cooked content downloaded from the active fork or Live",
     "ValkyrieCloseProject_ToolTip": "現在のプロジェクトを閉じます",
     "Coming Soon": "近日公開",
     "ContentResolution": "コンテンツの解決...",
@@ -5327,7 +6189,7 @@
     "RemoveReferencedContentFromLabel": "次の場所から参照コンテンツを除去",
     "RemoveReferencedContentTooltip": "参照先コンテンツをプロジェクトから除去します",
     "RemoveReferencedContentFromTooltip": "{0}から参照コンテンツを除去",
-    "OpenReferenceContentSourceProjectTooltip": "アップロード済みのクック済みコンテンツをソースコンテンツに置き換える\n(クリエイターポータル上のプロジェクトへのアクセス権があり、ソースプロジェクトがローカルに存在するか、リビジョンコントロールから同期できることを前提とします)",
+    "OpenReferenceContentSourceProjectTooltip": "Replace cooked content downloaded from the active fork or Live by its source content\n(Assuming you have access to the project on Creator Portal and the source project can be found locally or synced from revision control)",
     "ReportContent_Label": "コンテンツを報告",
     "ValkyrieReportProject": "プロジェクトを報告する",
     "ReportContent_ToolTip": "コンテンツを報告します",
@@ -5373,10 +6235,10 @@
     "LoadingBrandPlugins": "{0}プラグインをロード中...",
     "FeatureSetNoAccess": "{0}機能セットへのアクセス権がありません。 存在すること、読み込みとアクセスが許可されていることを確認してください。",
     "FeatureSetNoAccessDev": "{0}機能セットへのアクセス権がありません{1}",
+    "NoLinkCodeText": "Push the project to a fork to reserve its island code",
     "UnknownPerforceConnectionError": "Perforceへの接続中に不明なエラーが発生しました",
     "UnknownGetWorkspaceError": "Perforce ワークスペースの取得中に不明なエラーが発生しました",
     "UnoadingBrandPlugins": "{0}プラグインをアンロード中...",
-    "NoLinkCodeText": "プロジェクトをフォークにアップロードして、その島コードを予約します",
     "PublishedLinkCodeToolTip": "{0} (公開済み、バージョン{1})",
     "UnpublishedLinkCodeToolTip": "{0} (未公開)",
     "FeatureSetUnknown": "{0} 機能セットが不明です"
@@ -5422,6 +6284,14 @@
     "ValkyrieEulaTitle": "エンドユーザーライセンス契約",
     "EulaScrollMessage": "次のライセンス契約をよく読み、最後までスクロールしてください"
   },
+  "ValkyrieExperimentalBareSkeletalMeshComponentSetting": {
+    "BareSkeletalMeshWarningCancelButton": "Cancel",
+    "BareSkeletalMeshWarningMessage": "Each skeletal mesh in this project becomes a mesh_component class with the asset's name (for example, SK_Wolf). In Verse, the asset itself becomes SK_Wolf_asset.\n\nVerse that uses a skeletal mesh as an asset, such as creative_prop.SetMesh(SK_Wolf), won't compile until you change it to SK_Wolf_asset.\n\nYou can't turn this off after you enable it. Enable it now?",
+    "BareSkeletalMeshWarningEnableButton": "Enable",
+    "BareSkeletalMeshOffToolTip": "Lets you add skeletal meshes to entities as components. Each skeletal mesh becomes a mesh_component class with the asset's name (for example, SK_Wolf), and in Verse the asset itself becomes SK_Wolf_asset. You can't turn this off after you enable it.",
+    "BareSkeletalMeshNotApplicableToolTip": "No effect in this project. It requires Scene Graph, and with Scene Graph Animation enabled, skeletal meshes are already mesh components with animation support.",
+    "BareSkeletalMeshWarningTitle": "Use Skeletal Meshes as Mesh Components"
+  },
   "ValkyrieExperimentalSceneGraphAnimationSetting": {
     "ValkyrieSceneGraphAnimationWarningCancelButton": "キャンセル",
     "ValkyrieSceneGraphAnimationWarningEnableButton": "有効",
@@ -5448,6 +6318,9 @@
   "ValkyrieExperimentalSettingsManager": {
     "ApplyingExperimentalSettings": "実験的およびベータ設定を適用しています..."
   },
+  "ValkyrieExperimentalVerseScopedAccessPathsSetting": {
+    "RefreshVerseScopedAccessPathsSetting": "Refresh"
+  },
   "ValkyrieFetchIslandFileFlow": {
     "EngineExitRequested": "エンジンのシャットダウン中に島をフェッチしようとしています",
     "EmptyProjectId": "プロジェクト ID が空である島をフェッチしようとしています",
@@ -5459,6 +6332,7 @@
     "FailedToDeserializeIsland": "取得した島データの形式が正しくありませんでした。"
   },
   "ValkyrieFortAssetReferenceFilter": {
+    "FailureReferenceToHiddenAsset": "This asset is not currently available for use.",
     "FailureReferenceToPrivateNonOwned": "所有されていないプライベート アセットを参照することはできません"
   },
   "ValkyrieFortniteAddBrandedContent": {
@@ -5534,6 +6408,9 @@
     "UEFNFolder.Vehicle": "乗り物",
     "GenerateWeaponAliases.DisplayNameWithRarityFmt": "{0} L{1}"
   },
+  "ValkyrieFortniteCharacterTemplateDetailCustomization": {
+    "DropdownLockedDuringPIE": "Dropdown lock while game in session, stop the session to change the value."
+  },
   "ValkyrieFortniteEditor": {
     "ValkyrieNoBuildIdOverride": "-BuildIdOverride=  ローカル クライアントとサーバーを起動して接続するには、コマンド ラインの行に含まれているか CVar に設定されている必要があります！",
     "ValkyrieServerNoBuildIdOverride": "ローカル クライアントとサーバーを起動して接続するには、-BuildIdOverride=<一意の番号> がコマンド ラインの行に含まれている必要があります。",
@@ -5588,17 +6465,19 @@
     "UploadProject.Error.MissingRootProjectUProject": "期待されるルート プロジェクトの判定に失敗しました",
     "UploadProject.Error.SendContentUpdateMissingRootProject": "期待されるルート プロジェクトの判定に失敗しました",
     "UploadProject.Error.SendContentUpdateMissingRootProjectUProject": "期待されるルート プロジェクトの判定に失敗しました",
+    "UploadProject.Error.FailUploadToEditSessionFork": "Failed to push to {0} fork",
     "UploadProject.Error.FailedResolveMainProject": "メイン プロジェクトを解決できませんでした",
     "UploadProject.Error.InvalidSessionResult": "有効な検証セッションの結果を解決できませんでした",
     "UploadProject.ValidationSession_SendContentUpdate.SendFailure": "セッションへのコンテンツ更新送信に失敗しました",
     "UploadProject.Error.FailedToStoreProjectSnapshot": "プロジェクト スナップショットの保存に失敗しました",
-    "UploadProject.Error.FailUploadToEditSessionFork": "{0}フォークへのアップロードに失敗しました",
+    "UploadProjects.FindSessionCanceled": "Finding a session was canceled before it completed",
     "UploadProject.Error.MissingEditSessionFork": "内部エラー：{0} フォークがありません",
     "PrepareProjectSourceDataForUpload.MapInOtherProject": "マップ{0}はメインプロジェクトではなくプロジェクト「{1}」にあります代わりに{2}を実行します",
     "PrepareProjectSourceDataForUpload.MapOutsideMainProjectNoDefaultMap": "マップ{0}はメインプロジェクトに存在せず、実行するデフォルトのマップがありません",
     "PrepareProjectSourceDataForUpload.MapOutsideMainProject": "マップ{0}はメインプロジェクトにありません代わりに{1}を実行します",
     "UploadProjectError.StopGameNotConnected": "編集セッションに接続されていません",
     "PrepareProjectSourceDataForUpload.CleanupLevel": "レベルを準備中...",
+    "UploadProject.UploadToEditSessionForks": "Pushing to {0} fork...",
     "UploadProject.ValidationSession_VerseHotReload": "Verse コードをリロード中...",
     "PrepareProjectSourceDataForUpload.CleanupIntermediateAssets": "中間アセットを削除中...",
     "UploadProject.ValidationSession_SendContentUpdate": "コンテンツ更新を送信中...",
@@ -5608,7 +6487,6 @@
     "UploadProjects.PushChangesRequired": "新しい Verse コードではコンテンツをクックして全てのアセットが存在することを確認する必要があります。",
     "UploadProjects.StopGameTimeout": "ゲームの停止試行がタイムアウトしました",
     "UploadProjectsStart": "プロジェクトのアップロード",
-    "UploadProject.UploadToEditSessionForks": "{0}フォークにアップロード中...",
     "PrepareProjectSourceDataForUpload.FixMissingGameFeatureData": "ゲーム機能データを検証中...",
     "PrepareUploadProject.Error.ValidationFailed": "検証に失敗しました",
     "UploadProject.Error.NoEditSession": "Verse のホット リロードに失敗しました",
@@ -5665,24 +6543,21 @@
     "BrandSettingsSection": "ブランド設定",
     "GameFeatureSetSettingsToolTip": "ブランド設定",
     "BrandedContent": "ブランドコンテンツ",
-    "MemorySamplingStateDialog.CalculateAnywayButton": "とにかく計算する",
     "MemorySamplingDialog.ConfirmButton": "メモリの計算",
-    "OnMemoryTestResultsReceived.PendingMessage": "メモリを計算しています...",
     "ValkyrieStatusBoxMemorySamplerInProgress": "メモリを計算しています...",
     "PlayerListCameraBookmarksSectionHeader": "カメラブックマーク",
     "ValkyrieRelaunchSEWServerLabelBadCmdLine": "コマンドラインを供給するために実行したことがないため{0}を再起動できません",
     "ValkyrieRelaunchSEWServerLabelBadRunning": "すでに実行中であるため{0}を再起動できません",
     "ConfirmProviderChangeDialog_CancelText": "キャンセル",
     "FullRecookDialog.Cancel": "キャンセル",
-    "MemorySamplingStateDialog.CancelButton": "キャンセル",
     "PlayStatusWidget_Cancel": "キャンセル",
     "ValkyriePurgeUserScratchStorage_CancelButtonText": "キャンセル",
     "Play.Canceled": "キャンセル済み",
     "Refresh.Canceled": "キャンセル済み",
+    "ExitSession.CanceledUpload": "Canceled because the session was exited",
     "FailedToOpenClientCannotLaunch": "フォートナイトを起動できませんでした。Epic Games Launcher がインストール済みで、最新状態であることを確認してください。",
     "ChangeBrand": "ブランドを変更...",
     "PushChangesButtonToolTip": "行った変更がセッション ビューにプッシュされます。",
-    "CreateBuild.CheckInPrompt": "リビジョン コントロールにチェックインして、最近公開されたプロジェクトをバックアップしますか？",
     "PlayerListTooltip": "接続されたセッション ユーザーに対して実行するアクションを 選択します",
     "ValkyriePurgeUserScratchStorage_ConfirmButtonText": "キャッシュをクリア",
     "ValkyrieClearMatchmakingCache": "マッチメイキングのセッションキャッシュをクリア",
@@ -5691,6 +6566,7 @@
     "ValkyriePurgeUserScratchStorage_ConfirmationTitle": "ソースファイルパスキャッシュをクリア",
     "ValkyriePurgeUserScratchStorage_ToolTip": "全てのリモートでキャッシュ済みのソース ファイルをクリアします",
     "ValkyrieClearMatchmakingCache_Tooltip": "サーバーがクラッシュし、新しいサーバーへの接続が必要になった場合にマッチメイキング セッション キャッシュをクリアします",
+    "CreateBuild.CheckInPrompt": "Commit to revision control to back up your recently published project?",
     "ResetProjectBindingsConfirmation.Title": "新規プロジェクトを確認",
     "ValkyriePlaySubMenuConnectToPlatform": "プラットフォームに接続",
     "PlayStatusWidget_Connected": "接続",
@@ -5702,8 +6578,6 @@
     "ValkyrieBrowseCS": "コンテンツサービス",
     "CreateBuild.PublishButton": "続行",
     "CreateBuild.Copy": "コピー",
-    "CopyActiveForkInfo": "フォーク情報をコピー",
-    "CopyActiveForkInfoTooltip": "フォーク情報をクリップボードにコピー",
     "CreatorPortalNoTeamSubMenuCreateNewTeam": "新しいチームを作成...",
     "CreateBuild.ToolTip.Publish": "公開の候補として、プロジェクトのプライベート バージョンを作成します",
     "CreateBuild.ToolTip.TestCode": "プロジェクトのプライベート バージョンを作成し、チーム メンバーで共有します",
@@ -5714,9 +6588,7 @@
     "ValkyriePlaySubMenuDevSection": "開発ステータス",
     "ValkyriePlaySubMenuDevelopmentOptionsSection": "開発オプション",
     "ValkyrieDisableRestrictionsLabel": "制限を無効化",
-    "OnMemoryTestResultsReceived.ButtonDismiss": "無視",
     "CreateBuild.Done": "完了",
-    "ShowMemorySamplingResultModal.Done": "完了",
     "ValkyrieLiveEdit_ToolTip_Base": "編集中に、接続済みのゲーム セッションでライブ アップデートを有効または無効にします。",
     "StopGameToolTip": "ゲームを停止しますが、セッション ビューは開いたまま維持します",
     "EpicDeveloperAssistant": "Epic Developer Assistant",
@@ -5738,8 +6610,6 @@
     "ValkyriePrepareVKPlay_MenuEntry_ToolTip": "単一の実行可能ファイル ワークフローで VK_Play を実行するために必要なファイルを生成します",
     "NoRevisionControl": "このプロジェクトの複数の UEFN ユーザー全体とコラボレーションするには、リビジョン コントロール ソリューションをクリエイターポータルのチームに転送することに加え、それを有効にする必要があります\n\nこのプロジェクトに対して Lore を有効にしますか？",
     "InternalError": "内部エラー",
-    "FailedToStartMemorySampling_LaunchErrorTitle": "セッションの状態が無効です",
-    "ShowMemorySamplingResultModal.IslandVersion": "島のバージョン：{0}",
     "StartActionToolTipNoPlayersConnected": "プレイヤーとして参加し、ゲームを開始しましょう！",
     "ValkyrieLaunchClient": "クライアントを起動",
     "ValkyrieLaunchClientAndServerOnPlay": "提供された実行可能ファイルからクライアントとサーバーを起動",
@@ -5765,25 +6635,20 @@
     "ManageTeam_ToolTip": "チームを管理",
     "ManageTeam": "チームを管理...",
     "MemorySamplingDialog.Title": "メモリ計算",
-    "MemorySamplingStateDialog.Title": "メモリ計算",
-    "ShowMemorySamplingResultModal.Title": "メモリ計算",
-    "OnMemoryTestResultsReceived.CompletedMessage": "メモリ計算完了",
     "PushChangesButtonToolTip_MemorySamplerInProgress": "メモリ計算を実行中です",
     "StartActionToolTipMemorySamplerInProgress": "メモリ計算を実行中です",
-    "ShowMemorySamplingResultModal.Failure": "メモリ計算が完了しました。このプロジェクトはバジェットの上限を超えています。",
-    "ShowMemorySamplingResultModal.Success": "メモリ計算が完了しました。このプロジェクトはバジェットの範囲内です。",
-    "ShowMemorySamplingResultModal.MemoryUsage": "メモリ使用量: {0}",
-    "MemorySamplingStateDialog.Failure": "このプロジェクトのメモリはすでに計算済みで、予算を超えています。{0}\n\n最後の計算からプロジェクトで何も変更していません。メモリ使用量を減らすために変更する必要があります",
+    "MemoryCalculationUploadFailed": "Memory calculation failed: the project could not be uploaded",
+    "MemoryCalculationUploadCanceled": "Memory calculation was canceled",
     "MobilePreview_MenuEntry": "モバイルプレビュー(このPC)",
     "ValkyriePlaySubMenuMonitorPerformance": "パフォーマンスを監視",
     "ValkyrieNavmeshPreview": "Navmeshプレビュー",
     "PlayStatusWidget_NoAccountEditorSubsystem": "AccountEditorSubsystem が見つかりませんでした",
     "PlayerListNoConnectedUsers": "接続されたユーザーはいません",
-    "UploadToForkNoActiveForkTooltip": "フォークはアクティブではありませんプロジェクトを再度開き、フォークを選択してアップロードできるようにしてください",
+    "UploadToForkSelectForkTooltip": "No fork is active. Select a fork to be able to push to it.",
     "NoPlayersConnected.Label": "プレイヤーが接続されていません",
     "NoPlayersConnected.Tooltip": "テレポート対象となるプレイヤーが接続されていません",
-    "UploadToForkNoProjectNoForkTooltip": "開いているプロジェクトがありませんプロジェクトを開き、フォークを選択してアップロードできるようにします",
-    "UploadToForkNoProjectTooltip": "開いているプロジェクトがありませんアクティブなフォークにアップロードするには、プロジェクトを開いてください",
+    "UploadToForkNoProjectNoForkTooltip": "No project is open. Open a project and select a fork to be able to push it.",
+    "UploadToForkNoProjectTooltip": "No project is open. Open a project to be able to push it to the active fork.",
     "ResetProjectBindingsConfirmation.No": "いいえ、そのままにします",
     "PlayStatusWidget_NotConnected": "接続されていません",
     "PlayerListNotConnected": "セッションに接続されていません",
@@ -5819,15 +6684,11 @@
     "PlayStatusWidget_StatusPlay": "[プレイ] を押してテストを開始します。",
     "ValkyrieNavmeshPreview_Tooltip": "ランタイム ナビゲーション インボーカーによって生成されるナビメッシュを、エディタ カメラの周囲のウィンドウ内でプレビューします",
     "LaunchSessionToolTipError": "前回のセッション開始試行は失敗しました。出力ログでエラーを確認し、もう一度試してください。",
-    "FailedToStartMemorySampling_LinkCode": "プロジェクトのメモリを計算する前に、プロジェクトをアップロードする必要があります。[プロジェクト メニュー] からプライベート バージョンにプロジェクトをアップロードしてください",
     "CreateBuild.BuildCodeLabel": "プライベートバージョン",
     "CreateBuild.SuccessTitle": "プライベート バージョンが作成されました",
     "ValkyrieProjectSubMenuProjectSection": "プロジェクト",
     "ValkyrieBrowseCSProject": "コンテンツサービス内のプロジェクト",
     "ValkyrieBrowseEpicenterProject": "Epicenterプロジェクト",
-    "OnMemoryTestResultsReceived.FailedSubText": "プロジェクトはバジェットの上限を超えています",
-    "OnMemoryTestResultsReceived.FailedSubTextWhenJamEnabled": "プロジェクトがバジェットの上限を超えています。ヘルプのための IslandSetting でジャム ループをオフにできます",
-    "OnMemoryTestResultsReceived.SuccessSubText": "プロジェクトはバジェットの範囲内です",
     "ProjectUploadFailed": "プロジェクトのアップロードに失敗しました",
     "ProjectUploadCanceled": "プロジェクトのアップロードはキャンセルされました",
     "ProjectValidationCanceled": "プロジェクトの検証がキャンセルされました",
@@ -5842,6 +6703,9 @@
     "PushChangesButtonLabel": "変更をプッシュ",
     "PushVerseOnly": "Verse のみをプッシュ",
     "PushChangesButtonToolTip_PushRequired": "変更を表示するには、変更をプッシュする必要があります",
+    "UploadToForkToolbarButton": "Push to Fork",
+    "UploadToFork": "Push to Fork...",
+    "UploadToForkTooltip": "Push {NumProjects}|plural(one=project,other=projects) to the active fork",
     "QueryingIslandCode": "島コードをクエリしています...",
     "ValkyrieEnableRestrictionsLabel": "制限を再有効化",
     "ValkyrieRebindToMatchingOnlineProject_MenuEntry": "クリエイターポータルで一致するプロジェクトに再バインド...",
@@ -5887,8 +6751,6 @@
     "CreatorPortalNoTeamSubMenuCreateNewTeamToolTip": "新規チームとプロジェクトを共有する",
     "CreatorPortalNoTeamSubMenuExistingTeamsToolTip": "既存チームとプロジェクトを共有する",
     "ShowInCreatorPortalCheckBox": "クリエイターポータルで表示",
-    "ShowMemorySamplingResultModal.ShowInCreatorPortalCheckBox": "クリエイターポータルで表示",
-    "OnMemoryTestResultsReceived.ButtonShow": "結果を表示",
     "LiveEditHistory_ToolTip": "ライブ編集の変更履歴を表示します",
     "ValkyrieSEWSubMenuDevSection": "単一の実行可能ファイルステータス",
     "RefreshSessionButtonToolTip": "全てのアセットを最初からリロードする低速な処理です エディタとセッションが同期していない場合のみ使用してください",
@@ -5904,14 +6766,13 @@
     "TeleportLabel": "テレポート",
     "PlayerListConnectedPlayersSubMenuTeleportPlayer": "プレイヤーをテレポート...",
     "Teleport.Tooltip": "クリックされた場所に接続されたプレイヤーをテレポートします",
-    "MemorySamplingStateDialog.Success": "このプロジェクトの最終メモリ計算は予算内に入っています。{0}\n\nそれ以降プロジェクトで何も変更していないため、新しい計算は必要ありません",
     "PushChangesButtonToolTip_VerseAssetsNeedCook": "新しい Verse コードではコンテンツをクックしてすべてのアセットが存在することを確認する必要があります",
-    "FailedToStartMemorySampling_LaunchErrorMsg": "セッションの現在のゲーム ステートではメモリ計算を起動できません。\n\nプレイヤー キャラクターがアイドル状態であり、更新やロードが進行中ではないときに、もう一度計算を起動してください",
     "ExitSession.Confirm": "現在のセッションには {0} 名のプレイヤーがいます。本当に終了してもよろしいですか？",
     "BookmarkNotSet": "このブックマーク スロットは空であるか、3D カメラのブックマークではありません",
     "ValkyriePurgeUserScratchStorage_ConfirmationMessage": "この操作は、クラウド上の全てのプロジェクトのソース ファイル キャッシュをクリアします次にセッションを起動するか、各プロジェクトで変更をプッシュした際、キャッシュの補充中はプロジェクトのアップロードにより時間がかかるようになります",
+    "ChangeBrand_ToolTip_Unbranded": "This project has no brand to change. Add one from the Content Browser's Add menu under Branded Content.",
     "PushChangesButtonToolTip_MatchActive": "これにより、現在のゲームは終了します！これは、セッション ビューへ変更をプッシュするために必要です",
-    "ValkyrieMemorySampling_ToolTip": "クライアントで計算プロセスを起動し、メモリバジェットの範囲内であるかどうかを知らせます。",
+    "ValkyrieMemorySampling_ToolTip": "This will upload the project, calculate its memory and report whether you are within the memory budget.",
     "CreateBuild.ToolTip.Error.LoginRequired": "ビルドを作成するには、ログインする必要があります",
     "ValkyrieLiveEdit_ToolTip_Warning": "ライブ編集を利用するには、開いたプロジェクトが存在し、ログイン済みである必要があります。",
     "ValkyrieSetRestrictionsDisabledTooltip": "制限(起動セッション、アセットサンドボックス)をオン/オフにします",
@@ -5926,10 +6787,7 @@
     "CreateBuildPrivateVersionButtonText": "アップロード",
     "PlayStatusWidget_StatusUptoDate": "アップロードが完了しました。",
     "ValkyrieUploadProject_MenuEntry": "プロジェクトをアップロード",
-    "UploadToForkTooltip": "開いている全てのプロジェクトをエディタのアクティブなフォークにアップロードします",
     "ValkyrieUploadProject_MenuEntry_ToolTip": "開いているプロジェクトをコンテンツ サービスにアップロードします",
-    "UploadToForkToolbarButton": "フォークにアップロード",
-    "UploadToFork": "フォークにアップロード...",
     "UploadToTestCodeDialogTitle": "プライベート バージョンにアップロード",
     "UploadToTestCode": "プライベート バージョンにアップロード...",
     "UploadPrivateVersionCanceled": "プライベート バージョンへのアップロードがキャンセルされました",
@@ -5944,15 +6802,12 @@
     "ValkyrieValidateProject_MenuEntry": "プロジェクトを検証",
     "ValkyrieValidateProject_MenuEntry_ToolTip": "開いているプロジェクトを検証します",
     "PushVerseChangesButtonToolTip": "Verse コードに加えた変更は、コンテンツ サービスを更新することなくサーバーに直接プッシュされます",
-    "ViewActiveForkInContentService": "コンテンツサービスで表示",
-    "ViewActiveForkInEpicenter": "Epicenterで表示",
-    "ViewActiveForkInContentServiceTooltip": "コンテンツサービスウェブサイトでアクティブなフォークを表示",
-    "ViewActiveForkInEpicenterTooltip": "Epicenter ウェブサイトでアクティブなフォークを表示",
     "VkCompatibilityChangelistLabel": "VkCompatibilityChangelist",
-    "CreateBuild.ToolTip.Error.BuildInProgress": "現在のアップロード/ビルドが完了するのを待ってから別のアップロード/ビルドを開始してください...",
-    "ValkyrieMemorySamplingBuildInProgress_ToolTip": "現在のアップロード/ビルドが完了するのを待ってから別のアップロード/ビルドを開始してください...",
+    "CreateBuild.ToolTip.Error.BuildInProgress": "Wait for the current upload to finish before starting another...",
+    "ValkyrieMemorySamplingBuildInProgress_ToolTip": "Wait for the current upload to finish before starting another...",
     "ConfirmProviderChangeDialogMessage": "警告：デフォルトのリビジョン コントロール プロバイダを変更または無効化すると、プロジェクトのグローバル設定や全てのコラボレータに影響を与えます。 プロバイダ設定を更新してよろしいですか？",
     "ResetProjectBindingsConfirmation.Yes": "はい、プロジェクトを変更します",
+    "UploadToForkNotLoggedInTooltip": "You are not logged in. Log in to be able to push to a fork.",
     "PushChangesButtonTooltip_LiveEditRefresh": "セッションを更新するために、変更のプッシュが求められる {0} 変更があります これらの変更を表示するには、編集リストを確認してください",
     "ValkyrieTryPurgeUserScratchStorage_Offline": "この操作を実行するにはログインする必要があります",
     "CannotShareTooltip": "プロジェクトをチームと共有するには、ログインする必要があります",
@@ -5968,8 +6823,7 @@
     "ValkyrieBrowseCSProjectNeedsUpload_ToolTip": "{0}\nプロジェクトがまだバックエンドに存在しないため、このオプションは初回アップロード後に利用可能になります",
     "ValkyrieReloadEditorSettingsFromUncooked_MenuEntry": "{0} (未クックのルートフォルダから)",
     "PlayerNameNumber": "{0} (プレイヤー {1})",
-    "SEW_RuntimeStatus_Label": "{0}:{1}",
-    "ShowMemorySamplingResultModal.Result": "{Status}\n\n{LinkCode}\n\n{MemoryUsage}"
+    "SEW_RuntimeStatus_Label": "{0}:{1}"
   },
   "ValkyrieFortniteExperimentalGaussianSplatSetting": {
     "GaussianSplatSettingDisabledForAsset": "アセットはガウススプラッティングを使用していますが、「ガウス プラッティング」の実験的設定は無効になっていますプロジェクト設定を確認してください",
@@ -6045,9 +6899,6 @@
     "BrandTransition": "{0} → {1}",
     "CompatibilityUnconfirmed": "{Projects}個の宣言する公開APIであり、それがライブであるかどうかを確認できなかったため、これは後方互換性のない変更になる可能性があります"
   },
-  "ValkyrieFortniteProjectConversionValidation": {
-    "ValkyrieProjectConversionValidationProgress": "変換のためのプロジェクトコンテンツを検証しています..."
-  },
   "ValkyrieFortniteProjectUtils": {
     "GameFeatureDataSetup.AddMapData": "マップをマップデータに追加",
     "GameFeatureDataSetup.AddMapDataButton": "マップデータへの追加およびプレイ",
@@ -6055,6 +6906,8 @@
     "GameFeatureDataSetup.EditButton": "GameFeatureDataの編集",
     "GameFeatureDataSetup.Title": "GameFeatureDataの設定",
     "GameFeatureDataSetup.Message": "マップ「{0}」をプレイするには、まずプロジェクトのGameFeatureDataで参照する必要があります。これは、ユーザーがロビーから自動的に入るデフォルトマップとして、またはマップデータとして設定できます\n\n{1}\n\nマップデータを参照するとプロジェクトのサイズが増加しますどうしますか？",
+    "GameFeatureDataSetup.CancelChosen": "Play canceled at the 'GameFeatureData Setup' prompt",
+    "GameFeatureDataSetup.EditChosen": "Play canceled to edit the GameFeatureData",
     "RemoveMapsFromGameFeatureData": "GameFeatureDataからマップを削除",
     "GameFeatureDataSetup.SetDefaultMap": "デフォルトのマップを設定",
     "GameFeatureDataSetup.SetDefaultLevelButton": "デフォルトマップとして設定およびプレイ",
@@ -6397,6 +7250,7 @@
     "AssigningVersePaths": "プロジェクトの Verseパスを割り当て中...",
     "AddReferencedContent.InvalidVersePath": "参照先コンテンツを追加できません\nVerse パスが無効です",
     "AddReferencedContent.ProjectNotOpened": "参照先コンテンツを追加できません。\n{0}\nプロジェクト「{1}」は開いていません",
+    "AddReferencedContent.ProjectsClosing": "Cannot add Referenced Content\n{0}\nProjects are being closed",
     "AddReferencedContent.UserNotLoggedIn": "参照先コンテンツを追加できません。\n{0}\nユーザーがログインしていません",
     "AddReferencedContent.InvalidContent": "参照先コンテンツを追加できません\n{0}\n{1}",
     "AddPluginNotUnderProjectDirectory": "プラグインを追加できません\n{0}プロジェクトのディレクトリにありません\n{1}",
@@ -6414,7 +7268,7 @@
     "ContentRefAlreadyInProject": "「{0}」によってすでに参照済みのコンテンツ",
     "ModerationFailedContentRef": "コンテンツがモデレーションに合格しなかったため、「{0}」はそれを参照できません",
     "PrivateContentRef": "コンテンツは他のプロジェクトからの参照を許可していないため、「{0}」はそれを参照できません",
-    "UnpublishedContentRef": "コンテンツはライブ公開されておらず、フォークにアップロードされていないため、「{0}」はそれを参照できません",
+    "UnpublishedContentRef": "Content is not published live or pushed to the fork, so '{0}' cannot reference it",
     "ProtectedContentRef": "コンテンツは同じチームのプロジェクトからの参照のみを許可しますが、「{0}」には別のオーナーがいます",
     "ContentRefAddedToProject": "「{0}」に追加されたコンテンツ参照",
     "ProjectCircularRef": "コンテンツは「{0}」の循環依存関係を作成します",
@@ -6465,7 +7319,7 @@
     "ProjectVersePathConfirmation.SetButton": "プライマリVerseパスを設定",
     "ShowOutputLogHyperlink": "出力ログを表示",
     "ContentRemoval.AssetsReferencingContent": "あなたが削除しようとしているコンテンツをいくつかのアセットが参照しています",
-    "AddReferencedContent.SourceProjectNotOpened": "コンテンツは現在のフォークにアップロードされておらず、そのソース プロジェクトを開くことができませんでした\n{0}",
+    "AddReferencedContent.SourceProjectNotOpened": "The content is not pushed to the current fork and its source project could not be opened\n{0}",
     "ApiAccessChangeUnknownApiAccess": "このプロジェクトのコンテンツ共有レベルを同期できませんでした。許可されているアクション権限が正確ではない可能性があります\n\n{0}",
     "ProjectVersePathPrompter.DefaultMessage": "プロジェクト {0} のデフォルトの Verse パスを使用できませんでした。\n\n理由:\n{1}\n\nプロジェクトの Verse パスを入力してください：",
     "GetLiveApiAccessUnknownModuleApiAccess": "プロジェクトのコンテンツ共有レベルをコンテンツサービスと同期できませんでした\nログインしていることを確認してください",
@@ -6505,7 +7359,6 @@
   "ValkyrieProjectCreationDefaults": {
     "BrandSelection": "ブランドの選択",
     "ApiAccessLabel": "コンテンツ共有",
-    "CreateTeamHyperlinkText": "チームを作成...",
     "ForkLabel": "フォーク",
     "RevisionControl": "Loreリビジョンコントロール",
     "NoSelectedTeamText": "選択されていません",
@@ -6527,13 +7380,15 @@
     "AddReferencedContent": "参照コンテンツを追加",
     "AddReferencedContentToolTip": "参照コンテンツをプロジェクトに追加します",
     "CloseReferenceContentSourceProjectLabel": "ソースコンテンツを閉じる",
-    "CloseReferenceContentSourceProjectToolTip": "ソースプロジェクトを閉じ、アップロードされたクック済みコンテンツに置き換えます",
+    "CloseReferenceContentSourceProjectToolTip": "Close the source project and replace it with its cooked content downloaded from the active fork or Live",
     "CopyVersePathLabel": "Verseパスをコピー",
     "CopyVersePathToolTip": "コンテンツのVerseパスをクリップボードにコピーします",
     "OpenDocsUrlLabel": "ドキュメント",
+    "EditSection": "Edit",
     "OpenReferenceContentSourceProjectLabel": "ソースコンテンツを開く",
     "OpenDocsUrlToolTip": "参照コンテンツのオンラインドキュメント({0})を開きます",
-    "RemoveReferencedContentLabel": "削除",
+    "ProjectSection": "Project",
+    "RemoveReferencedContentLabel": "Remove Referenced Content",
     "RemoveReferencedContentToolTip": "参照コンテンツをプロジェクトから除去します",
     "OpenReferenceContentSourceProjectToolTip": "ダウンロードしたクック済みコンテンツをソースコンテンツで置き換える"
   },
@@ -6625,11 +7480,13 @@
     "ProjectDisconnectedFromRevisionControl": " 「{0}」は {1} から切断されています、その理由は「{2}」{3} です",
     "VkProjectVersionUpgrade": "「{0}」プロジェクトのバージョンは {1} ですが、エンジンのバージョンは {2} です。\n\nこのプロジェクトを開くことはできますが、保存するとプロジェクトのバージョンが更新されます。\nこれにより、以前のエンジンのバージョンでプロジェクトを開けなくなります\n\n続行しますか？",
     "NullProjectDuringPluginLoad": "プラグインの読み込み中にプロジェクトが無効になりました",
+    "ChangeActiveFork.ProjectOperationInProgress": "A project is being opened, closed or created. Try again once it is done.",
     "OpenProject.SetActiveFork": "フォークを起動中...",
     "MultiProjectSameRevisionControl": "開いているすべてのプロジェクトのリビジョン コントロール設定が同じである必要があります",
     "Provision.OptProjectIdConflict": "呼び出し元が提供したプロジェクト ID {0} は、コンテンツサービスですでに使用中です",
     "Provision.OptRootModuleIdConflict": "呼び出し元が提供したルート モジュール ID {0} は、すでにコンテンツサービスで使用されています",
     "Cancel": "キャンセル",
+    "ChangeActiveFork.CancelButton": "Cancel",
     "OpenProject.Canceling": "キャンセル中…",
     "CreateVKProjectEmptyName": "空の名前のプロジェクトを作成することはできません",
     "CreateVKProjectUnspecifiedLocation": "不特定の場所にプロジェクトを作成することはできません",
@@ -6639,6 +7496,7 @@
     "CannotWhileOpeningVkProject": "プロジェクトを開いているときは操作を実行できません\n{0}",
     "CannotRenameVKProjectToEmptyName": "プロジェクトの名前を空の名前に変更することはできません",
     "CannotRenameProjectDuringStagingSync": "コンテンツ サービスとの同期中に、プロジェクトの名前を変更することはできません\nしばらくしてからもう一度試してください",
+    "ChangeActiveFork.ReloadTitle": "Change Fork",
     "SeeErrorsHyperlink": "ここをクリックすると、これを修正する手順が表示されます",
     "CloseProjectTask": "プロジェクト「{0}」を閉じています...",
     "CloseProjectsTask": "プロジェクトを閉じています...",
@@ -6650,6 +7508,7 @@
     "CreateProjectTask": "プロジェクト「{0}」を作成中...",
     "DeleteProjectTask": "プロジェクト「{0}」を削除中...",
     "ExternalContentLoadFail.DontOpen": "開かない",
+    "SyncProjectsFail.DontOpen": "Don't Open",
     "LoadingProjectExternalDeps": "参照コンテンツをダウンロード / 読み込み中...",
     "ExternalContentLoadFail.EditorPref": "エディタの環境設定",
     "OpenProject.ProjectReadError": "参照プロジェクト「{0}」の読み込みエラー",
@@ -6671,6 +7530,8 @@
     "ReloadProject.NotifError": "「{0}」をリロードできませんでした",
     "FailRenameVKProject": "プロジェクトの名前を変更できませんでした\n{0}{1}",
     "Provision.CreateProjectFailed": "コンテンツサービスでのプロジェクトの保持に失敗しました",
+    "OpenProjectSyncProjectsFail": "Failed to sync project(s) to the requested revision",
+    "SyncProjectsFail.DefaultMsg": "Failed to sync project(s) to the requested revision\n\nIf you open the project, the content already on disk is used instead, which can be at a different revision than the one you asked for.\n\nError Details:\n\n{0}",
     "OpenProject.GatheringReferencedContent": "参照コンテンツを収集中...",
     "InitialSnapshot": "初期リビジョン",
     "OpenProject.InstallingSourcePlugins": "ソースプラグインをインストール中...",
@@ -6678,9 +7539,9 @@
     "OpenProject.LoadingProjectPlugins": "プロジェクトプラグインを読み込み中...",
     "LoadMapLogPage": "次のプロジェクトを読み込み中：{ProjectTitle}",
     "OpenProject.LoadRedirectors": "リダイレクタを読み込み中...",
-    "OpenProject.LoadingUniverses": "ユニバースをロードしています...",
     "ProjectTrustDialog.NoButton": "いいえ、作成者を信頼しません",
     "ExternalContentLoadFail.OpenAnyway": "とにかく開く",
+    "SyncProjectsFail.OpenAnyway": "Open Anyway",
     "OpenProjectTask": "プロジェクト「{0}」を開いています...",
     "ProjectTrustDialog.Message": "このプロジェクトを開くと、コンピュータに悪影響を及ぼす可能性があるファイルが実行される場合があります。\n\nプロジェクト「{0}」のファイルの作成者を信頼しますか？",
     "ConfirmOnlinePluginWithFriendlyName": "プラグイン名コリジョンを防止するUUIDとは異なり、'{0}'という名前のオンラインプラグインを生成するプロジェクトを作成するかどうかを確認します。",
@@ -6695,6 +7556,8 @@
     "FailDeleteVKProjectFile": "プロジェクト ファイルを削除できませんでした\n{0}",
     "OpenProjectCanceled": "プロジェクトのロードはキャンセルされました",
     "VkProjectNull": "プロジェクト オブジェクトは NULL です",
+    "ChangeActiveFork.AddingReferencedContent": "Referenced content is being added. Try again once it is done.",
+    "ChangeActiveFork.ReloadButton": "Reload",
     "ReloadProjectTask": "プロジェクト「{0}」をリロードしています...",
     "CannotRenameVKProjectWithExternalDeps": "参照先コンテンツがあるプロジェクトの名前を変更することは現時点ではサポートされていません",
     "RenameProjectTask": "プロジェクト「{0}」の名前を変更しています...",
@@ -6702,6 +7565,7 @@
     "CreateProject.ProvisionContentService": "コンテンツサービスでのプロジェクトの予約中...",
     "OpenProject.ScanningAssets": "プロジェクト アセットをスキャン中...",
     "ShowMessageLogHyperlink": "出力ログを表示",
+    "ChangeActiveFork.ReloadPrompt": "Some referenced content was downloaded and can differ from one fork to another.\n\nChanging the fork will reload '{0}' and the content it references.",
     "SubmitProjectTask": "プロジェクト「{0}」を提出中…",
     "CreateProject.SyncWithContentService": "コンテンツ サービスと同期しています...",
     "OpenProject.SyncWithContentService": "コンテンツ サービスと同期しています...",
@@ -6709,12 +7573,14 @@
     "Deprecated_VModules": "このプロジェクトでは、次の非推奨の vmodule ファイルが使用されています。{0}：{1}",
     "MissingTemplateProject": "{0} に、プロジェクトのブランチを作成できません。ブランチの実行にはテンプレート プロジェクトが必要です",
     "ExternalContentUnknownError": "不明なエラー",
+    "SyncProjectsFail.UnknownError": "Unknown Error",
     "ProjectTrustDialog.Title": "Unreal Editorセキュリティ",
     "CreatePlugin.NoDestinationDirectory": "不明なプラグインの移行先ディレクトリ",
     "CreatePlugin.MissingName": "不明なプラグイン名",
     "OpenProject.Upgrading": "プロジェクトをアップグレード中...",
     "OpenProject.ValidatingProjects": "プロジェクトを検証中...",
     "ExternalContentLoadFail.Title": "警告",
+    "SyncProjectsFail.Title": "Warning",
     "OpenProjectDespiteMissingRedirectors": "プロジェクトで必要となる可能性のあるリダイレクタをロードできませんでした。引き続きプロジェクトを開くと、データ損失が発生する可能性があります。開きますか？",
     "ProjectTrustDialog.YesButton": "はい、作成者を信頼します",
     "CreateVKProjectOnlineFriendlyNameNotAllowed": "オンライン フレンドリー名でプロジェクトを作成する権限がありません",
@@ -6731,7 +7597,7 @@
     "AssignVersePathTitle": "Verseパスを割り当てる",
     "AssignVersePathToolTip": "Verseパスを割り当てる",
     "CloseSourceProjectLabel": "ソース コンテンツを閉じる",
-    "CloseSourceProjectTooltip": "ソース プロジェクトを閉じ、アップロードされたクック済みコンテンツに置き換えます",
+    "CloseSourceProjectTooltip": "Close the source project and replace it with its cooked content downloaded from the active fork or Live",
     "CopyVersePathLabel": "Verse パスをコピー",
     "CopyVersePathTooltip": "プロジェクトのプライマリ Verse パスをクリップボードにコピーします",
     "ProjectContextMenuEditSection": "編集",
@@ -6748,11 +7614,16 @@
     "RefreshingVersePathsToolTip": "再読み込み中...",
     "PrimaryVersePath": "プライマリVerseパスとして設定",
     "SetPrimaryVersePathToolTip": "プライマリVerseパスとして設定",
-    "AssignVersePathHint": "Verseパス"
+    "UnstableVerseVersionFilter": "Unstable Verse Version",
+    "AssignVersePathHint": "Verseパス",
+    "UnstableVerseVersionWarning": "Verse version {0} is unstable. Its behavior can change in future releases."
   },
   "ValkyrieProjectSettingsEditorViewModel": {
+    "ThumbnailOverwritePrompt": "'{0}' is outside of this project, so it will be copied over the existing thumbnail at '{1}'.\n\nOverwrite the existing file?",
     "RemoveMapsPrompt": "プレイ可能なプロジェクトはコンテンツを他のプロジェクトと共有できません\n\nGameFeatureDataからマップを削除し、コンテンツ共有を変更しますか？マップアセットは削除されません。",
     "RemoveMapsTitle": "コンテンツ共有を変更",
+    "ThumbnailTitle": "Change Thumbnail",
+    "ThumbnailCopyFailed": "Failed to copy '{0}' to '{1}'.",
     "RemoveMapsSaveFailed": "「{0}」の GameFeatureData を保存できなかったため、そのマップは保持され、コンテンツ共有は変更されませんでした",
     "ApiAccessNotEditableBecauseUnsynced": "コンテンツ共有レベルは同期できなかったため変更できません",
     "ApiAccessNotEditableBecausePublished": "このプロジェクトは公開済みであるため、コンテンツ共有レベルを下げることができません",
@@ -6802,9 +7673,6 @@
     "VersePathNotInProjectSysMetadata": "プロジェクトの sys メタデータに Verse パスが正常に設定されませんでした",
     "UnauthorizedAccessDialog.Message": "クリエイター ポータルのプロジェクト「{0}」(id：{1}) にはアクセスできません。\n\n通常、プロジェクトはそのままにしておき、このプロジェクトを作成したのと同じアカウントを使用するか、このプロジェクトを所有するチームのメンバーになって問題を解決します。\n\nまたは、このローカル プロジェクトをクリエイター ポータルのまったく新しいプロジェクトに関連付けることもできます"
   },
-  "ValkyrieProjectUniverseDataSet": {
-    "UnknownVersion": "UniverseDataSet が最新よりも新しいため"
-  },
   "ValkyrieProjectUtils": {
     "DescriptorWrite.CheckedOutOther": "「{0}」 ({1}) は他のユーザーによってチェックアウトされています変更はありません",
     "DescriptorWrite.ReadOnly": "「{0}」 ({1}) は読み取り専用です変更はありません",
@@ -6812,7 +7680,8 @@
     "CloseRefSourceProjects.ProjectReload.Msg": "「{0}」をリロードして、アップロードされたクック済みコンテンツでソースコンテンツを置き換える必要があります\n\n閉じられたプロジェクトの全ての推移的依存関係も、型互換性を確保するためにクック済みコンテンツに切り替わります\n\nあるいは、現時点ではソースコンテンツを保持し、次回「{0}」を開く際に再オープンしないようにすることもできます",
     "VKProjectFolderIsFile": "指示されたプロジェクト フォルダと同じパスを持つファイルがすでに次の場所にあります。\n{0}\nこのファイルを削除するか、別の名前または場所を選択してください",
     "VKProjectFileExists": "プロジェクトはすでに次の場所にあります。\n{0}\n別の名前または場所を選択してください",
-    "ConfirmForkUpload": "次のコンテンツをフォーク「{0}」にアップロードしますか？\n\n{1}\n\nこの操作は、このフォークを利用しているユーザーに影響します",
+    "OpenedProjectClosedDuringUpload": "A project was closed during the push to fork",
+    "ConfirmForkUpload": "Are you sure you want to push the following content to fork '{0}'?\n\n{1}\n\nThis will impact users who utilize this fork.",
     "BrowseForProject.BrowseDialogTitle": "「{0}」プロジェクトファイルをブラウズ",
     "CloseRefSourceProjects.ProjectReload.Cancel": "キャンセル",
     "GatherReferencedContentToLoad.MissingSourceProject.Cancel": "キャンセル",
@@ -6821,10 +7690,12 @@
     "RemapLocalVsReferencedContent.CannotFindExternalModule": "プロジェクト プラグイン {0} の参照先コンテンツを見つけられません",
     "RemapLocalVsReferencedContent.CannotFindLocalPlugin": "参照先コンテンツ「{0}」のパブリック プロジェクト プラグインが見つかりません",
     "VKCannotFindPlugin": "プラグインを見つけることができません",
-    "UploadTooManyModules": "一度に{0}のモジュールをアップロードすることはできません最大は{1}です",
+    "UploadTooManyModules": "Cannot push {0} module(s) at once. The maximum is {1}.",
     "CloseRefSourceProjects.ProjectReload.Title": "ソースコンテンツを閉じる",
     "CloseRefSourceProject": "参照先コンテンツのソース プロジェクト「{0}」を閉じています...",
     "CloseRefSourceProjects": "参照先コンテンツのソース プロジェクトを閉じています...",
+    "UploadToForkSuccessful.CopyIslandCode": "Copy Island Code",
+    "UploadToForkSuccessful.CopyIslandCodeToolTip": "Copy the island code of {0} to the clipboard: {1}",
     "CopyPluginAssets.CopyingAssets": "アセットをコピーしています...",
     "CopyVerseFiles": "Verse ファイルをコピーしています...",
     "CopyLocFiles": "ローカライゼーションファイルをコピー中...",
@@ -6836,27 +7707,27 @@
     "ErrorResolvingVersePathMessage": "「{0}」のプロジェクト ID が見つかりませんでした",
     "FeatureSetDefinitionNotFound": "機能セット「{0}メタデータ」の定義を取得できませんでした。 存在すること、読み込みが許可されていることを確認してください。",
     "DescriptorWrite.SaveFailed": "「{0}」を保存できませんでした ({1}){2}の{3}プロジェクトが変更され、その状態のままになっています",
-    "UniverseReloadFailed_Title": "ユニバースを切り替えられませんでした",
     "BrandReloadFailed_Title": "ブランドを切り替えることができませんでした",
     "OpenMultiProjectIncompatible.DontLoad": "読み込まない",
     "CloseRefSourceProjects.ProjectReload.DontReopen": "次回開かない",
     "VKFailFindLoadedPlugin": "ロードされているはずのプラグインを見つけられませんでした\n{0}",
     "FailFixMissingGameFeatureData": "不足しているGameFeatureDataを修正できませんでした(詳細はログを参照してください)",
-    "UploadModulesFailToGetForkId": "アップロードするフォークを取得できませんでした",
-    "UploadProjectsFailToGetForkId": "アップロードするフォークを取得できませんでした",
+    "UploadModulesFailToGetForkId": "Failed to get fork to push to",
+    "UploadProjectsFailToGetForkId": "Failed to get fork to push to",
     "InstallProjectPluginsFailed": "プロジェクトプラグインのインストールに失敗しました (詳細はアウトプットログを参照)",
     "VKFailLoadPluginWithExistingName": "プラグインをロードできませんでした。\n{0}\n\nすでに登録済みの {1} というプラグインが次の場所にあります。\n{2}",
     "VKFailLoadGameFeaturePlugin": "プラグインをロードできませんでした\n{0}\n\n{1}",
     "VKFailLoadPlugin": "プラグインをロードできませんでした\n{0}{1}",
     "RemapLocalVsReferencedContent.FailedToLoadAsset": "{0} をロードできませんでした",
+    "UploadModuleBatchItemError": "Failed to push one or more modules to fork",
     "RemapLocalVsReferencedContent.FailedToRemap": "{0} にある一部の参照を再マッピングできませんでした",
     "OpenSourceProjects.FailGetProjectInfo": "「{0}」の情報を取得できませんでした",
     "RemapLocalVsReferencedContent.FailSave": "一部のアセットを保存できませんでした (メッセージ ログを参照)",
     "VKFailTerminateGameFeaturePlugin": "異常なゲーム機能プラグインを終了できませんでした \n{0}\n\n{1}",
-    "UploadModuleBatchItemError": "1つ以上のモジュールをフォークにアップロードできませんでした",
     "VKProjectFolderNotEmpty": "ファイルがすでに次の場所にあります\n{0}\nこれらのファイルを削除するか、別の名前または場所を選択してください",
-    "UploadFinalizing": "アップロードを終了しています...",
+    "UploadFinalizing": "Finalizing push...",
     "FixingProjectSlowTask": "プロジェクトを修正中...",
+    "UploadRetrying": "Fork changed during push, pushing again...",
     "GatherVerseFiles": "Verse ファイルを収集しています...",
     "CopyPluginAssets.GatherAssets": "アセットを収集しています...",
     "GatherLocFiles": "ローカライゼーションファイルを生成中...",
@@ -6872,10 +7743,8 @@
     "ModuleIdNotFoundOnline": "ローカルモジュール「{0}」がオンラインプロジェクトのいずれのモジュールとも一致しません",
     "ModuleNotFoundOnline": "ローカルモジュール「{0}」がオンラインプロジェクトのいずれのモジュールとも一致しません\n\nこれは対象のオンラインプロジェクトが間違っている可能性があることを意味します\n続行しますか？",
     "AmbiguousModuleMappingMessage": "複数のローカルモジュールがオンラインモジュール「{0}」にマップされています",
-    "CreateReservedLinkIfNeeded.NoProjectId": "プロジェクトに関連付けられたコンテンツサービス ID がありません",
-    "UpdateReservedLinkMatchmaking.NoProjectId": "プロジェクトに関連付けられたコンテンツサービス ID がありません",
-    "UploadModulesNoActiveFork": "アップロードするアクティブなフォークがありません",
-    "UploadProjectsNoActiveFork": "アップロードするアクティブなフォークがありません",
+    "UploadModulesNoActiveFork": "No active fork to push to",
+    "UploadProjectsNoActiveFork": "No active fork to push to",
     "YouMustHaveAnOpenProjectMessage": "ローカルプロジェクトが指定されていません",
     "NoOpenedProjectToUpload": "アップロードする開かれたプロジェクトがありません",
     "RemapLocalVsReferencedContent.NothingToRemap": "再マッピングするものが何もありません！",
@@ -6893,8 +7762,6 @@
     "ProjectDependencyCycle": "「{0}」で、プロジェクトの依存関係の循環が検出されました",
     "ProjectDependencyCycles": "プロジェクトの依存関係の循環が検出されました",
     "DescriptorWrite.ReadOnlyMode": "読み取り専用モードではプロジェクトファイルを変更できません変更はありません",
-    "CreateReservedLinkIfNeeded.ProjectNotOpened": "プロジェクトが開かれていません",
-    "CreateReservedLinkIfNeeded.ProjectNotSynced": "プロジェクトがコンテンツサービスと同期されていません",
     "VKProjectLocationIsEmpty": "プロジェクトの場所を空にすることはできません",
     "VKProjectLocationIsNotValidPath": "プロジェクトの場所が有効なパスではありません。\n{0}",
     "VKProjectLocationMustBeAbsolute": "プロジェクトの場所は絶対パスでなければなりません",
@@ -6903,6 +7770,14 @@
     "RemapLocalVsReferencedContent.ProjectPluginsWithSameName": "プロジェクト プラグイン {0} には、プラグイン {2} と同じフレンドリー ネーム「{1}」があるため、無視されています",
     "UploadToForkProjectUploadFailed": "プロジェクトのアップロードに失敗しました",
     "UploadToForkProjectUploadFailedWithReason": "プロジェクトのアップロードに失敗しました\n{0}",
+    "UploadProjectsToFork.Title": "Push to Fork",
+    "UploadToForkCanceled": "Push to fork canceled",
+    "UploadToForkError": "Push to fork failed",
+    "UploadSystemComment": "Pushed with {0} version {1}",
+    "UploadComplete": "Pushed {0} module(s)",
+    "UploadedModules": "Pushed {0} of {1} module(s)...",
+    "UploadingModules": "Pushing {0} module(s) to fork...",
+    "UploadProjectsToFork": "Pushing {0}|plural(one=project,other=projects) to fork '{1}'...",
     "RetrievingProjectInformationMessage": "オンラインプロジェクトに再バインド中...",
     "OpenMultiProjectIncompatible.Msg": "参照コンテンツは、\n{0}\nソースプロジェクトを使用すべきではありません。\n{1}\n\nソースプラグイン「{2}」は、モジュール ID ({3}) にちなんだ名前ではないため、このコンテキストで使用すると、読み込みの問題や検証エラーが発生する可能性があります。\n\nソースコンテンツを読み込みますか (非推奨)？",
     "GatherReferencedContentToLoad.MultiProjectIncompatible.Msg": "参照コンテンツ\n{0}\nはソースプロジェクトを使用すべきではありません\n{1}\n\nソースプラグイン「{2}」はモジュールID ({3}) にちなんで名付けられていないため、このコンテキストで使用すると読み込みの問題や検証エラーが発生する可能性があります\n\nアップロードされたコンテンツを代わりにロードするか、ソースコンテンツをロードするか (推奨されません)、プロジェクトのオープンをキャンセルするかを選択します",
@@ -6925,13 +7800,16 @@
     "OpenSourceProjects.IncompatibleProject": "ソースプロジェクトはアップロードされたコンテンツと互換性がありません",
     "GatherReferencedContentToLoad.MissingSourceProject.Title": "ソース プロジェクトが見つかりませんでした",
     "RemapLocalVsReferencedContent.Success": "アセット参照が正常に再マッピングされました",
-    "ForkUploadSuccessful": "フォークに正常にアップロードされました",
+    "ForkUploadSuccessful": "Successfully pushed to fork",
+    "UploadToForkSuccessful": "Successfully pushed to fork",
+    "UploadToForkSuccessfulWithName": "Successfully pushed to fork '{0}'",
     "TemplateCannotUseFeatureSet": "テンプレート「{0}」が機能セット「{1}」を使用できません。",
     "InvalidDocsUrlMessage": "このプロジェクト(「{0}」)のドキュメントのURLは無効です。\n完全修飾のウェブURL (例:https://example.com)および{1}ドキュメントページID (例:this-is-an-example-page-id)のみがサポートされています。",
-    "UniverseChangeReadOnly": "エディタは読み取り専用モードです",
     "BrowseForProject.InvalidProject": "選択したプロジェクト ファイルは有効ではありません。\n\n{0}",
     "ProjectInEditSession": "プロジェクトは現在編集セッション中です",
     "ProjectSyncingWithContentServiceMessage": "プロジェクトは現在コンテンツサービスと同期中です",
+    "ReloadProjectGone": "The project is no longer loaded, so it was not reopened.",
+    "ReloadNoProjectManager": "The project was saved but could not be reopened; the change applies the next time it is opened.",
     "BrowseForProject.WrongProject": "選択したプロジェクトは「{0}」ではありません",
     "BrowseForProject.WrongProjectForId": "選択しているプロジェクトは「{0}」ではありません。\n\nID が「{1}」であるプロジェクトを探しています",
     "GatherReferencedContentToLoad.MissingSourceProject.Msg": "\n「{0}」\nのソースプロジェクトがディスク上で見つかりませんでした\n\nプロジェクトを開く処理をキャンセルするか、アップロードされたクック済みコンテンツをロードして続行しますか？",
@@ -6939,25 +7817,15 @@
     "RemapLocalVsReferencedContent.NoRootPlugin": "プロジェクトにルート プラグインがありません",
     "RemapLocalVsReferencedContent.SinglePluginProject": "プロジェクトに 1 つのプラグインしかないため、再マッピングするものが何もありません",
     "RemapLocalVsReferencedContent.NoRefencedContent": "参照先のコンテンツがないため、再マッピングするものが何もありません",
-    "UniverseChangeNewerEntry": "このプロジェクトのUniverseは、新しいバージョンのエディタで設定されました",
-    "UploadModuleEmptyResult": "アップロードの結果を確認できません",
+    "UploadModuleEmptyResult": "Unable to confirm results of the push",
     "ErrorGatheringUploadedModules": "アップロードされたモジュールの収集時に予期しないエラーが発生しました (詳細はログを参照してください)",
     "RemapLocalVsReferencedContent.UnexpectedRemapPathError": "{0} の再マッピング時に予期しないエラーが発生しました",
     "UnloadingPlugins": "プラグインをアンロード中...",
-    "UploadProjectsToFork.Title": "フォークにアップロード",
-    "UploadToForkCanceled": "フォークへのアップロードがキャンセルされました",
-    "UploadToForkError": "フォークへのアップロードに失敗しました",
-    "UploadSystemComment": "バージョン{1}で{0}にアップロード済み",
-    "UploadComplete": "アップロードされた{0}モジュール",
-    "UploadedModules": "{0}個中{1}個のモジュールをアップロード中...",
-    "UploadProjectsToFork": "フォーク「{0}」にプロジェクトをアップロード中...",
-    "UploadingModules": "フォークに{0}モジュールをアップロード中...",
+    "UploadToForkSuccessful.ViewInCreatorPortal": "View in Creator Portal",
     "GatherReferencedContentToLoad.MultiProjectIncompatible.Title": "注意",
     "OpenMultiProjectIncompatible.Title": "警告",
     "CreateProjectPublicApiNotAllowed": "コンテンツを共有するプロジェクトを作成する権限がありません",
     "CreateProjectModuleApiNotAllowed": "コンテンツを他のプロジェクトと共有するプロジェクトを作成する権限がありません",
-    "CreateReservedLinkIfNeeded.NotLoggedIn": "コンテンツサービスにアクセスするにはログインが必要です",
-    "UpdateReservedLinkMatchmaking.NotLoggedIn": "コンテンツサービスにアクセスするにはログインが必要です",
     "YouMustBeLoggedInMessage": "別のプロジェクトにバインドするにはログインが必要です",
     "UploadModulesNotLoggedIn": "モジュールをアップロードするにはログインする必要があります",
     "ProjectModuleCountMismatchMessage": "ローカルプロジェクトのモジュール数がオンラインプロジェクトと異なります (「{0}」対「{1}」)\n\nこれは対象のオンラインプロジェクトが間違っている可能性があることを意味します\n続行しますか？",
@@ -6966,13 +7834,13 @@
     "GatherReferencedContentToLoad.MultiProjectIncompatible.UnsetModuleId": "未設定",
     "OpenMultiProjectIncompatible.UnsetModuleId": "未設定",
     "BrowseForProject.KeepBrowsing": "{0}\n\nブラウズを続けますか？",
-    "UniverseChangeUnknownPairing": "{0} / {1}は既知のユニバースおよびIPプログラムではありません",
     "PrivateNotPlayable.Headline": "{0}は他のプロジェクトとコンテンツを共有しておらず、再生できません",
     "NonPrivatePlayable.Headline": "{0}はプレイ可能ですが、他のプロジェクトとコンテンツを共有しています",
     "VerseIdentifierTerm": "{0}名",
     "VKPluginNameTooLong": "{0} の名前は、{1} 文字を超える長さにすることはできません"
   },
   "ValkyrieProjectsController": {
+    "OpenFromSource_AllProjects": "All Projects",
     "ArchiveProjectContextMenuEntry": "アーカイブ",
     "ArchiveProjectContextMenuEntry_ToolTip": "プロジェクトをアーカイブします",
     "ArchiveProjectsContextMenuEntry_ToolTip": "選択したプロジェクトをアーカイブします",
@@ -7017,6 +7885,7 @@
     "RemoveLocalProjectsMenuEntry_ToolTip": "選択したプロジェクトをブラウザから非表示にします。デフォルトのプロジェクト フォルダにあるプロジェクトは維持されます。プロジェクトはその場所をブラウズすることで再追加できます",
     "RemoveLocalProjectMenuEntry_ToolTip": "ブラウザからこのプロジェクトを非表示にします プロジェクトは、その場所にブラウジングすることで再追加できます",
     "AcceptTeamMembershipInvitationPrompt": "プロジェクト「{0}」にアクセスするにはプロジェクトのチームに参加する必要があります。",
+    "OpenFromSource_MainProjectOnly": "Main Project Only",
     "ManageSection": "管理",
     "MyLocalProjectsText": "マイローカルプロジェクト",
     "DisplayNameText": "マイプロジェクト",
@@ -7027,15 +7896,20 @@
     "RemoveLocalProjectMenuEntry_ToolTip_Disabled": "非表示にできるのは、デフォルトのプロジェクト フォルダ (「{0}」) 外のプロジェクトのみです",
     "OnlyArchivedProjectsToolTip": "アーカイブ済みプロジェクトのみを表示",
     "OpenProjectActionText": "開く",
+    "OpenFromSourceLabel": "Open from Source",
+    "OpenFromSource_AllProjectsTooltip": "Open from source every referenced project you have access to. The others load their content from the selected fork",
+    "OpenFromSource_SameAsLastTimeTooltip": "Open from source the projects that were opened from source last time. The other referenced projects load their content from the selected fork",
+    "OpenFromSource_MainProjectOnlyTooltip": "Open only this project from source. Referenced projects load their content from the selected fork",
     "OpenProjectFolderContextMenuEntry_ToolTip": "{FileManagerName}でプロジェクト フォルダーを開きます",
     "ProjectAccessTitle": "プロジェクトアクセス",
-    "ReferencedContentLabel": "参照コンテンツ",
     "LoadingProjectDocumentMessage": "プロジェクト情報を取得しています...",
     "RevisionControlSectionHeading": "リビジョンコントロール",
+    "OpenFromSource_SameAsLastTime": "Same Projects as Last Time",
     "SelectProjectByIdButtonText": "IDで選択...",
     "BrowseForProjectOnDiskTitleText": "開くプロジェクトを選択",
     "SelectProjectByIdButtonToolTip": "GUID、Verse パスまたはリンク コードでプロジェクトを選択します",
     "OpenProjectFolderContextMenuEntry": "{FileManagerName}で表示する",
+    "SourceRevisionLabel": "Source Revision",
     "CannotArchiveProjectInBatch": "このプロジェクトはアーカイブできません",
     "IslandAuthorityWarningModalText": "このプロジェクトは開くことができません。島に変換されました。\n開く前にプロジェクトに変換し直してください。\n<a id=\"island_conversion_docs\" href=\"{0}\" style=\"ValkyrieEditor.HyperlinkStyle\">詳細情報</>",
     "CannotUnarchiveProjectInBatch": "このプロジェクトはアーカイブ解除できません",
@@ -7090,6 +7964,7 @@
     "DownloadSizeLimitsNotFound": "ダウンロードサイズ: エラー、上限を取得できません",
     "GettingDownloadLimitFromServerPlaceholder": "ダウンロードサイズ: サーバーからダウンロード上限を取得中...",
     "StaleDataPlaceholder": "ダウンロードサイズ: リフレッシュ中…",
+    "DownloadSizeOtherVersion": "Download Size: Unavailable for this version",
     "WaitingForCookPlaceholder": "ダウンロードサイズ: クックを待機中...",
     "DownloadSizeWithLimitFmt": "ダウンロードサイズ: {CombinedDownloadSize} / {ProjectDownloadSizeLimit} (最大)",
     "PublishingReport_Experimental": "実験的機能",
@@ -7100,7 +7975,6 @@
     "PublishingReport_MemoryUsage": "メモリ使用量",
     "MemoryCheck_Calculating": "メモリ使用量: 計算中...",
     "MemoryCheck_CalculationFailed": "メモリ使用量: 計算が失敗しました",
-    "MemoryCheck_SamplerFailed": "メモリ使用量: 計算が失敗しました",
     "MemoryCheck_NotYetCalculated": "メモリ使用量: 未計算",
     "MemoryCheck_Result": "メモリ使用量: {0}",
     "ValkyrieProjectSubMenuPublishingReportSection": "レポートの公開",
@@ -7179,10 +8053,10 @@
   },
   "ValkyrieRevisionControl": {
     "UnknownProvider": "「{0}」はリビジョン コントロール プロバイダーではありませんプロバイダー：{1}",
+    "CheckInFailed": "Committing failed; see the editor log for details.",
+    "CheckInCanceled": "Committing was canceled.",
     "ConnectFailed": "リビジョン コントロールへの接続に失敗しました",
     "CheckInNotConnected": "リビジョン コントロールが接続されていません",
-    "CheckInFailed": "チェックインに失敗しました。詳細についてはエディタ ログを参照してください",
-    "CheckInCanceled": "チェックインがキャンセルされました",
     "ProviderUnavailable": "{0} は現在使用できません"
   },
   "ValkyrieSingleExecutableWorkflow": {
@@ -7209,6 +8083,8 @@
     "Status_Unknown": "不明"
   },
   "ValkyrieSourceControlProjectCustomization": {
+    "DownloadedLatestNoLiveRevision": "No live revision of {0} was found, so its latest revision was downloaded",
+    "DownloadedLatestNoForkRevision": "No revision of {0} was found in the selected fork, so its latest revision was downloaded",
     "SyncProjectActionText": "同期",
     "SyncAlreadyInProgress": "このプロジェクトはすでに同期中です",
     "SyncLoreProjectAnnotationText": "このプロジェクトには Lore が利用されています プロジェクトはお使いのコンピュータに同期されます。",
@@ -7246,6 +8122,7 @@
     "InvalidProjectFilePath": "プロジェクトの場所 (「{0}」)、プロジェクト フォルダ名 (「{1}」)、プロジェクト名 (「{2}」) の検証が失敗しました：{3}"
   },
   "ValkyrieTeamSelectionItem": {
+    "CreateTeamNameText": "Create a team...",
     "NoTeamNameText": "チームなし(自分だけ)"
   },
   "ValkyrieTemplateCategoryController": {
@@ -7326,6 +8203,7 @@
     "Properties.Error.IllegalPropertyValue": "不正なプロパティのオーバーライド：「{ObjectPath}」の「{PropertyPath}」に「{InstanceTypePathName}」のインスタンスに対するプロパティ「{PropertyPathName}」の値「{OverrideValue}」(デフォルト「{DefaultValue}」) があります({ValidatorClass})",
     "Soft Reference": "{0} から {1} へのソフト参照が不正です",
     "WorldLimits.TooManyIslandSettings": "レベルに、{0} 個の島設定の仕掛けがあります。レベルにある島設定の仕掛けは 1 つである必要があります",
+    "WorldLimits.InWorldWidgetRenderTargets": "Level has {Count} in-world widgets whose render targets need an estimated {Total} on Mobile (limit {Limit}). Each in-world widget draws into its own texture, and too many run low-end devices out of memory. Largest: ({ValidatorClass})",
     "WorldLimits.NoIslandSettingsAllowed": "レベルはプレイセットとしてフラグが付けられており、{0} 島設定仕掛けがあります。プレイセットには以下が含まれていてはいけません",
     "MetaSoundValidationFail_NotPreset": "MetaSound はプリセットである必要があります",
     "MetaSoundValidationFail_NotPresetFromBuiltIn": "MetaSound プリセットはビルトイン MetaSound から作成されている必要があります",
@@ -7348,8 +8226,10 @@
     "WorldLimits.ActorCountError.TitleFmt": "{TitleMessage}。一意のアクタ: ({ValidatorClass})",
     "Blueprints.ActorCountError.UniqueActorOverflow": "• さらに{0}個",
     "Blueprints.Error.RestrictedContent.RestrictedObjectOverflow": "• さらに{0}個",
+    "WorldLimits.InWorldWidgetOverflow": "• ... and {0} more",
     "Blueprints.Error.RestrictedContent.RestrictedObject": "• {0}",
-    "WorldLimits.ActorCountError.UniqueActor": "• {0}"
+    "WorldLimits.ActorCountError.UniqueActor": "• {0}",
+    "WorldLimits.InWorldWidget": "• {0} ({1})"
   },
   "ValkyrieValidator.StaticMesh": {
     "FinalText": "  {CombinedIssues} ({ValidatorName})",
@@ -7445,17 +8325,27 @@
   },
   "ValkyrieVersePropertyValidator": {
     "VersePropValidation.ObjPath": "(オブジェクトパス:",
+    "VersePropValidation.SubobjectConstructAccess": "Construction of '{0}' not permitted by its Verse constructor access specifier ({1}) on property",
     "VersePropValidation.MissingEnum": "プロパティにenum値がありません",
     "VersePropValidation.NonConcreteType": "プロパティの非具象タイプ",
+    "VersePropValidation.FieldOperationOverride": "Override",
+    "VersePropValidation.PropertyOverrideAccess": "Override not permitted by the Verse access specifier ({0}) that '{1}' declares on property",
+    "VersePropValidation.FinalPropertyOverride": "Override not permitted by the final specifier that '{0}' declares on property",
+    "VersePropValidation.FieldOperationRemoval": "Removal",
     "VersePropValidation.UninitArrayProp": "未初期化のプロパティ",
     "VersePropValidation.UninitMapKeyProp": "プロパティの配列要素が未初期化です",
     "VersePropValidation.UninitMapValueProp": "プロパティのマップキー要素が未初期化です",
     "VersePropValidation.UninitProp": "未初期化のプロパティ",
+    "VersePropValidation.UnknownDeclaringScope": "an unknown scope",
     "VersePropValidation.ComponentName": "コンポーネント",
     "VersePropValidation.EntityName": "エンティティ",
     "VersePropValidation.ObjectName": "物体",
+    "VersePropValidation.SubobjectAccess": "{0} of '{1}' declared by '{2}' not permitted by its Verse access specifier ({3}) on property",
     "VersePropValidation.PropIssue": "{0}:「{1}{2}」({3}) Verse 時{4}:",
     "VersePropValidation.FullMsg": "{0}: Verse「{1}{2}」({3}){4}: 「{5}」(オブジェクトパス: 「{6}」)"
+  },
+  "ValkyrieVerseVersion": {
+    "UnstableVersionOption": "{0} (Unstable)"
   },
   "VerseBuildValidationSubsystem": {
     "OnEditorMapLoad.ErrorNotification": "Verse のビルドエラーが原因でマップをロードできませんでした。エラーを修正してから、マップをロードし直してください",
@@ -7467,16 +8357,14 @@
     "ShowFlagDisplayName": "ゲームプレイカメラ"
   },
   "VerseClassDetails": {
-    "AddInternalFieldButton": "追加",
+    "AddLabel": "Add",
     "AddNewLabel": "追加",
     "AddNewToolTip": "新しいプロパティを追加します。",
-    "AddInternalFieldButtonToolTip": "Verse フィールドを追加し、それをこの内部フィールドにバインドします",
-    "DefaultCategory": "デフォルト",
-    "UnboundFieldsCategoryDisplayName": "内部フィールド (未バインド)",
+    "AddInternalFieldToolTipFormat": "Add this internal field as a {0}",
+    "UnboundFieldsCategoryDisplayName": "Internal Fields",
     "OverrideText": "オーバーライドする",
-    "SelectInternalFieldTypeToolTip": "この内部フィールドの追加時に使用する Verse フィールドを選択します",
     "UnsupportedDefaultLabel": "サポートされていないデフォルト",
-    "AddNewField": "Verse フィールドはアセット ダイジェストに反映されます。\nフィールドを追加し、[Details (詳細)] または [View Bindings (ビュー バインディング)] パネルで選択したウィジェットにバインドします。",
+    "AddNewField": "Verse fields are reflected in the Asset digest.\nAdd a field and bind it to a selected asset in the Details or View Bindings panel.",
     "UnboundFieldFormat": "{0} ({1})"
   },
   "VerseClassSettingsDetails": {
@@ -7498,6 +8386,10 @@
     "TedsTypeInfoNotAvailable": "TEDS型が利用できません",
     "VariableTypeToolTip": "この変数で保持するデータの型",
     "LogicType": "true および False 値"
+  },
+  "VerseClassTypeAdapterDetails": {
+    "DefaultCategory": "Default",
+    "DuplicateNameErrorFormat": "Field name {0} already in use."
   },
   "VerseDeviceCustomization": {
     "SetDeviceTransaction": "アセットを編集",
@@ -7521,9 +8413,33 @@
     "VerseValidationLogCategoryName": "Verseの検証",
     "RebuildToFixValidationErrors.Title": "Verseの検証の警告"
   },
+  "VerseFieldAuthoring": {
+    "AddVerseField": "Add Verse Field",
+    "DuplicateVerseField": "Duplicate Verse Field",
+    "EditVerseField": "Edit Verse Field",
+    "RemoveVerseField": "Remove Verse Field"
+  },
+  "VerseFieldOverrideUtilities": {
+    "ResetField": "Reset Verse Field"
+  },
   "VerseInteractProxyActor": {
     "CannotInteractionMessage": "インタラクトできない",
     "InteractionMessage": "インタラクト"
+  },
+  "VerseInternalFieldBindingNodeBuilder": {
+    "InternalFieldName": "Internal Field Binding",
+    "NoBindingName": "No Binding",
+    "NoSelectedField": "Not Bound",
+    "NoBindingToolTip": "Not bound to an internal field.",
+    "SelectedBindingFormat": "{0} ({1})",
+    "InternalFieldBindingFormat": "{0} ({1}) - {2}",
+    "InternalFieldBindingToolTipFormat": "{0} ({1}) - {2}\n{3}"
+  },
+  "VerseMaterialClassLibrary": {
+    "AddInterface": "Add Verse Interface",
+    "AddParameterOverride": "Add Verse Parameter Override",
+    "RemoveInterface": "Remove Verse Interface",
+    "RemoveParameterOverride": "Remove Verse Parameter Override"
   },
   "VerseMeshPartEditor": {
     "AddInterface": "インターフェースを追加",
@@ -7557,7 +8473,6 @@
     "CommonCategory": "共通",
     "CommonCategoryToolTip": "共通",
     "Mutability_Constant": "定数",
-    "Documentation": "ドキュメント",
     "DefaultValueHandle": "Verse デフォルト値を有効化または無効化",
     "TooManyParams": "新しいパラメータの追加に失敗しました\n回数は{0}に制限されています",
     "WriteAccess": "指定しない場合、書き込みアクセスはメインのアクセスと同じになります",
@@ -7572,7 +8487,9 @@
   "VersePropertyEditDropDown": {
     "Cancel": "キャンセル",
     "Delete": "削除",
-    "Duplicate": "複製"
+    "Duplicate": "複製",
+    "ResetToolTip": "Remove this property, keeping the asset parameter it's bound to.",
+    "Reset": "Reset"
   },
   "VerseSkelMeshEditorExtension": {
     "SkeletalMeshPart_AddAssociation": "関連付けを追加",
@@ -7634,6 +8551,9 @@
     "UpdateClassData": "Verse クラス データをアップデートします",
     "UpdateFieldData": "Verse フィールド データをアップデートします"
   },
+  "VerseTypeBlueprintClassDetails": {
+    "DefaultCategory": "Default"
+  },
   "VerseTypeEditor": {
     "VerseClassSettingsUMGSummoner_Label": "クラス設定",
     "VerseClassSettingsUMGSummoner_ViewMenu_Tooltip": "Verseクラス設定を表示",
@@ -7685,9 +8605,9 @@
     "ForkDetailsCreated": "作成:{0}",
     "ForkDetailsId": "フォークID:{0}",
     "ForkDetailsName": "フォーク名:{0}",
+    "NoForkDisplayName": "Live",
     "ForkDetailsModified": "修正:{0}",
     "ForkDetailsModifiedNever": "なし",
-    "NoForkDisplayName": "フォークなし (ライブ)",
     "ForkDetailsNotes": "メモ：{0}",
     "ForkDetailsOwner": "オーナー:{0}({1} {2})",
     "ForkDetailsParentId": "親フォーク：{0}",
@@ -7708,10 +8628,23 @@
     "ContenWithoutExposedAsset": "公開アセットのないコンテンツ",
     "SomeContentFailedToLoad": "一部のコンテンツの読み込みに失敗しました"
   },
+  "VkForkContextMenu": {
+    "CopyForkId": "Copy Fork ID",
+    "CopyForkInfo": "Copy Fork Info",
+    "CopyForkInfoTooltip": "Copy fork information to the clipboard",
+    "CopyForkIdTooltip": "Copy the fork ID to the clipboard",
+    "ViewForkInContentService": "View in Content Service",
+    "ViewForkInCreatorPortal": "View in Creator Portal",
+    "ViewForkInEpicenter": "View in Epicenter",
+    "ViewForkInContentServiceTooltip": "View the fork on the Content Service website",
+    "ViewForkInCreatorPortalTooltip": "View the fork on the Creator Portal website",
+    "ViewForkInEpicenterTooltip": "View the fork on the Epicenter website"
+  },
   "VkForkManager": {
     "ForkChangeInProgress": "別のフォーク変更がすでに進行中です完了したらもう一度試してください",
     "ForkChangePreventedNoReason": "現在のセッションで何らかの理由によりフォークを変更できません",
     "ForkNotSupportedOnBackend": "このセッションが接続されているバックエンドは{0}フォークを提供していません",
+    "ForkChangeCanceled": "The fork change was canceled",
     "NotLoggedIn": "フォークにアクセスするにはログインする必要があります"
   },
   "VkMaterialNodeDetails": {
@@ -7787,6 +8720,9 @@
     "Instructions": "これはテンプレート フォームですご自身で作成している武器の最低の希少性とティアであると想定して記入してくださいすべての情報が正しく入力されていることを確認してから、下部にある [Create Assets... (アセットを作成...)] でアセットを作成します",
     "WeaponOutputDirectoryPicker": "武器出力ディレクトリ"
   },
+  "WidgetComponentOwnerValidator": {
+    "RequiresEntityType": "Entity '{0}' carries {1}, which can only be used on {2}."
+  },
   "WidgetCopyModule": {
     "DeepCopyWidget": "ウィジェットをコピー(ディープコピー)...",
     "ResultToast": "コピー完了",
@@ -7803,6 +8739,98 @@
     "ExecuteCopyTask": "アセットを処理しています...",
     "SelectDepLabel": "依存関係を選択",
     "ExcludePathsTooltip": "部分文字列のスペース区切りのリスト。パスにこれらのトークンのいずれかが含まれる依存関係は除外されます (ソース アセットは除外されません)"
+  },
+  "WidgetEntityClassTypeActions": {
+    "FailedToOpenPrefab": "Failed to open widget prefab {0} (missing generated class)."
+  },
+  "WidgetEntityManipulation": {
+    "InsertElementComponentFailed": "Could not add a {0} to the new {1} in {2}.",
+    "AddElementComponentFailed": "Could not add a {0} to {1}.",
+    "SetElementComponentFailed": "Could not add a {0} to {1}.",
+    "ReplaceDeleteFailed": "Could not delete {0} once replaced.",
+    "ReplaceMoveComponentFailed": "Could not move the {0} of {1} to the new {2}.",
+    "MoveElementComponentFailed": "Could not move the {0} of {1} to {2}.",
+    "WrapReparentFailed": "Could not move {0} into its new {1}.",
+    "ReplaceMoveChildFailed": "Could not move {0} into the new {1} replacing {2}.",
+    "RemoveElementComponentFailed": "Could not remove the {0} of {1}.",
+    "WrapSelectionRefused": "Could not wrap {0} with a new {1}."
+  },
+  "WidgetFlexContentAlignment": {
+    "FlexContentAlignmentCenter": "Center Alignment",
+    "FlexContentAlignmentEnd": "End Alignment",
+    "FlexContentAlignmentFill": "Fill Alignment",
+    "FlexContentAlignmentSpaceAround": "Space Around Alignment",
+    "FlexContentAlignmentSpaceBetween": "Space Between Alignment",
+    "FlexContentAlignmentSpaceEvenly": "Space Evenly Alignment",
+    "FlexContentAlignmentStart": "Start Alignment"
+  },
+  "WidgetFlexDirection": {
+    "FlexColumnDirection": "Column Flow Orientation",
+    "FlexColumnReverseDirection": "Reverse Column Flow Orientation",
+    "FlexRowReverseDirection": "Reverse Row Flow Orientation",
+    "FlexRowDirection": "Row Flow Orientation"
+  },
+  "WidgetFlexWrap": {
+    "FlexNoWrap": "Don't Wrap Content",
+    "FlexWrapReverse": "Reverse Wrap Content",
+    "FlexWrap": "Wrap Content"
+  },
+  "WidgetLayerMenu": {
+    "UnnamedLayer": "(Unnamed)"
+  },
+  "WidgetPrefabEditActions": {
+    "InsertWidgetTransaction": "Insert {0}",
+    "ReplaceWidgetTransaction": "Replace with {0}",
+    "WrapWidgetTransaction": "Wrap with {0}"
+  },
+  "WidgetPrefabEditMenus": {
+    "InsertSubMenu": "Insert",
+    "InsertSubMenuToolTip": "Insert a new widget",
+    "ReplaceWithSubMenu": "Replace With",
+    "ReplaceWithSubMenuToolTip": "Replace the selection with",
+    "WrapWithSubMenu": "Wrap With",
+    "WrapWithSubMenuToolTip": "Wrap the selection with"
+  },
+  "WidgetPrefabEditorCommands": {
+    "WidgetPrefabEditorCommands": "Widget Prefab Editor"
+  },
+  "WidgetPrefabEditorDesignSurface": {
+    "ResizeWidgetPrefabTransaction": "Resize Widget Prefab"
+  },
+  "WidgetPrefabEditorToolSelect": {
+    "SelectLayer": "Select Layer",
+    "SelectLayerTooltip": "Select one of the layers under the cursor"
+  },
+  "WidgetPrefabEditorUtils": {
+    "EditRollbackFailed": "{0} failed and could not be undone: {1} Reopen the prefab without saving.",
+    "EditRolledBack": "{0} failed and was undone: {1}"
+  },
+  "WidgetPrefabShowFlagsDropdown": {
+    "ShowFlagsSection": "Show Flags",
+    "ShowFlagsDropdownToolTip": "Show flags"
+  },
+  "WidgetPrefabSizeLabelIndicator": {
+    "SizeFormat": "{0} × {1}"
+  },
+  "WidgetPrefabToolPalette": {
+    "InsertButtonToolTip": "Insert a button (not available yet)",
+    "InsertLayoutToolTip": "Insert a layout container",
+    "LayoutTransformSection": "Layout Transform",
+    "ReplaceWithToolTip": "Replace the selection with",
+    "ResizeSection": "Resize",
+    "SelectModeToolTip": "Select tool modes",
+    "WrapWithToolTip": "Wrap the selection with"
+  },
+  "WidgetPrefabViewportWidget": {
+    "WidgetPrefabViewportPurpose": "Widget that displays the 2D design surface for widget prefabs."
+  },
+  "WidgetPrefabZoomDropdown": {
+    "ZoomSection": "Zoom",
+    "ZoomIncrementSection": "Zoom Increment",
+    "ZoomDropdownToolTip": "Zoom level"
+  },
+  "WidgetPrefabZoomLevels": {
+    "ZoomPercentageFormat": "{0}%"
   },
   "WorldPartition": {
     "FortCellTransformerMass": "シンプルな破壊可能小道具のセルトランスフォーマー"
