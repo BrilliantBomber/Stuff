@@ -78,6 +78,118 @@
         "DefaultValue": 3.4028235E+38,
         "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
         "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Phoebe.Aiming.SMG.LowDamage.ExtraHitOddsCurve": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 0.0,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.14,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.16,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.5,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.52,
+            "Value": 2.0
+          },
+          {
+            "Time": 0.84,
+            "Value": 2.0
+          },
+          {
+            "Time": 0.86,
+            "Value": 3.0
+          },
+          {
+            "Time": 1.0,
+            "Value": 3.0
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Phoebe.Aiming.Rifle.LowDamage.ExtraHitOddsCurve": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 0.0,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.04,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.06,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.24,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.26,
+            "Value": 2.0
+          },
+          {
+            "Time": 0.64,
+            "Value": 2.0
+          },
+          {
+            "Time": 0.66,
+            "Value": 3.0
+          },
+          {
+            "Time": 1.0,
+            "Value": 3.0
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Phoebe.Aiming.Shotgun.LowDamage.ExtraHitOddsCurve": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 0.0,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.34,
+            "Value": 0.0
+          },
+          {
+            "Time": 0.36,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.88,
+            "Value": 1.0
+          },
+          {
+            "Time": 0.9,
+            "Value": 2.0
+          },
+          {
+            "Time": 1.0,
+            "Value": 2.0
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
       }
     }
   }

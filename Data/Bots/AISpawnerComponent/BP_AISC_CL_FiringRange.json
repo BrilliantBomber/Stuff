@@ -103,6 +103,7 @@
             ],
             "DesiredSlots": []
           },
+          "VariantSelections": [],
           "Weight": {
             "Value": 1.0,
             "Curve": {

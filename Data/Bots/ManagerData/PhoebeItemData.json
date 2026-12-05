@@ -264,8 +264,8 @@
         "Tag": {
           "TagName": "phoebe.items.Grenade.Shockwave"
         },
-        "bIsLootable": true,
-        "bIsUsable": false,
+        "bIsLootable": false,
+        "bIsUsable": true,
         "bIsSupportedByLearningAgent": false
       },
       "32": {
@@ -489,7 +489,7 @@
           "TagName": "phoebe.items.Grenade.BoogieBomb"
         },
         "bIsLootable": false,
-        "bIsUsable": false,
+        "bIsUsable": true,
         "bIsSupportedByLearningAgent": false
       },
       "60": {
@@ -825,7 +825,7 @@
           "TagName": "phoebe.items.bow.shockwave"
         },
         "bIsLootable": false,
-        "bIsUsable": false,
+        "bIsUsable": true,
         "bIsSupportedByLearningAgent": false
       },
       "102": {
@@ -976,9 +976,9 @@
         "Tag": {
           "TagName": "phoebe.items.CombatPistol"
         },
-        "bIsLootable": true,
+        "bIsLootable": false,
         "bIsUsable": true,
-        "bIsSupportedByLearningAgent": true
+        "bIsSupportedByLearningAgent": false
       },
       "121": {
         "Tag": {
@@ -993,7 +993,7 @@
           "TagName": "phoebe.items.shockwave_launcher"
         },
         "bIsLootable": false,
-        "bIsUsable": false,
+        "bIsUsable": true,
         "bIsSupportedByLearningAgent": false
       },
       "123": {
@@ -1447,6 +1447,14 @@
       "179": {
         "Tag": {
           "TagName": "phoebe.items.explosive_rifle"
+        },
+        "bIsLootable": true,
+        "bIsUsable": true,
+        "bIsSupportedByLearningAgent": true
+      },
+      "180": {
+        "Tag": {
+          "TagName": "phoebe.items.DualSMG"
         },
         "bIsLootable": true,
         "bIsUsable": true,

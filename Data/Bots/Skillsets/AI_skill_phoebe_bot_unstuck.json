@@ -6,6 +6,16 @@
     "Class": "BlueprintGeneratedClass'/Game/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_unstuck.AI_skill_phoebe_bot_unstuck_C'",
     "Package": "/Game/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_unstuck",
     "Properties": {
+      "UndermineMaxTimeWithoutDamage": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.Unstuck.Undermine.MaxTimeWithoutDamage"
+        }
+      },
       "CanTeleportWhenStuck": {
         "Curve": {
           "CurveTable": {
@@ -13,6 +23,16 @@
             "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
           },
           "RowName": "Phoebe.Skill.Teleport.CanTeleportWhenStuck"
+        }
+      },
+      "AllowsTeleportLocationsUnderLandscapeHoles": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.Teleport.AllowsTeleportLocationsUnderLandscapeHoles"
         }
       },
       "CanTeleportWhenStuckWithPlayerAround": {

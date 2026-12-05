@@ -140,11 +140,11 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 17.0
+            "Value": 10.0
           },
           {
             "Time": 800.0,
-            "Value": 12.0
+            "Value": 8.5
           },
           {
             "Time": 1000.0,
@@ -184,15 +184,15 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 25.0
+            "Value": 15.0
           },
           {
             "Time": 800.0,
-            "Value": 19.5
+            "Value": 13.0
           },
           {
             "Time": 1000.0,
-            "Value": 13.0
+            "Value": 11.0
           },
           {
             "Time": 1200.0,
@@ -224,11 +224,11 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 17.0
+            "Value": 11.0
           },
           {
             "Time": 800.0,
-            "Value": 12.0
+            "Value": 9.5
           },
           {
             "Time": 1000.0,
@@ -268,19 +268,19 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 27.0
+            "Value": 16.5
           },
           {
             "Time": 800.0,
-            "Value": 22.0
+            "Value": 14.5
           },
           {
             "Time": 1000.0,
-            "Value": 15.0
+            "Value": 12.0
           },
           {
             "Time": 1200.0,
-            "Value": 12.0
+            "Value": 11.0
           },
           {
             "Time": 1400.0,
@@ -336,19 +336,15 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 25.0
+            "Value": 20.0
           },
           {
             "Time": 800.0,
-            "Value": 19.5
-          },
-          {
-            "Time": 1000.0,
-            "Value": 13.0
+            "Value": 18.0
           },
           {
             "Time": 1200.0,
-            "Value": 7.8
+            "Value": 8.6
           },
           {
             "Time": 1400.0,
@@ -380,19 +376,19 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 27.0
+            "Value": 21.5
           },
           {
             "Time": 800.0,
-            "Value": 22.1
+            "Value": 19.5
           },
           {
             "Time": 1000.0,
-            "Value": 14.3
+            "Value": 14.7
           },
           {
             "Time": 1200.0,
-            "Value": 9.1
+            "Value": 10.0
           },
           {
             "Time": 1400.0,

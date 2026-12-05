@@ -4937,6 +4937,9 @@
       "ObjectPath": "/Game/Athena/AI/Phoebe/BehaviorTrees/BT_Phoebe_Gameplay.0"
     },
     "Properties": {
+      "InjectionTag": {
+        "TagName": "Athena.AI.BTInjection.Phoebe.EscapeStorm"
+      },
       "AIEvaluatorClass": {
         "DefaultValue": {
           "ObjectName": "BlueprintGeneratedClass'Phoebe_Evaluator_Storm_C'",

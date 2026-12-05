@@ -9674,6 +9674,26 @@
       "CanFindShootingPositionAround": {
         "Value": 1.0
       },
+      "PositioningMinDistanceToTarget": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.RangeAttack.Positioning.MinDistanceToTarget"
+        }
+      },
+      "PositioningQueryCooldown": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.RangeAttack.Positioning.QueryCooldown"
+        }
+      },
       "DefaultTargetInAirFiringPatterns": [
         {
           "MinRange": {

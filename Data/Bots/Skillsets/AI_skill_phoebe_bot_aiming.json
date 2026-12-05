@@ -1477,6 +1477,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -2271,6 +2291,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Pistol_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Pistol.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -3095,6 +3135,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 1.0,
                 "Curve": {
@@ -3173,6 +3233,847 @@
             }
           },
           "Specializations": [
+            {
+              "Tags": [
+                "phoebe.weapon.trait.fullauto",
+                "phoebe.weapon.trait.lowdamage"
+              ],
+              "WeaponAccuracy": {
+                "MaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.Shotgun.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Shotgun.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TrackingDistanceNearErrorProbability": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingActivationProbability": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Shotgun.ActivationProbability"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "FiringRestrictedToTargetingActive": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Shotgun.FiringRestrictedToTargetingActive"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForPawnAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAngleThresholdToAddWeaponOffset": {
+                  "Value": 10.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "StopFiringIfLoFIsOccludedByLandscape": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.StopFiringIfLoFIsOccludedByLandscape"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChaseAfterTargetOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.ChaseAfterTargetOnLoFLoss.Shotgun"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LookForDistantPositionsOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LookForDistantPositionsOnLoFLoss.Shotgun"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "OccludedShootingPositionScoreDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.OccludedShootingPositionScoreDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LoFMaxTestDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToQuerierTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMinTestHitDistanceToQuerierOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToTargetTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestHitDistanceToTargetOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFRequiresLoS": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "IdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.Shotgun.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingIdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Shotgun.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAttackRangeFactor": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Shotgun.MaxAttackRangeFactor"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldAimAtTargetsFeet": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.Aiming.ChanceToAimAtTargetFeet.Shotgun"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChanceToAimAtTargetsFeetWhenTimeToHit": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldUseProjectileArcForAiming": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "KeepAimingOnSameSideWhileFiring": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Shotgun.KeepAimingSameSide"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "SkipTargetPositionHistoryForEstimatedLocation": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingHeightOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Shotgun.MaxTrackingHeightOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Shotgun.MinRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Shotgun.MaxRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ConsiderProjectileTravelTime": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "bOverrideAimingCircleSettings": true,
+                "AimingCircleSettingsOverride": {
+                  "UseAimingCircle": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.UseAimingCircle"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleCenterOffsetZ": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.CircleCenterOffsetZ"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MinCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MaxCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MinCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MaxCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorTrackingFrequency": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorTrackingFrequency": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleShrinkCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_AimingCircleShrink'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_AimingCircleShrink.0"
+                      },
+                      "RowName": "Phoebe.Aiming.CircleShrinkCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetCircleWhenStopFire": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UpdateCircleCursorOnlyWhenFiring": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimingCircleCheckTargetHealth": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "bLOSBasedAimCircleRegrow": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimCircleRegrowSpeedMultiplier": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetRatios": [],
+                  "MinDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MinDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.MaxDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.MinTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.MaxTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.MinTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.MaxTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstDBNO": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.RangeAttack.IncreasedAccuracyRatioAgainstDBNO"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstBots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_SkillLevelSkillsets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_SkillLevelSkillsets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.IncreasedWeaponAccurayAgainstBots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UseLastTimeToHitOnWeaponChange": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ForceMissEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraClampingDistance": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'WeaponTypeInformation'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                      },
+                      "RowName": "Phoebe.WeaponInfo.Shotgun.ExtraClampingDistance"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "PreventHeadshots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.PreventHeadshots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "WeaponSpreadContributionToClampCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.WeaponSpreadContributionToClampCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.KillingBlowGracePeriodMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shotgun_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shotgun.LowDamage.KillingBlowGracePeriodMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraHitOddsCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_ExtraHitOdds'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_ExtraHitOdds.0"
+                      },
+                      "RowName": "Phoebe.Aiming.Shotgun.LowDamage.ExtraHitOddsCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  }
+                }
+              }
+            },
             {
               "Tags": [
                 "phoebe.weapon.trait.chrome"
@@ -3892,6 +4793,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Shotgun.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -4706,6 +5627,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shotgun_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Shotgun.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -5530,6 +6471,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -5605,6 +6566,844 @@
             }
           },
           "Specializations": [
+            {
+              "Tags": [
+                "phoebe.weapon.trait.fullauto",
+                "phoebe.weapon.trait.lowdamage"
+              ],
+              "WeaponAccuracy": {
+                "MaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.Rifle.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Rifle.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TrackingDistanceNearErrorProbability": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingActivationProbability": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Rifle.ActivationProbability"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "FiringRestrictedToTargetingActive": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Rifle.FiringRestrictedToTargetingActive"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForPawnAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAngleThresholdToAddWeaponOffset": {
+                  "Value": 10.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "StopFiringIfLoFIsOccludedByLandscape": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.StopFiringIfLoFIsOccludedByLandscape"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChaseAfterTargetOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.ChaseAfterTargetOnLoFLoss.Rifle"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LookForDistantPositionsOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LookForDistantPositionsOnLoFLoss.Rifle"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "OccludedShootingPositionScoreDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.OccludedShootingPositionScoreDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LoFMaxTestDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToQuerierTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMinTestHitDistanceToQuerierOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToTargetTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestHitDistanceToTargetOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFRequiresLoS": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "IdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.Rifle.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingIdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.Rifle.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAttackRangeFactor": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Rifle.MaxAttackRangeFactor"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldAimAtTargetsFeet": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.Aiming.ChanceToAimAtTargetFeet.Rifle"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChanceToAimAtTargetsFeetWhenTimeToHit": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldUseProjectileArcForAiming": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "KeepAimingOnSameSideWhileFiring": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Rifle.KeepAimingSameSide"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "SkipTargetPositionHistoryForEstimatedLocation": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingHeightOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Rifle.MaxTrackingHeightOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Rifle.MinRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Rifle.MaxRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ConsiderProjectileTravelTime": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "bOverrideAimingCircleSettings": true,
+                "AimingCircleSettingsOverride": {
+                  "UseAimingCircle": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.UseAimingCircle"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleCenterOffsetZ": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.CircleCenterOffsetZ"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MinCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MaxCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MinCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MaxCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorTrackingFrequency": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorTrackingFrequency": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleShrinkCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_AimingCircleShrink'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_AimingCircleShrink.0"
+                      },
+                      "RowName": "Phoebe.Aiming.CircleShrinkCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetCircleWhenStopFire": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UpdateCircleCursorOnlyWhenFiring": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimingCircleCheckTargetHealth": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "bLOSBasedAimCircleRegrow": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimCircleRegrowSpeedMultiplier": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetRatios": [],
+                  "MinDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MinDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MaxDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MinTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MaxTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MinTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.MaxTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstDBNO": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.RangeAttack.IncreasedAccuracyRatioAgainstDBNO"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstBots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_SkillLevelSkillsets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_SkillLevelSkillsets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.IncreasedWeaponAccurayAgainstBots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UseLastTimeToHitOnWeaponChange": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ForceMissEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraClampingDistance": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "PreventHeadshots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.PreventHeadshots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "WeaponSpreadContributionToClampCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.WeaponSpreadContributionToClampCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.KillingBlowGracePeriodMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Rifle_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Rifle.KillingBlowGracePeriodMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraHitOddsCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_ExtraHitOdds'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_ExtraHitOdds.0"
+                      },
+                      "RowName": "Phoebe.Aiming.Rifle.LowDamage.ExtraHitOddsCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  }
+                }
+              }
+            },
             {
               "Tags": [
                 "phoebe.weapon.ranged.LlamaRoaster"
@@ -6324,6 +8123,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Rifle.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -7131,6 +8950,26 @@
                       "Name": "None"
                     }
                   },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
                   "ExtraClampingDistance": {
                     "Value": 0.0,
                     "Curve": {
@@ -7926,6 +9765,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Rifle_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Rifle.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -8751,6 +10610,26 @@
                       "Name": "None"
                     }
                   },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
                   "ExtraClampingDistance": {
                     "Value": 0.0,
                     "Curve": {
@@ -9550,6 +11429,26 @@
                       "Name": "None"
                     }
                   },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
                   "ExtraClampingDistance": {
                     "Value": 1.0,
                     "Curve": {
@@ -10301,6 +12200,26 @@
               },
               "ForceMissEnabled": {
                 "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
                 "Curve": {
                   "CurveTable": null,
                   "RowName": "None"
@@ -11112,6 +13031,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -11190,6 +13129,844 @@
             }
           },
           "Specializations": [
+            {
+              "Tags": [
+                "phoebe.weapon.trait.fullauto",
+                "phoebe.weapon.trait.lowdamage"
+              ],
+              "WeaponAccuracy": {
+                "MaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.SMG.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.SMG.MaxTrackingOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceFarError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingMaxTrackingDistanceNearError": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TrackingDistanceNearErrorProbability": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingActivationProbability": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.SMG.ActivationProbability"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "FiringRestrictedToTargetingActive": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.SMG.FiringRestrictedToTargetingActive"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinimumDistanceForPawnAiming": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAngleThresholdToAddWeaponOffset": {
+                  "Value": 10.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "StopFiringIfLoFIsOccludedByLandscape": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.StopFiringIfLoFIsOccludedByLandscape"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChaseAfterTargetOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.ChaseAfterTargetOnLoFLoss.SMG"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LookForDistantPositionsOnLoFLoss": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LookForDistantPositionsOnLoFLoss.SMG"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "OccludedShootingPositionScoreDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.OccludedShootingPositionScoreDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestDistance": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.RangeAttack.LoFMaxTestDistance"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToQuerierTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMinTestHitDistanceToQuerierOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFEnableDistanceToTargetTestOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFMaxTestHitDistanceToTargetOverrideValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "LoFRequiresLoS": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "IdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.HipFire.SMG.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "TargetingIdealAttackRange": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.Targeting.SMG.IdealAttackRange"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxAttackRangeFactor": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.SMG.MaxAttackRangeFactor"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldAimAtTargetsFeet": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                    },
+                    "RowName": "Phoebe.Skill.Aiming.ChanceToAimAtTargetFeet.smg"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ChanceToAimAtTargetsFeetWhenTimeToHit": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ShouldUseProjectileArcForAiming": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "KeepAimingOnSameSideWhileFiring": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.SMG.KeepAimingSameSide"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "SkipTargetPositionHistoryForEstimatedLocation": {
+                  "Value": 0.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxTrackingHeightOffsetError": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.SMG.MaxTrackingHeightOffsetError"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MinRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.SMG.MinRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "MaxRotationInterpSpeed": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": {
+                      "ObjectName": "CurveTable'WeaponTypeInformation'",
+                      "ObjectPath": "/Game/Athena/AI/Phoebe/Weapon/WeaponTypeInformation.0"
+                    },
+                    "RowName": "Phoebe.WeaponInfo.SMG.MaxRotationInterpSpeed"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "ConsiderProjectileTravelTime": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  },
+                  "RegistryType": {
+                    "Name": "None"
+                  }
+                },
+                "bOverrideAimingCircleSettings": true,
+                "AimingCircleSettingsOverride": {
+                  "UseAimingCircle": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.UseAimingCircle"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleCenterOffsetZ": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.CircleCenterOffsetZ"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleVerticalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleVerticalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MinCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCircleOpeningAngleHorizontalCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.MaxCircleOpeningAngleHorizontalCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MinCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorRotationSpeed": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MaxCursorRotationSpeed"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MinCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorUpdateInterval": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MaxCursorUpdateInterval"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinCursorTrackingFrequency": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxCursorTrackingFrequency": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "CircleShrinkCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_AimingCircleShrink'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_AimingCircleShrink.0"
+                      },
+                      "RowName": "Phoebe.Aiming.CircleShrinkCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetCircleWhenStopFire": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UpdateCircleCursorOnlyWhenFiring": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimingCircleCheckTargetHealth": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "bLOSBasedAimCircleRegrow": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "AimCircleRegrowSpeedMultiplier": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ResetRatios": [],
+                  "MinDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MinDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxDistanceForTimeBetweenHits": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MaxDistanceForTimeBetweenHits"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MinTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MaxTimeBetweenHitsAtMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MinTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MinTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "MaxTimeBetweenHitsAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.MaxTimeBetweenHitsAtMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstDBNO": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.RangeAttack.IncreasedAccuracyRatioAgainstDBNO"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "IncreasedAccuracyRatioAgainstBots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_SkillLevelSkillsets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_SkillLevelSkillsets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.IncreasedWeaponAccurayAgainstBots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "UseLastTimeToHitOnWeaponChange": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ForceMissEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraClampingDistance": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "PreventHeadshots": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.PreventHeadshots"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "WeaponSpreadContributionToClampCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_Shared_Weapon_DistanceSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Shared_Weapon_DistanceSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.Shared.WeaponSpreadContributionToClampCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMinRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.KillingBlowGracePeriodMinRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "KillingBlowGracePeriodAtMaxRange": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_SMG_SkillLevelSkillSets'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
+                      },
+                      "RowName": "Phoebe.Skill.SMG.KillingBlowGracePeriodMaxRange"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ExtraHitOddsCurve": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": {
+                        "ObjectName": "CurveTable'Phoebe_ExtraHitOdds'",
+                        "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_ExtraHitOdds.0"
+                      },
+                      "RowName": "Phoebe.Aiming.SMG.LowDamage.ExtraHitOddsCurve"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  }
+                }
+              }
+            },
             {
               "Tags": [
                 "phoebe.weapon.trait.scoped"
@@ -11909,6 +14686,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SMG_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.SMG.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -12728,6 +15525,26 @@
                       "Name": "None"
                     }
                   },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
                   "ExtraClampingDistance": {
                     "Value": 0.0,
                     "Curve": {
@@ -13542,6 +16359,26 @@
                     "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_AreaTypeWeapon_SkillLevelSkillSets.0"
                   },
                   "RowName": "Phoebe.Skill.AreaTypeWeapon.ForceMissEnabled"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
                 },
                 "RegistryType": {
                   "Name": "None"
@@ -14368,6 +17205,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -15102,6 +17959,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -15900,6 +18777,26 @@
                       "Name": "None"
                     }
                   },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
                   "ExtraClampingDistance": {
                     "Value": 0.0,
                     "Curve": {
@@ -16634,6 +19531,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -17459,6 +20376,26 @@
                     "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_GrenadeLauncher_SkillLevelSkillSets.0"
                   },
                   "RowName": "Phoebe.Skill.GrenadeLauncher.ForceMissEnabled"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
                 },
                 "RegistryType": {
                   "Name": "None"
@@ -18300,6 +21237,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 1.0,
                 "Curve": {
@@ -19052,6 +22009,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -19879,6 +22856,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 1.0,
                 "Curve": {
@@ -20631,6 +23628,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -21461,6 +24478,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -22270,6 +25307,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Bow_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Bow.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -23086,6 +26143,26 @@
                     "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Minigun_SkillLevelSkillSets.0"
                   },
                   "RowName": "Phoebe.Skill.Minigun.ForceMissEnabled"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
                 },
                 "RegistryType": {
                   "Name": "None"
@@ -23909,6 +26986,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -24667,6 +27764,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -25404,6 +28521,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -26159,6 +29296,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -26896,6 +30053,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -27651,6 +30828,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -28388,6 +31585,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -29185,6 +32402,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -29917,6 +33154,26 @@
               },
               "ForceMissEnabled": {
                 "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
                 "Curve": {
                   "CurveTable": null,
                   "RowName": "None"
@@ -30719,6 +33976,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 1.0,
                 "Curve": {
@@ -31516,6 +34793,26 @@
                         "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_Turret_SkillLevelSkillSets.0"
                       },
                       "RowName": "Phoebe.Skill.Turret.ForceMissEnabled"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
                     },
                     "RegistryType": {
                       "Name": "None"
@@ -32337,6 +35634,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -33152,6 +36469,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -33892,6 +37229,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -34617,6 +37974,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -35321,6 +38698,26 @@
                   },
                   "ForceMissEnabled": {
                     "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampMovementPredictionEnabled": {
+                    "Value": 1.0,
+                    "Curve": {
+                      "CurveTable": null,
+                      "RowName": "None"
+                    },
+                    "RegistryType": {
+                      "Name": "None"
+                    }
+                  },
+                  "ClampSideTowardsMovementEnabled": {
+                    "Value": 0.0,
                     "Curve": {
                       "CurveTable": null,
                       "RowName": "None"
@@ -36118,6 +39515,26 @@
                   "Name": "None"
                 }
               },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
               "ExtraClampingDistance": {
                 "Value": 0.0,
                 "Curve": {
@@ -36865,6 +40282,26 @@
               },
               "ForceMissEnabled": {
                 "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampMovementPredictionEnabled": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                },
+                "RegistryType": {
+                  "Name": "None"
+                }
+              },
+              "ClampSideTowardsMovementEnabled": {
+                "Value": 0.0,
                 "Curve": {
                   "CurveTable": null,
                   "RowName": "None"

@@ -303,6 +303,26 @@
           },
           "RowName": "Phoebe.Skill.Investigate.CautiousTimeMax"
         }
+      },
+      "TacticalSprintWeaponUseEnabled": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.Attacking.TacticalSprint.WeaponUseEnabled"
+        }
+      },
+      "TacticalSprintFocusMaxAngle": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_SkillSets'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/PhoebeSkillSets/Phoebe_SkillSets.0"
+          },
+          "RowName": "Phoebe.Skill.Attacking.TacticalSprint.FocusMaxAngle"
+        }
       }
     }
   },

@@ -147,7 +147,7 @@
       {
         "Type": "StructProperty",
         "Name": "AdjustedAimOverride",
-        "ElementSize": 640,
+        "ElementSize": 652,
         "PropertyFlags": "Edit | BlueprintVisible | DisableEditOnInstance",
         "Struct": {
           "ObjectName": "Class'FortAnimInput_AdjustedAim'",
@@ -454,7 +454,10 @@
         "ReloadPitchBlendAlpha": 1.0,
         "bIsReloading": false,
         "EquipPitchScalar": 0.0,
-        "bIsEquipping": false
+        "EquipProgressAlpha": 1.0,
+        "EquipCorrectionAlpha": 1.0,
+        "bIsEquipping": false,
+        "ZeroOutPitchAlpha": 1.0
       },
       "UseAdjustedAimOverride": {
         "Value": 1.0,
@@ -1820,7 +1823,7 @@
           },
           {
             "Token": "EX_IntConst",
-            "Value": 210
+            "Value": 220
           },
           {
             "Token": "EX_NameConst",
@@ -2462,7 +2465,7 @@
                 "Property": {
                   "Type": "StructProperty",
                   "Name": "AdjustedAimOverride",
-                  "ElementSize": 640,
+                  "ElementSize": 652,
                   "PropertyFlags": "Edit | BlueprintVisible | DisableEditOnInstance",
                   "Struct": {
                     "ObjectName": "Class'FortAnimInput_AdjustedAim'",

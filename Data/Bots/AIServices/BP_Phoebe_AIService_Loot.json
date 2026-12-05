@@ -125,6 +125,16 @@
           "RowName": "Phoebe.ServiceLoot.LootClustering.NeighborhoodCountMin"
         }
       },
+      "LootClusteringClusterSizeMax": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'Phoebe_Data'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/DataTables/Phoebe_Data.0"
+          },
+          "RowName": "Phoebe.ServiceLoot.LootClustering.ClusterSizeMax"
+        }
+      },
       "LootClusteringItemWeightDataRegistry": {
         "ObjectName": "FortDataRegistry'Phoebe_LootClusteringItemWeight'",
         "ObjectPath": "/Game/DataRegistries/AI/Phoebe_LootClusteringItemWeight.1"

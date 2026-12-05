@@ -353,6 +353,15 @@
             "RowName": "Phoebe.Skill.Perception.ThreatDamageWeightMultiplier"
           }
         },
+        "ThreatTimeSinceLastDamageMultiplier": {
+          "Curve": {
+            "CurveTable": {
+              "ObjectName": "CurveTable'Phoebe_DataByTimeSinceLastDamage'",
+              "ObjectPath": "/Game/Athena/AI/Phoebe/DataTables/Phoebe_DataByTimeSinceLastDamage.0"
+            },
+            "RowName": "Phoebe.Perception.ThreatTimeSinceLastDamageMultiplier"
+          }
+        },
         "DBNOWeightModifier": {
           "Value": 1.0,
           "Curve": {

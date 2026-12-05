@@ -538,10 +538,7 @@
               },
               "PrimaryAssetName": "CID_560_Athena_Commando_M_RebirthDefaultA"
             },
-            "EquippedItemDefinitionObject": {
-              "ObjectName": "AthenaCharacterItemDefinition'CID_560_Athena_Commando_M_RebirthDefaultA'",
-              "ObjectPath": "/Game/Athena/Items/Cosmetics/Characters/CID_560_Athena_Commando_M_RebirthDefaultA.0"
-            },
+            "EquippedItemDefinitionObject": null,
             "PendingEquippedItemDefinitionId": {
               "PrimaryAssetType": {
                 "Name": "AthenaCharacter"

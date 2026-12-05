@@ -61,7 +61,17 @@
           "RowName": "Phoebe.TargetBasedSkillLevel.FallbackRating"
         }
       },
-      "SkillRatingMappingTable": null
+      "SkillRatingMappingTable": null,
+      "MaxSkillRating": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'AISkillLevelComponent_Phoebe_Data'",
+            "ObjectPath": "/Game/Athena/AI/Phoebe/Components/AISkillLevelComponent_Phoebe_Data.0"
+          },
+          "RowName": "Phoebe.SkillLevel.MaxRating"
+        }
+      }
     }
   },
   {

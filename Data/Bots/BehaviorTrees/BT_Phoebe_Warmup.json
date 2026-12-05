@@ -1438,6 +1438,7 @@
       "ObjectPath": "/Game/Athena/AI/Phoebe/BehaviorTrees/BT_Phoebe_Warmup.0"
     },
     "Properties": {
+      "bSkipMovingEmotes": true,
       "TreeAsset": {
         "ObjectName": "BehaviorTree'BT_Phoebe_Warmup'",
         "ObjectPath": "/Game/Athena/AI/Phoebe/BehaviorTrees/BT_Phoebe_Warmup.0"

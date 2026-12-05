@@ -1,0 +1,172 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "Phoebe_BotPOIExcludedZones_Vega",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/Athena/AI/Phoebe/DataTables/Phoebe_BotPOIExcludedZones_Vega",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'FortBotPOIExcludedZoneDataTableRow'",
+        "ObjectPath": "/Script/FortniteAI"
+      },
+      "bStripFromClientBuilds": true
+    },
+    "Rows": {
+      "WarmupVega": {
+        "Location": {
+          "X": -221368.0,
+          "Y": 176034.0,
+          "Z": 23316.0
+        },
+        "BoxHalfSize": {
+          "X": 26000.0,
+          "Y": 27475.0,
+          "Z": 40000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "RestarterIslandHubVega": {
+        "Location": {
+          "X": -508920.0,
+          "Y": 296858.0,
+          "Z": 31870.0
+        },
+        "BoxHalfSize": {
+          "X": 18069.0,
+          "Y": 17633.0,
+          "Z": 36802.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "RestarterIslandArena1Vega": {
+        "Location": {
+          "X": -417400.0,
+          "Y": 361352.0,
+          "Z": 20000.0
+        },
+        "BoxHalfSize": {
+          "X": 17500.0,
+          "Y": 17500.0,
+          "Z": 45000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "RestarterIslandArena2Vega": {
+        "Location": {
+          "X": -274552.0,
+          "Y": 371080.0,
+          "Z": 20000.0
+        },
+        "BoxHalfSize": {
+          "X": 17500.0,
+          "Y": 17500.0,
+          "Z": 45000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "RestarterIslandArena3Vega": {
+        "Location": {
+          "X": -268408.0,
+          "Y": 214408.0,
+          "Z": 20000.0
+        },
+        "BoxHalfSize": {
+          "X": 17500.0,
+          "Y": 17500.0,
+          "Z": 45000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "RestarterIslandArena4Vega": {
+        "Location": {
+          "X": -425592.0,
+          "Y": 214408.0,
+          "Z": 20000.0
+        },
+        "BoxHalfSize": {
+          "X": 17500.0,
+          "Y": 17500.0,
+          "Z": 45000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "CoastalBoatsVega": {
+        "Location": {
+          "X": -150060.0,
+          "Y": 12440.0,
+          "Z": 100.0
+        },
+        "BoxHalfSize": {
+          "X": 4000.0,
+          "Y": 3000.0,
+          "Z": 3000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      }
+    }
+  }
+]

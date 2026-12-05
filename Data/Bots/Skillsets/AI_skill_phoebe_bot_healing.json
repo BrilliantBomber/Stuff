@@ -884,13 +884,16 @@
                 },
                 {
                   "TagName": "phoebe.items.consumable.heal.anythreshold"
+                },
+                {
+                  "TagName": "Item.Consumable.SmallShieldPotion"
                 }
               ],
               "QueryTokenStream": [
                 0,
                 1,
                 1,
-                15,
+                16,
                 0,
                 1,
                 2,
@@ -905,10 +908,11 @@
                 11,
                 12,
                 13,
-                14
+                14,
+                15
               ],
               "UserDescription": "",
-              "AutoDescription": " ANY( Item.Consumable.Coconut, Item.Consumable.JellyBean, Item.Consumable.ShieldMushroom, Item.Consumable.ShieldPotion, Item.Consumable.SlurpMushroom, phoebe.items.consumable.BCfruit, phoebe.items.consumable.EggHeal, phoebe.items.consumable.EggHop, phoebe.items.consumable.EggplantDip, phoebe.items.consumable.FlopperShield, phoebe.items.consumable.JellyFish, phoebe.items.consumable.PSlice, phoebe.items.consumable.SlurpFish, phoebe.items.consumable.DurableDawnTuna, phoebe.items.consumable.heal.anythreshold )"
+              "AutoDescription": " ANY( Item.Consumable.Coconut, Item.Consumable.JellyBean, Item.Consumable.ShieldMushroom, Item.Consumable.ShieldPotion, Item.Consumable.SlurpMushroom, phoebe.items.consumable.BCfruit, phoebe.items.consumable.EggHeal, phoebe.items.consumable.EggHop, phoebe.items.consumable.EggplantDip, phoebe.items.consumable.FlopperShield, phoebe.items.consumable.JellyFish, phoebe.items.consumable.PSlice, phoebe.items.consumable.SlurpFish, phoebe.items.consumable.DurableDawnTuna, phoebe.items.consumable.heal.anythreshold, Item.Consumable.SmallShieldPotion )"
             }
           },
           {

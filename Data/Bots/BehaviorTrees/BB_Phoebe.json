@@ -4898,16 +4898,6 @@
     },
     "Properties": {
       "DefaultValue": {
-        "P0": {
-          "X": 0.0,
-          "Y": 0.0,
-          "Z": 0.0
-        },
-        "P1": {
-          "X": 0.0,
-          "Y": 0.0,
-          "Z": 0.0
-        },
         "SegmentHeight": 0.0,
         "Direction": {
           "X": 0.0,
@@ -4919,7 +4909,31 @@
           "Y": 0.0,
           "Z": 0.0
         },
-        "ShootSpots": []
+        "ShootSpots": {
+          "Position": {
+            "X": 3.4028235E+38,
+            "Y": 3.4028235E+38,
+            "Z": 3.4028235E+38
+          },
+          "bCrouchValid": false
+        },
+        "ShootSpots[1]": {
+          "Position": {
+            "X": 3.4028235E+38,
+            "Y": 3.4028235E+38,
+            "Z": 3.4028235E+38
+          },
+          "bCrouchValid": false
+        },
+        "ShootSpots[2]": {
+          "Position": {
+            "X": 3.4028235E+38,
+            "Y": 3.4028235E+38,
+            "Z": 3.4028235E+38
+          },
+          "bCrouchValid": false
+        },
+        "NumShootSpots": 0
       }
     }
   },
