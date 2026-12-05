@@ -24301,6 +24301,272 @@
         "Description": {
           "CultureInvariantString": null
         }
+      },
+      "Cosmetics.Set.GoldenButter": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.GoldenButter"
+        },
+        "DisplayName": {
+          "Namespace": "CosmeticSets",
+          "Key": "Cosmetics.Set.GoldenButter_DisplayName",
+          "SourceString": "Porsche 911 Turbo",
+          "LocalizedString": "Porsche 911 Turbo"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.ClassicNeptune": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.ClassicNeptune"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "2C879BB3402C4CAC3587F08115756C68",
+          "SourceString": "Set_05",
+          "LocalizedString": "Set_05"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.NumbChampion": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.NumbChampion"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "95FC4FA742C1903CC9D16E943482C37D",
+          "SourceString": "Vexxatious",
+          "LocalizedString": "Vexxatious"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.LameSandstorm": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.LameSandstorm"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "547519554872D1CF1296E19632983F4E",
+          "SourceString": "Prismatic Warden",
+          "LocalizedString": "Prismatic Warden"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.IllRainbow": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.IllRainbow"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "DD626B584BCF41E218616EAC509B8493",
+          "SourceString": "Set_02",
+          "LocalizedString": "Set_02"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.LongTower": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.LongTower"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "8D50E60147FC44F53E31B6BA3B22AB14",
+          "SourceString": "Set_10",
+          "LocalizedString": "Set_10"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.AntiqueFalcon": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.AntiqueFalcon"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "EBFA3E384DEF20F6980A5DB2FD911B7D",
+          "SourceString": "Set_04",
+          "LocalizedString": "Set_04"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.DeepSwordfish": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.DeepSwordfish"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "1D2460FF402C8B0F850DD1ABDE7C410B",
+          "SourceString": "Set_06",
+          "LocalizedString": "Set_06"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.PoisedHawk": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.PoisedHawk"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "25719DA0450E734FB5E743AA6D5F80FD",
+          "SourceString": "Set_07",
+          "LocalizedString": "Set_07"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.DizzyBagpipe": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.DizzyBagpipe"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "4C7DFAE2495125A0FB0E3CB79904F10A",
+          "SourceString": "Wall Breaker",
+          "LocalizedString": "Wall Breaker"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.SwiftVigilant": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.SwiftVigilant"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "C925496D4DBDA5DB3909C784C2FA6376",
+          "SourceString": "Sprite Keeper",
+          "LocalizedString": "Sprite Keeper"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.ItchyHalo": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.ItchyHalo"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "E7EA56234EB7DDA7F6638E8E8E176B82",
+          "SourceString": "Light the Way Home",
+          "LocalizedString": "Light the Way Home"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.FelineOak": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.FelineOak"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "898988C7480BA988D7DD8596EAE088A7",
+          "SourceString": "Cyber Renegade",
+          "LocalizedString": "Cyber Renegade"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.MildGiant": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.MildGiant"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "7CAF436C4E93A14018D775A3BF12388C",
+          "SourceString": "Wall's Warden",
+          "LocalizedString": "Wall's Warden"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.CrystalClown": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.CrystalClown"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "6504CE3F4658D4EA8C3CDEAD486E9F80",
+          "SourceString": "Set_03",
+          "LocalizedString": "Set_03"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.DaringBat": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.DaringBat"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "0BF31B554FFF380BFBCEE1B874EADE1F",
+          "SourceString": "Set_11",
+          "LocalizedString": "Set_11"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.MadTower": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.MadTower"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "A38724C8458033C609AEEA95A38BE181",
+          "SourceString": "Set_09",
+          "LocalizedString": "Set_09"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.CerealShip": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.CerealShip"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "93D8C56D463A9A1D4BFC42BF05A8D44C",
+          "SourceString": "Set_01",
+          "LocalizedString": "Set_01"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.SteadyWave": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.SteadyWave"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "8475E8264905E6C4DEF7CB9E307EC0A6",
+          "SourceString": "Set_08",
+          "LocalizedString": "Set_08"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
       }
     }
   }
