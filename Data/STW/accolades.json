@@ -1,0 +1,1862 @@
+{
+  "accoladeid_stw_badge_building": {
+    "Name": "Building Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Building"
+  },
+  "accoladeid_stw_badge_building_bronze": {
+    "Name": "Building Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Building_Bronze"
+  },
+  "accoladeid_stw_badge_building_gold": {
+    "Name": "Building Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Building_Gold"
+  },
+  "accoladeid_stw_badge_building_platinum": {
+    "Name": "Building Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Building_Platinum"
+  },
+  "accoladeid_stw_badge_combat": {
+    "Name": "Combat Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Combat"
+  },
+  "accoladeid_stw_badge_combat_bronze": {
+    "Name": "Combat Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Combat_Bronze"
+  },
+  "accoladeid_stw_badge_combat_gold": {
+    "Name": "Combat Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Combat_Gold"
+  },
+  "accoladeid_stw_badge_combat_platinum": {
+    "Name": "Combat Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Combat_Platinum"
+  },
+  "accoladeid_stw_badge_exploration": {
+    "Name": "Exploration Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Exploration"
+  },
+  "accoladeid_stw_badge_utility": {
+    "Name": "Utility Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Utility"
+  },
+  "accoladeid_stw_badge_utility_bronze": {
+    "Name": "Utility Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Utility_Bronze"
+  },
+  "accoladeid_stw_badge_utility_gold": {
+    "Name": "Utility Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Utility_Gold"
+  },
+  "accoladeid_stw_badge_utility_platinum": {
+    "Name": "Utility Badge",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Badge_Utility_Platinum"
+  },
+  "accoladeid_stw_endurance_w01": {
+    "Name": "Endurance: Wave 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave01"
+  },
+  "accoladeid_stw_endurance_w02": {
+    "Name": "Endurance: Wave 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave02"
+  },
+  "accoladeid_stw_endurance_w03": {
+    "Name": "Endurance: Wave 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave03"
+  },
+  "accoladeid_stw_endurance_w04": {
+    "Name": "Endurance: Wave 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave04"
+  },
+  "accoladeid_stw_endurance_w05": {
+    "Name": "Endurance: Wave 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave05"
+  },
+  "accoladeid_stw_endurance_w06": {
+    "Name": "Endurance: Wave 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave06"
+  },
+  "accoladeid_stw_endurance_w07": {
+    "Name": "Endurance: Wave 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave07"
+  },
+  "accoladeid_stw_endurance_w08": {
+    "Name": "Endurance: Wave 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave08"
+  },
+  "accoladeid_stw_endurance_w09": {
+    "Name": "Endurance: Wave 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave09"
+  },
+  "accoladeid_stw_endurance_w10": {
+    "Name": "Endurance: Wave 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave10"
+  },
+  "accoladeid_stw_endurance_w11": {
+    "Name": "Endurance: Wave 11",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave11"
+  },
+  "accoladeid_stw_endurance_w12": {
+    "Name": "Endurance: Wave 12",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave12"
+  },
+  "accoladeid_stw_endurance_w13": {
+    "Name": "Endurance: Wave 13",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave13"
+  },
+  "accoladeid_stw_endurance_w14": {
+    "Name": "Endurance: Wave 14",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave14"
+  },
+  "accoladeid_stw_endurance_w15": {
+    "Name": "Endurance: Wave 15",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave15"
+  },
+  "accoladeid_stw_endurance_w16": {
+    "Name": "Endurance: Wave 16",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave16"
+  },
+  "accoladeid_stw_endurance_w17": {
+    "Name": "Endurance: Wave 17",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave17"
+  },
+  "accoladeid_stw_endurance_w18": {
+    "Name": "Endurance: Wave 18",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave18"
+  },
+  "accoladeid_stw_endurance_w19": {
+    "Name": "Endurance: Wave 19",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave19"
+  },
+  "accoladeid_stw_endurance_w20": {
+    "Name": "Endurance: Wave 20",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave20"
+  },
+  "accoladeid_stw_endurance_w21": {
+    "Name": "Endurance: Wave 21",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave21"
+  },
+  "accoladeid_stw_endurance_w22": {
+    "Name": "Endurance: Wave 22",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave22"
+  },
+  "accoladeid_stw_endurance_w23": {
+    "Name": "Endurance: Wave 23",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave23"
+  },
+  "accoladeid_stw_endurance_w24": {
+    "Name": "Endurance: Wave 24",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave24"
+  },
+  "accoladeid_stw_endurance_w25": {
+    "Name": "Endurance: Wave 25",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave25"
+  },
+  "accoladeid_stw_endurance_w26": {
+    "Name": "Endurance: Wave 26",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave26"
+  },
+  "accoladeid_stw_endurance_w27": {
+    "Name": "Endurance: Wave 27",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave27"
+  },
+  "accoladeid_stw_endurance_w28": {
+    "Name": "Endurance: Wave 28",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave28"
+  },
+  "accoladeid_stw_endurance_w29": {
+    "Name": "Endurance: Wave 29",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave29"
+  },
+  "accoladeid_stw_endurance_w30": {
+    "Name": "Endurance: Wave 30",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Endurance_Wave30"
+  },
+  "accoladeid_stw_frostnite_w01": {
+    "Name": "Frostnite: Wave 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave01"
+  },
+  "accoladeid_stw_frostnite_w02": {
+    "Name": "Frostnite: Wave 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave02"
+  },
+  "accoladeid_stw_frostnite_w03": {
+    "Name": "Frostnite: Wave 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave03"
+  },
+  "accoladeid_stw_frostnite_w04": {
+    "Name": "Frostnite: Wave 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave04"
+  },
+  "accoladeid_stw_frostnite_w05": {
+    "Name": "Frostnite: Wave 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave05"
+  },
+  "accoladeid_stw_frostnite_w06": {
+    "Name": "Frostnite: Wave 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave06"
+  },
+  "accoladeid_stw_frostnite_w07": {
+    "Name": "Frostnite: Wave 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave07"
+  },
+  "accoladeid_stw_frostnite_w08": {
+    "Name": "Frostnite: Wave 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave08"
+  },
+  "accoladeid_stw_frostnite_w09": {
+    "Name": "Frostnite: Wave 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave09"
+  },
+  "accoladeid_stw_frostnite_w10": {
+    "Name": "Frostnite: Wave 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave10"
+  },
+  "accoladeid_stw_frostnite_w11": {
+    "Name": "Frostnite: Wave 11",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave11"
+  },
+  "accoladeid_stw_frostnite_w12": {
+    "Name": "Frostnite: Wave 12",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave12"
+  },
+  "accoladeid_stw_frostnite_w13": {
+    "Name": "Frostnite: Wave 13",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave13"
+  },
+  "accoladeid_stw_frostnite_w14": {
+    "Name": "Frostnite: Wave 14",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave14"
+  },
+  "accoladeid_stw_frostnite_w15": {
+    "Name": "Frostnite: Wave 15",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave15"
+  },
+  "accoladeid_stw_frostnite_w16": {
+    "Name": "Frostnite: Wave 16",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave16"
+  },
+  "accoladeid_stw_frostnite_w17": {
+    "Name": "Frostnite: Wave 17",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave17"
+  },
+  "accoladeid_stw_frostnite_w18": {
+    "Name": "Frostnite: Wave 18",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave18"
+  },
+  "accoladeid_stw_frostnite_w19": {
+    "Name": "Frostnite: Wave 19",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave19"
+  },
+  "accoladeid_stw_frostnite_w20": {
+    "Name": "Frostnite: Wave 20",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Frostnite_Wave20"
+  },
+  "accoladeid_stw_hittheroad_prog_bridgeout": {
+    "Name": "Hit the Road: Bridge Out",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_bughunt": {
+    "Name": "Hit the Road: Infestation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_feelinblu": {
+    "Name": "Hit the Road: Feelin' Blu",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_minordelay": {
+    "Name": "Hit the Road: Minor Delay",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_overheat": {
+    "Name": "Hit the Road: Overheat",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_partyplanner": {
+    "Name": "Hit the Road: Record Dash",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_pitstop": {
+    "Name": "Hit the Road: Pit Stop",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_signalboost": {
+    "Name": "Hit the Road: Signal Boost",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_prog_strangelands": {
+    "Name": "Hit the Road: Strangelands",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Progress"
+  },
+  "accoladeid_stw_hittheroad_victory": {
+    "Name": "Hit the Road: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "HitTheRoad_Victory"
+  },
+  "accoladeid_stw_mission_bonus_speedrun2": {
+    "Name": "Speed Run",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Bonus_SpeedRun_2Day"
+  },
+  "accoladeid_stw_mission_bonus_speedrun3": {
+    "Name": "Speed Run",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Bonus_SpeedRun_3Day"
+  },
+  "accoladeid_stw_mission_bonus_speedrun4": {
+    "Name": "Speed Run",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Bonus_SpeedRun_4Day"
+  },
+  "accoladeid_stw_mission_brt_gold": {
+    "Name": "Build Radar Grid: Gold",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_BuildTheRadarGrid_Gold"
+  },
+  "accoladeid_stw_mission_brt_participation": {
+    "Name": "Build Radar Grid: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_BuildTheRadarGrid_Fail"
+  },
+  "accoladeid_stw_mission_brt_platinum": {
+    "Name": "Build Radar Grid: Platinum",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_BuildTheRadarGrid_Platnium"
+  },
+  "accoladeid_stw_mission_brt_victory": {
+    "Name": "Build Radar Grid: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_BuildTheRadarGrid_Victory"
+  },
+  "accoladeid_stw_mission_dtb_bonusfindobjective": {
+    "Name": "Deliver The Bomb: Found Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DeliverTheBomb_BonusFindObjective"
+  },
+  "accoladeid_stw_mission_dtb_bonushalfhealth": {
+    "Name": "Deliver The Bomb: Half Health Left",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DeliverTheBomb_BonusHalfHealth"
+  },
+  "accoladeid_stw_mission_dtb_failbomblost": {
+    "Name": "Deliver The Bomb: Bomb Lost",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DeliverTheBomb_FailBombLost"
+  },
+  "accoladeid_stw_mission_dtb_failfinaldefense": {
+    "Name": "Deliver The Bomb: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DeliverTheBomb_FailFinalDefense"
+  },
+  "accoladeid_stw_mission_dtb_victory": {
+    "Name": "Deliver The Bomb: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DeliverTheBomb_Victory"
+  },
+  "accoladeid_stw_mission_dte_bronze": {
+    "Name": "Destroy The Encampments: Camp Crasher",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Bronze"
+  },
+  "accoladeid_stw_mission_dte_gold": {
+    "Name": "Destroy The Encampments: Encampment Executioner",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Gold"
+  },
+  "accoladeid_stw_mission_dte_participation": {
+    "Name": "Destroy The Encampments: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Participation"
+  },
+  "accoladeid_stw_mission_dte_platinum": {
+    "Name": "Destroy The Encampments: Annihilator ",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Platinum"
+  },
+  "accoladeid_stw_mission_dte_silver": {
+    "Name": "Destroy The Encampments: Husk Shucker",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Silver"
+  },
+  "accoladeid_stw_mission_dte_victory": {
+    "Name": "Destroy The Encampments: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_DestroyTheEncampments_Victory"
+  },
+  "accoladeid_stw_mission_elimandcollect_bonus1": {
+    "Name": "Eliminate And Collect: Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Bonus1"
+  },
+  "accoladeid_stw_mission_elimandcollect_bronze": {
+    "Name": "Eliminate And Collect: Bronze",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Victory_Bronze"
+  },
+  "accoladeid_stw_mission_elimandcollect_fail": {
+    "Name": "Eliminate And Collect: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Fail"
+  },
+  "accoladeid_stw_mission_elimandcollect_gold": {
+    "Name": "Eliminate And Collect: Gold",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Victory_Gold"
+  },
+  "accoladeid_stw_mission_elimandcollect_platinum": {
+    "Name": "Eliminate And Collect: Platinum",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Victory_Platinum"
+  },
+  "accoladeid_stw_mission_elimandcollect_resupply_bonus2": {
+    "Name": "Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Bonus2"
+  },
+  "accoladeid_stw_mission_elimandcollect_silver": {
+    "Name": "Eliminate And Collect: Silver",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EliminateAndCollect_Victory_Silver"
+  },
+  "accoladeid_stw_mission_etshelter_bonushalfhealth": {
+    "Name": "Evacuate the Shelter: Half Health Left",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EvacuateTheShelter_HalfHealthLeft"
+  },
+  "accoladeid_stw_mission_etshelter_fail": {
+    "Name": "Evacuate the Shelter: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EvacuateTheShelter_Participation"
+  },
+  "accoladeid_stw_mission_etshelter_victory": {
+    "Name": "Evacuate the Shelter: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_EvacuateTheShelter_Victory"
+  },
+  "accoladeid_stw_mission_fts_bonus": {
+    "Name": "Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Bonus"
+  },
+  "accoladeid_stw_mission_fts_fail": {
+    "Name": "Fight the Storm: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Fail"
+  },
+  "accoladeid_stw_mission_fts_victory1": {
+    "Name": "Fight the Storm: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Success_1"
+  },
+  "accoladeid_stw_mission_fts_victory2": {
+    "Name": "Fight the Storm: Double Down",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Success_2"
+  },
+  "accoladeid_stw_mission_fts_victory3": {
+    "Name": "Fight the Storm: Triple Tap",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Success_3"
+  },
+  "accoladeid_stw_mission_fts_victory4": {
+    "Name": "Fight the Storm: Four Score",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_FightTheStorm_Success_4"
+  },
+  "accoladeid_stw_mission_huntthemonster_fail": {
+    "Name": "Hunt the Titan: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_HTM_Participation"
+  },
+  "accoladeid_stw_mission_huntthemonster_victory": {
+    "Name": "Hunt the Titan: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_HTM_Victory"
+  },
+  "accoladeid_stw_mission_huskescape_bonus": {
+    "Name": "Defense Bonus",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Bonus"
+  },
+  "accoladeid_stw_mission_huskescape_bronze": {
+    "Name": "Bronze Defense",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Bronze"
+  },
+  "accoladeid_stw_mission_huskescape_gold": {
+    "Name": "Gold Defense",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Gold"
+  },
+  "accoladeid_stw_mission_huskescape_participation": {
+    "Name": "Defense Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Participation"
+  },
+  "accoladeid_stw_mission_huskescape_platinum": {
+    "Name": "Platinum Defense",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Platinum"
+  },
+  "accoladeid_stw_mission_huskescape_silver": {
+    "Name": "Silver Defense",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HuskEscape_Silver"
+  },
+  "accoladeid_stw_mission_lm_br_bonus": {
+    "Name": "Built the Dino Quickly",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BR_Bonus"
+  },
+  "accoladeid_stw_mission_lm_br_fail": {
+    "Name": "Buildasaurus Rex: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BR_Fail"
+  },
+  "accoladeid_stw_mission_lm_br_victory": {
+    "Name": "Buildasaurus Rex: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BR_Victory"
+  },
+  "accoladeid_stw_mission_lm_btm_bonus": {
+    "Name": "Built the Memorial Quickly",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BtM_Bonus"
+  },
+  "accoladeid_stw_mission_lm_btm_fail": {
+    "Name": "Build the Memorial: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BtM_Fail"
+  },
+  "accoladeid_stw_mission_lm_btm_victory": {
+    "Name": "Build the Memorial: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_BtM_Victory"
+  },
+  "accoladeid_stw_mission_lm_dtm_bonus": {
+    "Name": "Destroy the Meteor: No Laser Lost",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtM_Bonus"
+  },
+  "accoladeid_stw_mission_lm_dtm_fail": {
+    "Name": "Destroy the Meteor: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtM_Fail"
+  },
+  "accoladeid_stw_mission_lm_dtm_victory": {
+    "Name": "Destroy the Meteor: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtM_Victory"
+  },
+  "accoladeid_stw_mission_lm_dtp_fail": {
+    "Name": "Deploy the Probe: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtP_Fail"
+  },
+  "accoladeid_stw_mission_lm_dtp_victory": {
+    "Name": "Deploy the Probe: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtP_Victory"
+  },
+  "accoladeid_stw_mission_lm_ff_bonus": {
+    "Name": "Box the Final Frontier: Built Quick",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FF_Bonus"
+  },
+  "accoladeid_stw_mission_lm_ff_fail": {
+    "Name": "Box the Final Frontier: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FF_Fail"
+  },
+  "accoladeid_stw_mission_lm_ff_victory": {
+    "Name": "Box the Final Frontier: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FF_Victory"
+  },
+  "accoladeid_stw_mission_lm_fr_bonus": {
+    "Name": "Final Rehearsal: Perfect Rehearsal",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FR_Bonus"
+  },
+  "accoladeid_stw_mission_lm_fr_fail": {
+    "Name": "Final Rehearsal: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FR_Fail"
+  },
+  "accoladeid_stw_mission_lm_fr_victory": {
+    "Name": "Final Rehearsal: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FR_Victory"
+  },
+  "accoladeid_stw_mission_lm_ftg_fail": {
+    "Name": "Fight the Gunslinger: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_DtP_Fail"
+  },
+  "accoladeid_stw_mission_lm_ftg_victory": {
+    "Name": "Fight the Gunslinger: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_FtG_Victory"
+  },
+  "accoladeid_stw_mission_lm_hh1_fail": {
+    "Name": "Haunted Hotel Night 1: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HH1_Fail"
+  },
+  "accoladeid_stw_mission_lm_hh1_victory": {
+    "Name": "Haunted Hotel Night 1: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HH1_Victory"
+  },
+  "accoladeid_stw_mission_lm_hhf_bonus": {
+    "Name": "Haunted Hotel Final Night: Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HHF_Bonus"
+  },
+  "accoladeid_stw_mission_lm_hhf_fail": {
+    "Name": "Haunted Hotel Final Night: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HHF_Fail"
+  },
+  "accoladeid_stw_mission_lm_hhf_victory": {
+    "Name": "Haunted Hotel Final Night: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HHF_Victory"
+  },
+  "accoladeid_stw_mission_lm_htr_fail": {
+    "Name": "Hit the Road: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HtR_Fail"
+  },
+  "accoladeid_stw_mission_lm_htr_victory": {
+    "Name": "Hit the Road: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_HtR_Victory"
+  },
+  "accoladeid_stw_mission_lm_invendingdoom_fail": {
+    "Name": "In-Vending Doom: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_InvendingDoom_Participation"
+  },
+  "accoladeid_stw_mission_lm_invendingdoom_victory": {
+    "Name": "In-Vending Doom: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_InvendingDoom_Victory"
+  },
+  "accoladeid_stw_mission_lm_kn_fail": {
+    "Name": "Holly Jolly Ransom: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_KN_Fail"
+  },
+  "accoladeid_stw_mission_lm_kn_victory": {
+    "Name": "Holly Jolly Ransom: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_KN_Victory"
+  },
+  "accoladeid_stw_mission_lm_mhm_bonus": {
+    "Name": "Fright Maze: Bonus",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_MHM_Bonus"
+  },
+  "accoladeid_stw_mission_lm_mhm_fail": {
+    "Name": "Fright Maze: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_MHM_Fail"
+  },
+  "accoladeid_stw_mission_lm_mhm_victory": {
+    "Name": "Fright Maze: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_MHM_Victory"
+  },
+  "accoladeid_stw_mission_lm_pc_fail": {
+    "Name": "Pirate's Cove: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_PC_Fail"
+  },
+  "accoladeid_stw_mission_lm_pc_victory": {
+    "Name": "Pirate's Cove: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_PC_Victory"
+  },
+  "accoladeid_stw_mission_lm_stc_bonus": {
+    "Name": "Scan the Comet: No Scanner Lost",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StC_Bonus"
+  },
+  "accoladeid_stw_mission_lm_stc_fail": {
+    "Name": "Scan the Comet: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StC_Fail"
+  },
+  "accoladeid_stw_mission_lm_stc_victory": {
+    "Name": "Scan the Comet: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StC_Victory"
+  },
+  "accoladeid_stw_mission_lm_str_bonus": {
+    "Name": "Stabilize the Rift: No Laser Lost",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StR_Bonus"
+  },
+  "accoladeid_stw_mission_lm_str_fail": {
+    "Name": "Stabilize the Rift: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StR_Fail"
+  },
+  "accoladeid_stw_mission_lm_str_victory": {
+    "Name": "Stabilize the Rift: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_StR_Victory"
+  },
+  "accoladeid_stw_mission_lm_trv_bonus": {
+    "Name": "Explore the Mist: Perfect Data",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_TRV_Bonus"
+  },
+  "accoladeid_stw_mission_lm_trv_fail": {
+    "Name": "Explore the Mist: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_TRV_Fail"
+  },
+  "accoladeid_stw_mission_lm_trv_victory": {
+    "Name": "Explore the Mist: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_TRV_Victory"
+  },
+  "accoladeid_stw_mission_lm_tts_fail": {
+    "Name": "Test the Suit: Suit Destroyed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_TtS_Fail"
+  },
+  "accoladeid_stw_mission_lm_tts_victory": {
+    "Name": "Test the Suit: Successful Test",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_TtS_Victory"
+  },
+  "accoladeid_stw_mission_lm_vl_bonus": {
+    "Name": "Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VL_Bonus"
+  },
+  "accoladeid_stw_mission_lm_vl_fail": {
+    "Name": "Research Lab: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VL_Fail"
+  },
+  "accoladeid_stw_mission_lm_vl_victory": {
+    "Name": "Research Lab: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VL_Victory"
+  },
+  "accoladeid_stw_mission_lm_vm_bonus": {
+    "Name": "Vinderman Mansion: Bonus",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VM_Bonus"
+  },
+  "accoladeid_stw_mission_lm_vm_fail": {
+    "Name": "Vinderman Mansion: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VM_Fail"
+  },
+  "accoladeid_stw_mission_lm_vm_victory": {
+    "Name": "Vinderman Mansion: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_VM_Victory"
+  },
+  "accoladeid_stw_mission_lm_wtp_bonus": {
+    "Name": "Walk The Plank: Bonus",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_WtP_Bonus"
+  },
+  "accoladeid_stw_mission_lm_wtp_fail": {
+    "Name": "Walk The Plank: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_WtP_Fail"
+  },
+  "accoladeid_stw_mission_lm_wtp_victory": {
+    "Name": "Walk The Plank: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_WtP_Victory"
+  },
+  "accoladeid_stw_mission_lm_yr_fail": {
+    "Name": "Yarrr's Return: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_YR_Fail"
+  },
+  "accoladeid_stw_mission_lm_yr_victory": {
+    "Name": "Yarrr's Return: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LM_YR_Victory"
+  },
+  "accoladeid_stw_mission_ltr_fail": {
+    "Name": "Launch The Rocket: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LaunchTheRocket_Fail"
+  },
+  "accoladeid_stw_mission_ltr_stage1": {
+    "Name": "Launch The Rocket: Stage 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LaunchTheRocket_Stage1"
+  },
+  "accoladeid_stw_mission_ltr_stage2": {
+    "Name": "Launch The Rocket: Stage 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LaunchTheRocket_Stage2"
+  },
+  "accoladeid_stw_mission_ltr_stage3": {
+    "Name": "Launch The Rocket: Stage 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LaunchTheRocket_Stage3"
+  },
+  "accoladeid_stw_mission_ltr_success": {
+    "Name": "Launch The Rocket: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_LaunchTheRocket_Success"
+  },
+  "accoladeid_stw_mission_ptp_bronze": {
+    "Name": "Protect the Presents: Bronze",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_ProtectThePresents_Victory_Bronze"
+  },
+  "accoladeid_stw_mission_ptp_fail": {
+    "Name": "Protect the Presents: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_ProtectThePresents_Fail"
+  },
+  "accoladeid_stw_mission_ptp_gold": {
+    "Name": "Protect the Presents: Gold",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_ProtectThePresents_Victory_Gold"
+  },
+  "accoladeid_stw_mission_ptp_platinum": {
+    "Name": "Protect the Presents: Platinum",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_ProtectThePresents_Victory_Platinum"
+  },
+  "accoladeid_stw_mission_ptp_silver": {
+    "Name": "Protect the Presents: Silver",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_ProtectThePresents_Victory_Silver"
+  },
+  "accoladeid_stw_mission_ptr_fail": {
+    "Name": "Repair The Shelter: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RepairTheShelter_Fail"
+  },
+  "accoladeid_stw_mission_ptr_victory": {
+    "Name": "Repair The Shelter: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RepairTheShelter_Victory"
+  },
+  "accoladeid_stw_mission_resupply_bonus1": {
+    "Name": "Resupply: Map Type Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "BonusBadge_MapTypeBonus"
+  },
+  "accoladeid_stw_mission_resupply_bronze": {
+    "Name": "Resupply: Bronze",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Bronze"
+  },
+  "accoladeid_stw_mission_resupply_fail": {
+    "Name": "Resupply: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Participation"
+  },
+  "accoladeid_stw_mission_resupply_gold": {
+    "Name": "Resupply: Gold",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Gold"
+  },
+  "accoladeid_stw_mission_resupply_platinum": {
+    "Name": "Resupply: Platinum",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Platinum"
+  },
+  "accoladeid_stw_mission_resupply_silver": {
+    "Name": "Resupply: Silver",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Silver"
+  },
+  "accoladeid_stw_mission_resupply_victory": {
+    "Name": "Resupply: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Resupply_Victory"
+  },
+  "accoladeid_stw_mission_rftb_bonus": {
+    "Name": "Refuel The Homebase: Bonus Objective",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Bonus_CollectTanksQuickly"
+  },
+  "accoladeid_stw_mission_rftb_bronze": {
+    "Name": "Refuel The Homebase: Bronze",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Victory_Bronze"
+  },
+  "accoladeid_stw_mission_rftb_fail": {
+    "Name": "Refuel The Homebase: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Fail"
+  },
+  "accoladeid_stw_mission_rftb_gold": {
+    "Name": "Refuel The Homebase: Gold",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Victory_Gold"
+  },
+  "accoladeid_stw_mission_rftb_platinum": {
+    "Name": "Refuel The Homebase: Platinum",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Victory_Platinum"
+  },
+  "accoladeid_stw_mission_rftb_silver": {
+    "Name": "Refuel The Homebase: Silver",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RefuelHomeBase_Victory_Silver"
+  },
+  "accoladeid_stw_mission_rtd_bonus": {
+    "Name": "Found the Landing Zone",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Bonus"
+  },
+  "accoladeid_stw_mission_rtd_fail": {
+    "Name": "Retrieve the Data: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Fail"
+  },
+  "accoladeid_stw_mission_rtd_victory1": {
+    "Name": "Retrieve the Data: 25% Files Recovered",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Bronze"
+  },
+  "accoladeid_stw_mission_rtd_victory2": {
+    "Name": "Retrieve the Data: 50% Files Recovered",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Silver"
+  },
+  "accoladeid_stw_mission_rtd_victory3": {
+    "Name": "Retrieve the Data: 75% Files Recovered",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Gold"
+  },
+  "accoladeid_stw_mission_rtd_victory4": {
+    "Name": "Retrieve the Data: All Files Recovered",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RetrieveTheData_Platinum"
+  },
+  "accoladeid_stw_mission_rtl_fail": {
+    "Name": "Ride The Lightning: We Lost the Van!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RideTheLightning_Fail"
+  },
+  "accoladeid_stw_mission_rtl_stage1": {
+    "Name": "Ride The Lightning: Van Stage 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RideTheLightning_Stage1"
+  },
+  "accoladeid_stw_mission_rtl_stage2": {
+    "Name": "Ride The Lightning: Van Stage 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RideTheLightning_Stage2"
+  },
+  "accoladeid_stw_mission_rtl_success": {
+    "Name": "Ride The Lightning: Van Launched!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RideTheLightning_Success"
+  },
+  "accoladeid_stw_mission_rts_bronze": {
+    "Name": "Rescue the Survivors: Rescue Rookie",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Bronze"
+  },
+  "accoladeid_stw_mission_rts_fail": {
+    "Name": "Rescue the Survivors: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Fail"
+  },
+  "accoladeid_stw_mission_rts_gold": {
+    "Name": "Rescue the Survivors: Humanitarian",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Gold"
+  },
+  "accoladeid_stw_mission_rts_platinum": {
+    "Name": "Rescue the Survivors: Evacuation Expert",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Platinum"
+  },
+  "accoladeid_stw_mission_rts_silver": {
+    "Name": "Rescue the Survivors: Life Preserver",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Silver"
+  },
+  "accoladeid_stw_mission_rts_victory": {
+    "Name": "Rescue the Survivors: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_RescueTheSurvivors_Victory"
+  },
+  "accoladeid_stw_mission_sk_fail": {
+    "Name": "Storm King: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Misson_StormKing_Participation"
+  },
+  "accoladeid_stw_mission_sk_victory": {
+    "Name": "Storm King: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Misson_StormKing_Victory"
+  },
+  "accoladeid_stw_mission_stn_eliminatet1": {
+    "Name": "Survive the Night: 200 Husks Eliminated!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_Eliminate150Husk"
+  },
+  "accoladeid_stw_mission_stn_eliminatet2": {
+    "Name": "Survive the Night: 350 Husks Eliminated!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_Eliminate300Husk"
+  },
+  "accoladeid_stw_mission_stn_fail": {
+    "Name": "Survive the Night: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_Fail"
+  },
+  "accoladeid_stw_mission_stn_hunttakers": {
+    "Name": "Survive the Night: Takers Hunted!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_HuntTakers"
+  },
+  "accoladeid_stw_mission_stn_nodowns": {
+    "Name": "Survive the Night: No Downs!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_NoDowns"
+  },
+  "accoladeid_stw_mission_stn_victory": {
+    "Name": "Survive the Night: Night Survived!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_SurviveTheNight_Victory"
+  },
+  "accoladeid_stw_mission_tts_fail": {
+    "Name": "Trap The Storm: Participation",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_TrapTheStorm_Fail"
+  },
+  "accoladeid_stw_mission_tts_victory": {
+    "Name": "Trap The Storm: Storm Successfully Trapped!",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_TrapTheStorm_Victory"
+  },
+  "accoladeid_stw_mission_tutorial_victory": {
+    "Name": "Tutorial: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Mission_Tutorial_Victory"
+  },
+  "accoladeid_stw_quest_dungeon_daily": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Dungeon_Daily"
+  },
+  "accoladeid_stw_quest_endurance_daily_w05": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W05"
+  },
+  "accoladeid_stw_quest_endurance_daily_w10": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W10"
+  },
+  "accoladeid_stw_quest_endurance_daily_w15": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W15"
+  },
+  "accoladeid_stw_quest_endurance_daily_w20": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W20"
+  },
+  "accoladeid_stw_quest_endurance_daily_w25": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W25"
+  },
+  "accoladeid_stw_quest_endurance_daily_w30": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Endurance_Daily_W30"
+  },
+  "accoladeid_stw_quest_frostnite_daily": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Frostnite_Daily"
+  },
+  "accoladeid_stw_quest_frostnite_weekly": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Frostnite_Weekly"
+  },
+  "accoladeid_stw_quest_general_daily": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_General_Daily"
+  },
+  "accoladeid_stw_quest_general_weekly": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_General_Weekly"
+  },
+  "accoladeid_stw_quest_hittheroad_daily": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_HitTheRoad_Daily"
+  },
+  "accoladeid_stw_quest_hittheroad_weekly": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_HitTheRoad_Weekly"
+  },
+  "accoladeid_stw_quest_wargames_daily": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Wargames_Daily"
+  },
+  "accoladeid_stw_quest_wargames_weekly": {
+    "Name": "Battle Pass XP",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeQuestXP",
+    "Row": "Quest_Wargames_Weekly"
+  },
+  "accoladeid_stw_ssd_t01_bonus": {
+    "Name": "Storm Shield: Building Health Over 80%",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Bonus"
+  },
+  "accoladeid_stw_ssd_t01_l01": {
+    "Name": "Storm Shield: Defense 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense01"
+  },
+  "accoladeid_stw_ssd_t01_l02": {
+    "Name": "Storm Shield: Defense 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense02"
+  },
+  "accoladeid_stw_ssd_t01_l03": {
+    "Name": "Storm Shield: Defense 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense03"
+  },
+  "accoladeid_stw_ssd_t01_l04": {
+    "Name": "Storm Shield: Defense 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense04"
+  },
+  "accoladeid_stw_ssd_t01_l05": {
+    "Name": "Storm Shield: Defense 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense05"
+  },
+  "accoladeid_stw_ssd_t01_l06": {
+    "Name": "Storm Shield: Defense 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense06"
+  },
+  "accoladeid_stw_ssd_t01_l07": {
+    "Name": "Storm Shield: Defense 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense07"
+  },
+  "accoladeid_stw_ssd_t01_l08": {
+    "Name": "Storm Shield: Defense 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense08"
+  },
+  "accoladeid_stw_ssd_t01_l09": {
+    "Name": "Storm Shield: Defense 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense09"
+  },
+  "accoladeid_stw_ssd_t01_l10": {
+    "Name": "Storm Shield: Defense 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T01_Defense10"
+  },
+  "accoladeid_stw_ssd_t02_bonus": {
+    "Name": "Storm Shield: Building Health Over 80%",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Bonus"
+  },
+  "accoladeid_stw_ssd_t02_l01": {
+    "Name": "Storm Shield: Defense 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense01"
+  },
+  "accoladeid_stw_ssd_t02_l02": {
+    "Name": "Storm Shield: Defense 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense02"
+  },
+  "accoladeid_stw_ssd_t02_l03": {
+    "Name": "Storm Shield: Defense 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense03"
+  },
+  "accoladeid_stw_ssd_t02_l04": {
+    "Name": "Storm Shield: Defense 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense04"
+  },
+  "accoladeid_stw_ssd_t02_l05": {
+    "Name": "Storm Shield: Defense 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense05"
+  },
+  "accoladeid_stw_ssd_t02_l06": {
+    "Name": "Storm Shield: Defense 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense06"
+  },
+  "accoladeid_stw_ssd_t02_l07": {
+    "Name": "Storm Shield: Defense 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense07"
+  },
+  "accoladeid_stw_ssd_t02_l08": {
+    "Name": "Storm Shield: Defense 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense08"
+  },
+  "accoladeid_stw_ssd_t02_l09": {
+    "Name": "Storm Shield: Defense 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense09"
+  },
+  "accoladeid_stw_ssd_t02_l10": {
+    "Name": "Storm Shield: Defense 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T02_Defense10"
+  },
+  "accoladeid_stw_ssd_t03_bonus": {
+    "Name": "Storm Shield: Building Health Over 80%",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Bonus"
+  },
+  "accoladeid_stw_ssd_t03_l01": {
+    "Name": "Storm Shield: Defense 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense01"
+  },
+  "accoladeid_stw_ssd_t03_l02": {
+    "Name": "Storm Shield: Defense 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense02"
+  },
+  "accoladeid_stw_ssd_t03_l03": {
+    "Name": "Storm Shield: Defense 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense03"
+  },
+  "accoladeid_stw_ssd_t03_l04": {
+    "Name": "Storm Shield: Defense 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense04"
+  },
+  "accoladeid_stw_ssd_t03_l05": {
+    "Name": "Storm Shield: Defense 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense05"
+  },
+  "accoladeid_stw_ssd_t03_l06": {
+    "Name": "Storm Shield: Defense 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense06"
+  },
+  "accoladeid_stw_ssd_t03_l07": {
+    "Name": "Storm Shield: Defense 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense07"
+  },
+  "accoladeid_stw_ssd_t03_l08": {
+    "Name": "Storm Shield: Defense 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense08"
+  },
+  "accoladeid_stw_ssd_t03_l09": {
+    "Name": "Storm Shield: Defense 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense09"
+  },
+  "accoladeid_stw_ssd_t03_l10": {
+    "Name": "Storm Shield: Defense 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T03_Defense10"
+  },
+  "accoladeid_stw_ssd_t04_bonus": {
+    "Name": "Storm Shield: Building Health Over 80%",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Bonus"
+  },
+  "accoladeid_stw_ssd_t04_l01": {
+    "Name": "Storm Shield: Defense 1",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense01"
+  },
+  "accoladeid_stw_ssd_t04_l02": {
+    "Name": "Storm Shield: Defense 2",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense02"
+  },
+  "accoladeid_stw_ssd_t04_l03": {
+    "Name": "Storm Shield: Defense 3",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense03"
+  },
+  "accoladeid_stw_ssd_t04_l04": {
+    "Name": "Storm Shield: Defense 4",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense04"
+  },
+  "accoladeid_stw_ssd_t04_l05": {
+    "Name": "Storm Shield: Defense 5",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense05"
+  },
+  "accoladeid_stw_ssd_t04_l06": {
+    "Name": "Storm Shield: Defense 6",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense06"
+  },
+  "accoladeid_stw_ssd_t04_l07": {
+    "Name": "Storm Shield: Defense 7",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense07"
+  },
+  "accoladeid_stw_ssd_t04_l08": {
+    "Name": "Storm Shield: Defense 8",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense08"
+  },
+  "accoladeid_stw_ssd_t04_l09": {
+    "Name": "Storm Shield: Defense 9",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense09"
+  },
+  "accoladeid_stw_ssd_t04_l10": {
+    "Name": "Storm Shield: Defense 10",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "StormShield_T04_Defense10"
+  },
+  "accoladeid_stw_starlight_d01_keymaster": {
+    "Name": "The Crypts: All Keys Collected",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D01_Keymaster"
+  },
+  "accoladeid_stw_starlight_d01_progress1": {
+    "Name": "The Crypts: Upper Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D01_Progress1"
+  },
+  "accoladeid_stw_starlight_d01_progress2": {
+    "Name": "The Crypts: Middle Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D01_Progress2"
+  },
+  "accoladeid_stw_starlight_d01_progress3": {
+    "Name": "The Crypts: Lower Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D01_Progress3"
+  },
+  "accoladeid_stw_starlight_d01_victory": {
+    "Name": "The Crypts: Boss Defeated",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D01_Victory"
+  },
+  "accoladeid_stw_starlight_d02_keymaster": {
+    "Name": "Inferno: All Keys Collected",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D02_Keymaster"
+  },
+  "accoladeid_stw_starlight_d02_progress1": {
+    "Name": "Inferno: Upper Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D02_Progress1"
+  },
+  "accoladeid_stw_starlight_d02_progress2": {
+    "Name": "Inferno: Middle Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D02_Progress2"
+  },
+  "accoladeid_stw_starlight_d02_progress3": {
+    "Name": "Inferno: Lower Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D02_Progress3"
+  },
+  "accoladeid_stw_starlight_d02_victory": {
+    "Name": "Inferno: Boss Defeated",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D02_Victory"
+  },
+  "accoladeid_stw_starlight_d03_keymaster": {
+    "Name": "The Grotto: All Keys Collected",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D03_Keymaster"
+  },
+  "accoladeid_stw_starlight_d03_progress1": {
+    "Name": "The Grotto: Upper Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D03_Progress1"
+  },
+  "accoladeid_stw_starlight_d03_progress2": {
+    "Name": "The Grotto: Middle Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D03_Progress2"
+  },
+  "accoladeid_stw_starlight_d03_progress3": {
+    "Name": "The Grotto: Lower Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D03_Progress3"
+  },
+  "accoladeid_stw_starlight_d03_victory": {
+    "Name": "The Grotto: Boss Defeated",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D03_Victory"
+  },
+  "accoladeid_stw_starlight_d04_keymaster": {
+    "Name": "Labyrinth: All Keys Collected",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D04_Keymaster"
+  },
+  "accoladeid_stw_starlight_d04_progress1": {
+    "Name": "Labyrinth: Upper Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D04_Progress1"
+  },
+  "accoladeid_stw_starlight_d04_progress2": {
+    "Name": "Labyrinth: Middle Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D04_Progress2"
+  },
+  "accoladeid_stw_starlight_d04_progress3": {
+    "Name": "Labyrinth: Lower Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D04_Progress3"
+  },
+  "accoladeid_stw_starlight_d04_victory": {
+    "Name": "Labyrinth: Boss Defeated",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D04_Victory"
+  },
+  "accoladeid_stw_starlight_d05_keymaster": {
+    "Name": "The Lab: All Keys Collected",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D05_Keymaster"
+  },
+  "accoladeid_stw_starlight_d05_progress1": {
+    "Name": "The Lab: Upper Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D05_Progress1"
+  },
+  "accoladeid_stw_starlight_d05_progress2": {
+    "Name": "The Lab: Middle Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D05_Progress2"
+  },
+  "accoladeid_stw_starlight_d05_progress3": {
+    "Name": "The Lab: Lower Floors Completed",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D05_Progress3"
+  },
+  "accoladeid_stw_starlight_d05_victory": {
+    "Name": "The Lab: Boss Defeated",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Dungeon_D05_Victory"
+  },
+  "accoladeid_stw_wargames_bonus": {
+    "Name": "Wargames: Challenge Complete",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Wargames_Bonus"
+  },
+  "accoladeid_stw_wargames_victory": {
+    "Name": "Wargames: Victory",
+    "Description": "Battle Pass XP Earned",
+    "Table": "STWAccoladeXP",
+    "Row": "Wargames_Victory"
+  }
+}

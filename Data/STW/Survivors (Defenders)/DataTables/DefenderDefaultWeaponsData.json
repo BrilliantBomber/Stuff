@@ -1,0 +1,577 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DefenderDefaultWeaponsData",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/SaveTheWorld/Characters/Survivors/DataTables/DefenderDefaultWeaponsData",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'FortDefenderDefaultWeaponData'",
+        "ObjectPath": "/Script/SaveTheWorldRuntime"
+      }
+    },
+    "Rows": {
+      "Melee": {
+        "CommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_C_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_C_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_C_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_C_Ore_T02.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_C_Ore_T02.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_C_Ore_T02.0"
+          }
+        },
+        "UncommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_UC_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_UC_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_UC_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_UC_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_UC_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_UC_Ore_T03.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_UC_Ore_T03.0"
+          }
+        },
+        "RareWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_R_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_R_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_R_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_R_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_R_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_R_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_R_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy/WID_Edged_Sword_Heavy_R_Ore_T04.0"
+          }
+        },
+        "EpicWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_VR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_VR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_VR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_VR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_VR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_VR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_VR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_VR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_VR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_VR_Ore_T05.0"
+          }
+        },
+        "LegendaryWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_SR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_SR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_SR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_SR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_SR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_SR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_SR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_SR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponMeleeItemDefinition'WID_Edged_Sword_Heavy_SR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Melee/Edged/Sword_Heavy_High/WID_Edged_Sword_Heavy_SR_Ore_T05.0"
+          }
+        }
+      },
+      "Shotgun": {
+        "CommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_C_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_C_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_C_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_C_Ore_T02.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_C_Ore_T02.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_C_Ore_T02.0"
+          }
+        },
+        "UncommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_UC_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_UC_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_UC_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_UC_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_UC_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_UC_Ore_T03.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_UC_Ore_T03.0"
+          }
+        },
+        "RareWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_R_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_R_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_R_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_R_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_R_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_R_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_R_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard/WID_Shotgun_Standard_R_Ore_T04.0"
+          }
+        },
+        "EpicWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_VR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_VR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_VR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_VR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_VR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_VR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_VR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_VR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_VR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_VR_Ore_T05.0"
+          }
+        },
+        "LegendaryWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_SR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_SR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_SR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_SR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_SR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_SR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_SR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_SR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Shotgun_Standard_SR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Shotgun/Standard_High/WID_Shotgun_Standard_SR_Ore_T05.0"
+          }
+        }
+      },
+      "AssaultRifle": {
+        "CommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_C_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_C_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_C_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_C_Ore_T02.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_C_Ore_T02.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_C_Ore_T02.0"
+          }
+        },
+        "UncommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_UC_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_UC_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_UC_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_UC_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_UC_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_UC_Ore_T03.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_UC_Ore_T03.0"
+          }
+        },
+        "RareWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_R_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_R_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_R_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_R_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_R_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_R_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_R_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto/WID_Assault_SemiAuto_R_Ore_T04.0"
+          }
+        },
+        "EpicWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_VR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_VR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_VR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_VR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_VR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_VR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_VR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_VR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_VR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_VR_Ore_T05.0"
+          }
+        },
+        "LegendaryWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_SR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_SR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_SR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_SR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_SR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_SR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_SR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_SR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Assault_SemiAuto_SR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Assault/SemiAuto_High/WID_Assault_SemiAuto_SR_Ore_T05.0"
+          }
+        }
+      },
+      "Pistol": {
+        "CommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_C_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_C_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_C_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_C_Ore_T02.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_C_Ore_T02.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_C_Ore_T02.0"
+          }
+        },
+        "UncommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_UC_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_UC_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_UC_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_UC_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_UC_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_UC_Ore_T03.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_UC_Ore_T03.0"
+          }
+        },
+        "RareWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_R_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_R_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_R_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_R_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_R_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_R_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_R_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto/WID_Pistol_Auto_R_Ore_T04.0"
+          }
+        },
+        "EpicWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_VR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_VR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_VR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_VR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_VR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_VR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_VR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_VR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_VR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_VR_Ore_T05.0"
+          }
+        },
+        "LegendaryWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_SR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_SR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_SR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_SR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_SR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_SR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_SR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_SR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Pistol_Auto_SR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Pistol/Auto_High/WID_Pistol_Auto_SR_Ore_T05.0"
+          }
+        }
+      },
+      "Sniper": {
+        "CommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_C_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_C_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_C_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_C_Ore_T02.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_C_Ore_T02.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_C_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_C_Ore_T02.0"
+          }
+        },
+        "UncommonWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_UC_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_UC_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_UC_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_UC_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_UC_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_UC_Ore_T03.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_UC_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_UC_Ore_T03.0"
+          }
+        },
+        "RareWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_R_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_R_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_R_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_R_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_R_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_R_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_R_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_R_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard/WID_Sniper_Standard_R_Ore_T04.0"
+          }
+        },
+        "EpicWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_VR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_VR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_VR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_VR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_VR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_VR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_VR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_VR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_VR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_VR_Ore_T05.0"
+          }
+        },
+        "LegendaryWeapons": {
+          "Tier1": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_SR_Ore_T01'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_SR_Ore_T01.0"
+          },
+          "Tier2": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_SR_Ore_T02'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_SR_Ore_T02.0"
+          },
+          "Tier3": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_SR_Ore_T03'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_SR_Ore_T03.0"
+          },
+          "Tier4": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_SR_Ore_T04'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_SR_Ore_T04.0"
+          },
+          "Tier5": {
+            "ObjectName": "FortWeaponRangedItemDefinition'WID_Sniper_Standard_SR_Ore_T05'",
+            "ObjectPath": "/SaveTheWorld/Items/Weapons/Ranged/Sniper/Standard_High/WID_Sniper_Standard_SR_Ore_T05.0"
+          }
+        }
+      }
+    }
+  }
+]
