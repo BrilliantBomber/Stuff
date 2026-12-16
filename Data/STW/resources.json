@@ -1,0 +1,492 @@
+{
+  "campaign_event_currency": {
+    "Name": "Campaign Event Currency",
+    "Description": "Given out as part of Save the World Events",
+    "Rarity": "Common"
+  },
+  "currency_hybrid_mtx_xrayllama": {
+    "Name": "V-Bucks and X-Ray Tickets",
+    "Description": null,
+    "Rarity": "Legendary"
+  },
+  "currency_mtxswap": {
+    "Name": "V-Bucks Voucher",
+    "Description": "Turns into X-Ray Tickets for everyone, and also V-Bucks if you have a Founders account.",
+    "Rarity": "Epic"
+  },
+  "currency_xrayllama": {
+    "Name": "X-Ray Tickets",
+    "Description": "Currency earned by completing Daily Quests, Storm Shield Defenses, and some Mission Alerts. Traded for X-Ray Llamas in the Llama Shop.",
+    "Rarity": "Epic"
+  },
+  "eventcurrency_adventure": {
+    "Name": "Pirate Tickets",
+    "Description": "Currency earned by completing missions and quests during the Scurvy Shoals season. Traded for event Loot Llamas in the Llama Shop.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_blockbuster": {
+    "Name": "Blockbuster Tickets",
+    "Description": "Can be traded for special llamas, only available during the Blockbuster Event!",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_candy": {
+    "Name": "Candy",
+    "Description": "Currency earned by completing missions, dungeons, and quests during the Fortnitemares season. Traded for event Loot Llamas in the Llama Shop.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_founders": {
+    "Name": "Founder's Coins",
+    "Description": "Can be traded for special llamas, only available during Founder's Month! Found by completing quests and in other llamas.",
+    "Rarity": "Epic"
+  },
+  "eventcurrency_lunar": {
+    "Name": "Lunar Tickets",
+    "Description": "Currency earned by completing missions, dungeons, and quests during the Flannel Falls season. Traded for event Loot Llamas in the Llama Shop.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_pumpkinwarhead": {
+    "Name": "Material - Pumpkin Warhead",
+    "Description": "Pumpkin Warheads.  These Warheads are necessary to develop the Jack-O-Launcher!",
+    "Rarity": "Common"
+  },
+  "eventcurrency_roadtrip": {
+    "Name": "Road Trip Tickets",
+    "Description": "Currency earned by completing missions and quests during the Blasted Badlands season. Traded for event Loot Llamas in the Llama Shop.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_scaling": {
+    "Name": "Gold",
+    "Description": "Special currency earned by completing missions and opening mini llamas. Can be traded for items in the Event Store.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_scavenger": {
+    "Name": "Scavenger Tickets",
+    "Description": "Can be traded for special llamas, only available during the Scavenger Event!",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_snowballs": {
+    "Name": "Snowflake Tickets",
+    "Description": "Currency earned by completing missions and quests during the Frozen Fjords season. Traded for event Loot Llamas in the Llama Shop.",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_spring": {
+    "Name": "Spring Tickets",
+    "Description": "Can be traded for special llamas, only available during the Spring Event!",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_stormzone": {
+    "Name": "Storm Tickets",
+    "Description": "Can be traded for special llamas, only available during the Storm Event!",
+    "Rarity": "Rare"
+  },
+  "eventcurrency_summer": {
+    "Name": "Summer Tickets",
+    "Description": "Can be traded for special llamas, only available during this event!",
+    "Rarity": "Rare"
+  },
+  "heroxp": {
+    "Name": "Hero XP",
+    "Description": "Used to level heroes and defenders. Can be found in llamas and by retiring heroes or defenders.",
+    "Rarity": "Common"
+  },
+  "peopleresource": {
+    "Name": "People",
+    "Description": "Survivors who have decided to join  your Homebase. Used to Transform Heroes, Survivors, and Defenders.",
+    "Rarity": "Common"
+  },
+  "peoplexp": {
+    "Name": "People XP",
+    "Description": "Used to level heroes, defenders and survivors. Can be found in llamas and by retiring heroes, defenders or survivors.",
+    "Rarity": "Common"
+  },
+  "personnelxp": {
+    "Name": "Survivor XP",
+    "Description": "Used to level survivors. Can be found in llamas and by retiring survivors.",
+    "Rarity": "Common"
+  },
+  "phoenixxp": {
+    "Name": "Venture XP",
+    "Description": "Advances your Venture Level. Earned by completing missions, mission alerts, or challenge quests in a Venture Zone.",
+    "Rarity": "Common"
+  },
+  "phoenixxp_reward": {
+    "Name": "Venture XP",
+    "Description": "Advances your Venture Level. Earned by completing missions, mission alerts, or challenge quests in a Venture Zone.",
+    "Rarity": "Common"
+  },
+  "reagent_alteration_ele_fire": {
+    "Name": "FIRE-UP!",
+    "Description": "Used to make items deal fire damage. Found by eliminating fire husks and completing Fire Storm mission alerts.",
+    "Rarity": "Common"
+  },
+  "reagent_alteration_ele_nature": {
+    "Name": "AMP-UP!",
+    "Description": "Used to make items deal nature damage. Found by eliminating nature husks and completing Lightning Storm mission alerts.",
+    "Rarity": "Common"
+  },
+  "reagent_alteration_ele_water": {
+    "Name": "FROST-UP!",
+    "Description": "Used to make items deal water damage. Found by eliminating water husks and completing Ice Storm mission alerts.",
+    "Rarity": "Common"
+  },
+  "reagent_alteration_gameplay_generic": {
+    "Name": "Core RE-PERK!",
+    "Description": "Resource used to modify weapon perks. Earned by gaining Venture Levels.",
+    "Rarity": "Legendary"
+  },
+  "reagent_alteration_generic": {
+    "Name": "RE-PERK!",
+    "Description": "Resource used to modify schematic perks. Found in Plankerton and above.",
+    "Rarity": "Common"
+  },
+  "reagent_alteration_upgrade_r": {
+    "Name": "Rare PERK-UP!",
+    "Description": "Resource used to upgrade schematic perks. Found in Canny Valley.",
+    "Rarity": "Rare"
+  },
+  "reagent_alteration_upgrade_sr": {
+    "Name": "Legendary PERK-UP!",
+    "Description": "Resource used to upgrade schematic perks. Found in Twine Peaks.",
+    "Rarity": "Legendary"
+  },
+  "reagent_alteration_upgrade_uc": {
+    "Name": "Uncommon PERK-UP!",
+    "Description": "Resource used to upgrade schematic perks. Found in Plankerton and Canny Valley.",
+    "Rarity": "Uncommon"
+  },
+  "reagent_alteration_upgrade_vr": {
+    "Name": "Epic PERK-UP!",
+    "Description": "Resource used to upgrade schematic perks. Found in Canny Valley and Twine Peaks.",
+    "Rarity": "Epic"
+  },
+  "reagent_c_t01": {
+    "Name": "Pure Drop of Rain",
+    "Description": "Resource used to evolve all types of items.",
+    "Rarity": "Epic"
+  },
+  "reagent_c_t02": {
+    "Name": "Lightning in a Bottle",
+    "Description": "Resource used to evolve all types of items. Found primarily in Plankerton.",
+    "Rarity": "Epic"
+  },
+  "reagent_c_t03": {
+    "Name": "Eye of the Storm",
+    "Description": "Resource used to evolve all types of items. Found primarily in Canny Valley.",
+    "Rarity": "Epic"
+  },
+  "reagent_c_t04": {
+    "Name": "Storm Shard",
+    "Description": "Resource used to evolve all types of items. Found primarily in Twine Peaks.",
+    "Rarity": "Epic"
+  },
+  "reagent_evolverarity_r": {
+    "Name": "Rare Flux",
+    "Description": "Collect Rare Flux to upgrade an Uncommon Hero or Schematic to Rare rarity!",
+    "Rarity": "Rare"
+  },
+  "reagent_evolverarity_sr": {
+    "Name": "Legendary Flux",
+    "Description": "Collect Legendary Flux to upgrade an Epic Hero or Schematic to Legendary rarity!",
+    "Rarity": "Legendary"
+  },
+  "reagent_evolverarity_vr": {
+    "Name": "Epic Flux",
+    "Description": "Collect Epic Flux to upgrade a Rare Hero or Schematic to Epic rarity!",
+    "Rarity": "Epic"
+  },
+  "reagent_people": {
+    "Name": "Training Manual",
+    "Description": "Books full of knowledge, used to evolve survivors and heroes. Can be found by retiring survivors and heroes or in mission rewards.",
+    "Rarity": "Common"
+  },
+  "reagent_promotion_heroes": {
+    "Name": "Hero Supercharger",
+    "Description": "Used to promote heroes, increasing their max level. Can be earned by gaining Venture Levels.",
+    "Rarity": "Legendary"
+  },
+  "reagent_promotion_survivors": {
+    "Name": "Survivor Supercharger",
+    "Description": "Used to promote Survivors and Leads, increasing their max level. Can be earned by gaining Venture Levels.",
+    "Rarity": "Legendary"
+  },
+  "reagent_promotion_traps": {
+    "Name": "Trap Supercharger",
+    "Description": "Used to promote trap schematics, increasing their max level. Can be earned by gaining Venture Levels.",
+    "Rarity": "Legendary"
+  },
+  "reagent_promotion_weapons": {
+    "Name": "Weapon Supercharger",
+    "Description": "Used to promote weapon schematics, increasing their max level. Can be earned by gaining Venture Levels.",
+    "Rarity": "Legendary"
+  },
+  "reagent_schematic": {
+    "Name": "Schematic Manuals",
+    "Description": "Manuals used to evolve weapons or traps. Found by recycling weapons and traps or as mission rewards.",
+    "Rarity": "Common"
+  },
+  "reagent_traps": {
+    "Name": "Trap Designs",
+    "Description": "Designs used to evolve traps. Found by recycling traps or as mission rewards.",
+    "Rarity": "Common"
+  },
+  "reagent_weapons": {
+    "Name": "Weapon Designs",
+    "Description": "Designs used to evolve weapons. Found by recycling weapons or as mission rewards.",
+    "Rarity": "Common"
+  },
+  "schematicxp": {
+    "Name": "Schematic XP",
+    "Description": "Used to level schematics. Can be found in llamas and by recycling schematics.",
+    "Rarity": "Common"
+  },
+  "specialcurrency_daily": {
+    "Name": "Daily Coins",
+    "Description": "Special currency used to purchase items from the Event Store. You can earn this currency by completing Daily Quests.",
+    "Rarity": "Rare"
+  },
+  "voucher_basicpack": {
+    "Name": "Mini Reward Llama",
+    "Description": "Claim your free reward llama in the Loot tab.",
+    "Rarity": "Common"
+  },
+  "voucher_cardpack_2021anniversary": {
+    "Name": "2021 Birthday Llama Token",
+    "Description": "Trade in for a 2021 Birthday Llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_cardpack_bronze": {
+    "Name": "Upgrade Llama Token",
+    "Description": "Trade in for an Upgrade Llama!",
+    "Rarity": "Common"
+  },
+  "voucher_cardpack_event_founders": {
+    "Name": "Founder's Llama Token",
+    "Description": "Trade in for a Founder's Llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_cardpack_jackpot": {
+    "Name": "Legendary Troll Stash Llama Token",
+    "Description": "Trade in for a Legendary Troll Stash Llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_cardpack_persistent_anniversary": {
+    "Name": "Birthday Llama Token",
+    "Description": "Trade in for a Birthday Llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_custom_firecracker_r": {
+    "Name": "Firecracker Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_founders_constructor_bundle": {
+    "Name": "Founders Constructor Bundle Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_constructor_weapon_sr": {
+    "Name": "Founders Constructor Legendary Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_constructor_weapon_vr": {
+    "Name": "Founders Constructor Epic Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_ninja_bundle": {
+    "Name": "Founders Ninja Bundle Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_ninja_weapon_sr": {
+    "Name": "Founders Ninja Legendary Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_ninja_weapon_vr": {
+    "Name": "Founders Ninja Epic Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_outlander_bundle": {
+    "Name": "Founders Outlander Bundle Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_outlander_weapon_sr": {
+    "Name": "Founders Outlander Legendary Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_outlander_weapon_vr": {
+    "Name": "Founders Outlander Epic Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_soldier_bundle": {
+    "Name": "Founders Soldier Bundle Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_soldier_weapon_sr": {
+    "Name": "Founders Soldier Legendary Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_soldier_weapon_vr": {
+    "Name": "Founders Soldier Epic Weapon Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_founders_starterweapons_bundle": {
+    "Name": "Founders Starter Weapons Token",
+    "Description": "Trade in at the Loot menu to get two Legendary Ninja Heroes and one upgradeable weapon!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_defender_r": {
+    "Name": "Rare Defender Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_defender_sr": {
+    "Name": "Legendary Defender Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_defender_vr": {
+    "Name": "Epic Defender Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_hero_r": {
+    "Name": "Rare Hero Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_hero_sr": {
+    "Name": "Legendary Hero Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_hero_vr": {
+    "Name": "Epic Hero Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_manager_r": {
+    "Name": "Rare Lead Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_manager_sr": {
+    "Name": "Legendary Lead Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_manager_vr": {
+    "Name": "Epic Lead Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_melee_r": {
+    "Name": "Rare Melee Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_melee_sr": {
+    "Name": "Legendary Melee Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_melee_vr": {
+    "Name": "Epic Melee Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_ranged_r": {
+    "Name": "Rare Ranged Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_ranged_sr": {
+    "Name": "Legendary Ranged Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_ranged_vr": {
+    "Name": "Epic Ranged Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_schematic_r": {
+    "Name": "Rare Schematic Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_schematic_sr": {
+    "Name": "Legendary Schematic Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_schematic_vr": {
+    "Name": "Epic Schematic Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_trap_r": {
+    "Name": "Rare Trap Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_trap_sr": {
+    "Name": "Legendary Trap Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_trap_vr": {
+    "Name": "Epic Trap Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_weapon_r": {
+    "Name": "Rare Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_weapon_sr": {
+    "Name": "Legendary Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_weapon_vr": {
+    "Name": "Epic Weapon Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_generic_worker_r": {
+    "Name": "Rare Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Rare"
+  },
+  "voucher_generic_worker_sr": {
+    "Name": "Legendary Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Legendary"
+  },
+  "voucher_generic_worker_vr": {
+    "Name": "Epic Survivor Token",
+    "Description": "Trade for a loot llama!",
+    "Rarity": "Epic"
+  },
+  "voucher_herobuyback": {
+    "Name": "Hero Recruitment Voucher",
+    "Description": "This token can be redeemed for Legendary or Mythic event Heroes in the Collection Book!",
+    "Rarity": "Legendary"
+  },
+  "voucher_item_buyback": {
+    "Name": "Weapon Research Voucher",
+    "Description": "This token can be redeemed for Legendary or Mythic event Weapons in the Collection Book!",
+    "Rarity": "Legendary"
+  }
+}
