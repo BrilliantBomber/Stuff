@@ -14076,7 +14076,7 @@
           "Namespace": "",
           "Key": "3D507C89466C293C261E3CAAC6DB24A9",
           "SourceString": "Feline Fandom",
-          "LocalizedString": "Feline Fandom"
+          "LocalizedString": "Winterfest 2026"
         },
         "Description": {
           "CultureInvariantString": null
@@ -14734,7 +14734,7 @@
           "Namespace": "",
           "Key": "B898E6F842E68830D2A0488AEE347640",
           "SourceString": "Gummi Guard",
-          "LocalizedString": "Gummi Guard"
+          "LocalizedString": "Winterfest 2026"
         },
         "Description": {
           "CultureInvariantString": null
@@ -20236,7 +20236,7 @@
           "Namespace": "",
           "Key": "B97D683149BE3C771BD0F98117C8B86B",
           "SourceString": "Llama Buddy",
-          "LocalizedString": "Llama Buddy"
+          "LocalizedString": "Winterfest 2026"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24323,8 +24323,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "2C879BB3402C4CAC3587F08115756C68",
-          "SourceString": "Set_05",
-          "LocalizedString": "Set_05"
+          "SourceString": "Usada Pekora",
+          "LocalizedString": "Usada Pekora"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24365,8 +24365,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "DD626B584BCF41E218616EAC509B8493",
-          "SourceString": "Set_02",
-          "LocalizedString": "Set_02"
+          "SourceString": "Hello Neighbor",
+          "LocalizedString": "Hello Neighbor"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24379,8 +24379,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "8D50E60147FC44F53E31B6BA3B22AB14",
-          "SourceString": "Set_10",
-          "LocalizedString": "Set_10"
+          "SourceString": "Kung Fu Panda",
+          "LocalizedString": "Kung Fu Panda"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24393,8 +24393,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "EBFA3E384DEF20F6980A5DB2FD911B7D",
-          "SourceString": "Set_04",
-          "LocalizedString": "Set_04"
+          "SourceString": "Shirakami Fubuki",
+          "LocalizedString": "Shirakami Fubuki"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24407,8 +24407,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "1D2460FF402C8B0F850DD1ABDE7C410B",
-          "SourceString": "Set_06",
-          "LocalizedString": "Set_06"
+          "SourceString": "Angry Birds",
+          "LocalizedString": "Angry Birds"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24421,8 +24421,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "25719DA0450E734FB5E743AA6D5F80FD",
-          "SourceString": "Set_07",
-          "LocalizedString": "Set_07"
+          "SourceString": "Doomsday Thor",
+          "LocalizedString": "Doomsday Thor"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24505,8 +24505,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "6504CE3F4658D4EA8C3CDEAD486E9F80",
-          "SourceString": "Set_03",
-          "LocalizedString": "Set_03"
+          "SourceString": "Reanimal",
+          "LocalizedString": "Reanimal"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24519,8 +24519,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "0BF31B554FFF380BFBCEE1B874EADE1F",
-          "SourceString": "Set_11",
-          "LocalizedString": "Set_11"
+          "SourceString": "Shakira",
+          "LocalizedString": "Shakira"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24533,8 +24533,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "A38724C8458033C609AEEA95A38BE181",
-          "SourceString": "Set_09",
-          "LocalizedString": "Set_09"
+          "SourceString": "Post Malone",
+          "LocalizedString": "Post Malone"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24547,8 +24547,8 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "93D8C56D463A9A1D4BFC42BF05A8D44C",
-          "SourceString": "Set_01",
-          "LocalizedString": "Set_01"
+          "SourceString": "The Elf on the Shelf",
+          "LocalizedString": "The Elf on the Shelf"
         },
         "Description": {
           "CultureInvariantString": null
@@ -24561,8 +24561,190 @@
         "DisplayName": {
           "Namespace": "",
           "Key": "8475E8264905E6C4DEF7CB9E307EC0A6",
+          "SourceString": "Drake",
+          "LocalizedString": "Drake"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.RedCarpenter": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.RedCarpenter"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "D2A41D0F40C8C608014D3EA4DAFD566E",
+          "SourceString": "Set_09",
+          "LocalizedString": "Set_09"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.QuietHurricane": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.QuietHurricane"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "01DE0DA44C02E3A81C2D4A9C4BF5B5F6",
+          "SourceString": "Meowsplosion",
+          "LocalizedString": "Meowsplosion"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.LateShadow": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.LateShadow"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "BB28A1D94EC05161F44D6AAC332A4513",
+          "SourceString": "Winterfest Squad",
+          "LocalizedString": "Winterfest Squad"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.DustLIberty": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.DustLiberty"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "6C437B8645D410FA35F1AAB0636E3909",
           "SourceString": "Set_08",
           "LocalizedString": "Set_08"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.ThirstyBalboa": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.ThirstyBalboa"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "125681F44F64A02EAD77E89BDDF324CE",
+          "SourceString": "Set_02",
+          "LocalizedString": "Set_02"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.PinkBagpipe": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.PinkBagpipe"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "3B50C82840CF314C8466118B9B4A3ED0",
+          "SourceString": "Set_03",
+          "LocalizedString": "Set_03"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.EvilLightning": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.EvilLightning"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "5C33DF6640A84F27FB3CEFADC666DC04",
+          "SourceString": "Society Masquerade",
+          "LocalizedString": "Society Masquerade"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.PaleDynamo": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.PaleDynamo"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "1C8352804BE6E1D571E6BC97133E3D9B",
+          "SourceString": "Set_04",
+          "LocalizedString": "Set_04"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.SadApollo": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.SadApollo"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "2946403944A98FE5D19E9990C69F9ED6",
+          "SourceString": "Set_05",
+          "LocalizedString": "Set_05"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.MildEyes": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.MildEyes"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "6D95F04447275A73A1DFC1A24A07DE2C",
+          "SourceString": "Set_01",
+          "LocalizedString": "Belles of Winter"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.RichVenus": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.RichVenus"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "5855BFB14098AEA218C47E9E866E5974",
+          "SourceString": "Set_07",
+          "LocalizedString": "Set_07"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.FrozenDancer": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.FrozenDancer"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "B41A61D34C7C5C6950D468B985AD74D8",
+          "SourceString": "Woodsy",
+          "LocalizedString": "Woodsy"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        }
+      },
+      "Cosmetics.Set.LostEagle": {
+        "Tag": {
+          "TagName": "Cosmetics.Set.LostEagle"
+        },
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "35B2E0AC47070E2DEB5ED782D0C2C341",
+          "SourceString": "Set_06",
+          "LocalizedString": "Set_06"
         },
         "Description": {
           "CultureInvariantString": null
