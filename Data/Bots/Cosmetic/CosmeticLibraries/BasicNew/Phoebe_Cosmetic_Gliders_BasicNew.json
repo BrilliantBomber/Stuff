@@ -27,7 +27,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "solo_umbrella"
+          "PrimaryAssetName": "glider_hermitflop"
         },
         "Weight": 100.0
       },
@@ -36,7 +36,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_weldflush"
+          "PrimaryAssetName": "glider_shimpilon"
         },
         "Weight": 100.0
       },
@@ -45,7 +45,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_shimpilon"
+          "PrimaryAssetName": "solo_umbrella"
         },
         "Weight": 100.0
       },
@@ -54,7 +54,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_phoenixkick"
+          "PrimaryAssetName": "glider_raspberrypaw"
         },
         "Weight": 100.0
       },
@@ -63,7 +63,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_196_cyclonemale"
+          "PrimaryAssetName": "glider_weldflush"
         },
         "Weight": 100.0
       },
@@ -72,7 +72,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_raspberrypaw"
+          "PrimaryAssetName": "umbrella_blastberry_season_30"
         },
         "Weight": 100.0
       },
@@ -81,7 +81,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sheerwill"
+          "PrimaryAssetName": "glider_id_196_cyclonemale"
         },
         "Weight": 100.0
       },
@@ -90,7 +90,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_blastberry_season_30"
+          "PrimaryAssetName": "glider_casinoreaper"
         },
         "Weight": 100.0
       },
@@ -99,7 +99,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_blockstack"
+          "PrimaryAssetName": "glider_phoenixkick"
         },
         "Weight": 100.0
       },
@@ -108,7 +108,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_matteblack"
+          "PrimaryAssetName": "glider_blockstack"
         },
         "Weight": 100.0
       },
@@ -117,7 +117,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_casinoreaper"
+          "PrimaryAssetName": "glider_sheerwill"
         },
         "Weight": 100.0
       },
@@ -126,7 +126,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_42"
+          "PrimaryAssetName": "umbrella_matteblack"
         },
         "Weight": 100.0
       },
@@ -144,7 +144,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_tallchore"
+          "PrimaryAssetName": "glider_auracop"
         },
         "Weight": 100.0
       },
@@ -153,7 +153,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_auracop"
+          "PrimaryAssetName": "umbrella_season_42"
         },
         "Weight": 100.0
       },
@@ -162,7 +162,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_110_teriyakifish"
+          "PrimaryAssetName": "glider_tallchore"
         },
         "Weight": 100.0
       },
@@ -171,7 +171,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_floralmane"
+          "PrimaryAssetName": "umbrella_honeysail"
         },
         "Weight": 100.0
       },
@@ -180,7 +180,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sizetribe"
+          "PrimaryAssetName": "glider_floralmane"
         },
         "Weight": 100.0
       },
@@ -189,7 +189,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_honeysail"
+          "PrimaryAssetName": "glider_tacticalrecon"
         },
         "Weight": 100.0
       },
@@ -198,7 +198,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_pebblescout"
+          "PrimaryAssetName": "glider_id_110_teriyakifish"
         },
         "Weight": 100.0
       },
@@ -207,7 +207,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_cozymechanic"
+          "PrimaryAssetName": "glider_squidglistenliftdairy"
         },
         "Weight": 100.0
       },
@@ -216,7 +216,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_assassinsuit"
+          "PrimaryAssetName": "glider_cozymechanic"
         },
         "Weight": 100.0
       },
@@ -225,7 +225,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_slickintel"
+          "PrimaryAssetName": "glider_rustedblade"
         },
         "Weight": 100.0
       },
@@ -234,7 +234,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_hermitflop"
+          "PrimaryAssetName": "glider_sizetribe"
         },
         "Weight": 100.0
       },
@@ -243,7 +243,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_season_42reload"
+          "PrimaryAssetName": "glider_aquapeony"
         },
         "Weight": 100.0
       },
@@ -252,7 +252,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_squidglistenliftdairy"
+          "PrimaryAssetName": "glider_bariumreboot32"
         },
         "Weight": 100.0
       },
@@ -261,7 +261,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_aquapeony"
+          "PrimaryAssetName": "glider_dragonpry"
         },
         "Weight": 100.0
       },
@@ -270,7 +270,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_bariumreboot32"
+          "PrimaryAssetName": "umbrella_assassinsuit"
         },
         "Weight": 100.0
       },
@@ -279,7 +279,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_wartybrine"
+          "PrimaryAssetName": "glider_pebblescout"
         },
         "Weight": 100.0
       },
@@ -288,7 +288,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_heroictale"
+          "PrimaryAssetName": "glider_wartybrine"
         },
         "Weight": 100.0
       },
@@ -297,7 +297,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_geniusblob"
+          "PrimaryAssetName": "umbrella_season_12"
         },
         "Weight": 100.0
       },
@@ -306,7 +306,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_snowflake"
+          "PrimaryAssetName": "glider_season_42reload"
         },
         "Weight": 100.0
       },
@@ -315,7 +315,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_12"
+          "PrimaryAssetName": "glider_geniusblob"
         },
         "Weight": 100.0
       },
@@ -324,7 +324,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_dragonpry"
+          "PrimaryAssetName": "glider_slickintel"
         },
         "Weight": 100.0
       },
@@ -333,7 +333,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_season_41reload"
+          "PrimaryAssetName": "glider_goldcat"
         },
         "Weight": 100.0
       },
@@ -342,7 +342,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rustedblade"
+          "PrimaryAssetName": "umbrella_snowflake"
         },
         "Weight": 100.0
       },
@@ -351,7 +351,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_09"
+          "PrimaryAssetName": "glider_heroictale"
         },
         "Weight": 100.0
       },
@@ -360,7 +360,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_386_staminamalestandalone"
+          "PrimaryAssetName": "glider_mistmylar"
         },
         "Weight": 100.0
       },
@@ -378,7 +378,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_mistmylar"
+          "PrimaryAssetName": "glider_funkyfeather_cap"
         },
         "Weight": 100.0
       },
@@ -387,7 +387,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_cyberfuglitch"
+          "PrimaryAssetName": "glider_rosychuckle"
         },
         "Weight": 100.0
       },
@@ -396,7 +396,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_funkyfeather_cap"
+          "PrimaryAssetName": "glider_id_329_gumballmale"
         },
         "Weight": 100.0
       },
@@ -405,7 +405,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_goldcat"
+          "PrimaryAssetName": "umbrella_season_24"
         },
         "Weight": 100.0
       },
@@ -414,7 +414,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_paperparasol"
+          "PrimaryAssetName": "umbrella_season_09"
         },
         "Weight": 100.0
       },
@@ -423,7 +423,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_06"
+          "PrimaryAssetName": "glider_season_41reload"
         },
         "Weight": 100.0
       },
@@ -432,7 +432,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_201_tntinafemale"
+          "PrimaryAssetName": "glider_id_338_snowboardmale"
         },
         "Weight": 100.0
       },
@@ -441,7 +441,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_11"
+          "PrimaryAssetName": "umbrella_rankedtandem"
         },
         "Weight": 100.0
       },
@@ -450,7 +450,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_tacticalrecon"
+          "PrimaryAssetName": "umbrella_season_21"
         },
         "Weight": 100.0
       },
@@ -459,7 +459,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_doubleduty"
+          "PrimaryAssetName": "umbrella_season_11"
         },
         "Weight": 100.0
       },
@@ -468,7 +468,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_338_snowboardmale"
+          "PrimaryAssetName": "umbrella_buffet_rd4dp"
         },
         "Weight": 100.0
       },
@@ -486,7 +486,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_329_gumballmale"
+          "PrimaryAssetName": "umbrella_paperparasol"
         },
         "Weight": 100.0
       },
@@ -495,7 +495,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rumplewisp"
+          "PrimaryAssetName": "glider_id_386_staminamalestandalone"
         },
         "Weight": 100.0
       },
@@ -504,7 +504,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_jollytroll"
+          "PrimaryAssetName": "glider_rumplewisp"
         },
         "Weight": 100.0
       },
@@ -513,7 +513,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_masakoreign"
+          "PrimaryAssetName": "glider_noblecrusher"
         },
         "Weight": 100.0
       },
@@ -522,7 +522,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_rankedtandem"
+          "PrimaryAssetName": "glider_doubleduty"
         },
         "Weight": 100.0
       },
@@ -531,7 +531,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_buffet_rd4dp"
+          "PrimaryAssetName": "umbrella_season_41"
         },
         "Weight": 100.0
       },
@@ -540,7 +540,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_celerystitch"
+          "PrimaryAssetName": "umbrella_season_29"
         },
         "Weight": 100.0
       },
@@ -549,7 +549,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_24"
+          "PrimaryAssetName": "glider_jollytroll"
         },
         "Weight": 100.0
       },
@@ -558,7 +558,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_41"
+          "PrimaryAssetName": "glider_id_201_tntinafemale"
         },
         "Weight": 100.0
       },
@@ -567,7 +567,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rosychuckle"
+          "PrimaryAssetName": "glider_rowliaison"
         },
         "Weight": 100.0
       },
@@ -576,7 +576,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_21"
+          "PrimaryAssetName": "glider_clumsychew"
         },
         "Weight": 100.0
       },
@@ -585,7 +585,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_bentbaton"
+          "PrimaryAssetName": "umbrella_season_06"
         },
         "Weight": 100.0
       },
@@ -603,7 +603,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_clumsychew"
+          "PrimaryAssetName": "glider_id_326_headbandmale"
         },
         "Weight": 100.0
       },
@@ -612,7 +612,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_ethicalnoggin"
+          "PrimaryAssetName": "glider_foundkelp"
         },
         "Weight": 100.0
       },
@@ -621,7 +621,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_29"
+          "PrimaryAssetName": "glider_masakoreign"
         },
         "Weight": 100.0
       },
@@ -630,7 +630,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_foundkelp"
+          "PrimaryAssetName": "glider_bentbaton"
         },
         "Weight": 100.0
       },
@@ -639,7 +639,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_32"
+          "PrimaryAssetName": "glider_cyberfuglitch"
         },
         "Weight": 100.0
       },
@@ -648,7 +648,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_summertide"
+          "PrimaryAssetName": "glider_mistraven"
         },
         "Weight": 100.0
       },
@@ -657,7 +657,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_surgeraven"
+          "PrimaryAssetName": "glider_summertide"
         },
         "Weight": 100.0
       },
@@ -666,7 +666,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_284_templefemale"
+          "PrimaryAssetName": "glider_mincepounce"
         },
         "Weight": 100.0
       },
@@ -675,7 +675,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_mistraven"
+          "PrimaryAssetName": "umbrella_season_32"
         },
         "Weight": 100.0
       },
@@ -684,7 +684,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_alpacalean_gel"
+          "PrimaryAssetName": "glider_celerystitch"
         },
         "Weight": 100.0
       },
@@ -693,7 +693,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_ch6miniseason1"
+          "PrimaryAssetName": "glider_liftingaura"
         },
         "Weight": 100.0
       },
@@ -702,7 +702,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rowliaison"
+          "PrimaryAssetName": "glider_slicevine"
         },
         "Weight": 100.0
       },
@@ -711,7 +711,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sherwolf"
+          "PrimaryAssetName": "glider_ethicalnoggin"
         },
         "Weight": 100.0
       },
@@ -720,7 +720,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_noblecrusher"
+          "PrimaryAssetName": "glider_paveryoung"
         },
         "Weight": 100.0
       },
@@ -729,7 +729,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_07"
+          "PrimaryAssetName": "glider_id_284_templefemale"
         },
         "Weight": 100.0
       },
@@ -738,7 +738,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_paveryoung"
+          "PrimaryAssetName": "umbrella_ch6miniseason1"
         },
         "Weight": 100.0
       },
@@ -747,7 +747,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_224_spacewandererfemale"
+          "PrimaryAssetName": "glider_redpepper"
         },
         "Weight": 100.0
       },
@@ -756,7 +756,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_stunningmountain"
+          "PrimaryAssetName": "umbrella_season_34"
         },
         "Weight": 100.0
       },
@@ -765,7 +765,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_08"
+          "PrimaryAssetName": "glider_surgeraven"
         },
         "Weight": 100.0
       },
@@ -774,7 +774,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_savvysailor"
+          "PrimaryAssetName": "umbrella_season_07"
         },
         "Weight": 100.0
       },
@@ -783,7 +783,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_redpepper"
+          "PrimaryAssetName": "glider_sherwolf"
         },
         "Weight": 100.0
       },
@@ -792,7 +792,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_mincepounce"
+          "PrimaryAssetName": "glider_stunningmountain"
         },
         "Weight": 100.0
       },
@@ -801,7 +801,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_briskreign_glacier"
+          "PrimaryAssetName": "glider_alpacalean_gel"
         },
         "Weight": 100.0
       },
@@ -810,7 +810,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_10"
+          "PrimaryAssetName": "glider_briskreign_glacier"
         },
         "Weight": 100.0
       },
@@ -819,7 +819,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_medievalsheath"
+          "PrimaryAssetName": "glider_hornedjudgment"
         },
         "Weight": 100.0
       },
@@ -828,7 +828,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_ch6miniseason2"
+          "PrimaryAssetName": "glider_zencrash"
         },
         "Weight": 100.0
       },
@@ -837,7 +837,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_04"
+          "PrimaryAssetName": "glider_lemonwrath_ochre"
         },
         "Weight": 100.0
       },
@@ -846,7 +846,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_scorpionzero"
+          "PrimaryAssetName": "glider_meteorwomen_alt"
         },
         "Weight": 100.0
       },
@@ -855,7 +855,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sprocketpoppy_boat"
+          "PrimaryAssetName": "glider_scorpionzero"
         },
         "Weight": 100.0
       },
@@ -864,7 +864,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_liftingaura"
+          "PrimaryAssetName": "glider_medievalsheath"
         },
         "Weight": 100.0
       },
@@ -882,7 +882,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_iciclecane_bright"
+          "PrimaryAssetName": "umbrella_season_33"
         },
         "Weight": 100.0
       },
@@ -891,7 +891,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_lemonwrath_ochre"
+          "PrimaryAssetName": "umbrella_ch6miniseason2"
         },
         "Weight": 100.0
       },
@@ -900,7 +900,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_hornedjudgment"
+          "PrimaryAssetName": "glider_iciclecane_bright"
         },
         "Weight": 100.0
       },
@@ -909,7 +909,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_18"
+          "PrimaryAssetName": "umbrella_season_40"
         },
         "Weight": 100.0
       },
@@ -918,7 +918,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_livelysugar_syrup"
+          "PrimaryAssetName": "umbrella_season_04"
         },
         "Weight": 100.0
       },
@@ -927,79 +927,79 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_slicevine"
+          "PrimaryAssetName": "glider_sprocketpoppy_boat"
         },
-        "Weight": 98.0
+        "Weight": 100.0
       },
       "102": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_zencrash"
+          "PrimaryAssetName": "umbrella_season_18"
         },
-        "Weight": 96.0
+        "Weight": 100.0
       },
       "103": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_warthog"
+          "PrimaryAssetName": "glider_id_224_spacewandererfemale"
         },
-        "Weight": 94.0
+        "Weight": 99.0
       },
       "104": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_33"
+          "PrimaryAssetName": "glider_blowwire"
         },
-        "Weight": 93.0
+        "Weight": 97.0
       },
       "105": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_40"
+          "PrimaryAssetName": "glider_hangspec"
         },
-        "Weight": 93.0
+        "Weight": 95.0
       },
       "106": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_meteorwomen_alt"
+          "PrimaryAssetName": "umbrella_season_14"
         },
-        "Weight": 92.0
+        "Weight": 94.0
       },
       "107": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_abstractmirror"
+          "PrimaryAssetName": "umbrella_season_08"
         },
-        "Weight": 92.0
+        "Weight": 94.0
       },
       "108": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_34"
+          "PrimaryAssetName": "glider_blondejaw"
         },
-        "Weight": 92.0
+        "Weight": 93.0
       },
       "109": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_14"
+          "PrimaryAssetName": "umbrella_season_10"
         },
         "Weight": 92.0
       },
@@ -1008,38 +1008,29 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_cloudpuff"
+          "PrimaryAssetName": "glider_abstractmirror"
         },
-        "Weight": 92.0
+        "Weight": 91.0
       },
       "111": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_shinglestole"
+          "PrimaryAssetName": "glider_livelysugar_syrup"
         },
-        "Weight": 91.0
+        "Weight": 90.0
       },
       "112": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_314_spacechimpmale"
+          "PrimaryAssetName": "umbrella_savvysailor"
         },
-        "Weight": 91.0
+        "Weight": 90.0
       },
       "113": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_missusmind"
-        },
-        "Weight": 91.0
-      },
-      "114": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -1048,39 +1039,48 @@
         },
         "Weight": 90.0
       },
+      "114": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "umbrella_shinglestole"
+        },
+        "Weight": 89.0
+      },
       "115": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_blondejaw"
+          "PrimaryAssetName": "glider_shinysear"
         },
-        "Weight": 89.0
+        "Weight": 87.0
       },
       "116": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_venice"
+          "PrimaryAssetName": "umbrella_cloudpuff"
         },
-        "Weight": 87.0
+        "Weight": 86.0
       },
       "117": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_283_obsidianfemale"
+          "PrimaryAssetName": "glider_id_233_hightowerdefault"
         },
-        "Weight": 86.0
+        "Weight": 85.0
       },
       "118": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_outlinelove"
+          "PrimaryAssetName": "glider_venice"
         },
         "Weight": 85.0
       },
@@ -1089,295 +1089,295 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_citadel"
+          "PrimaryAssetName": "glider_grimhound"
         },
-        "Weight": 85.0
+        "Weight": 84.0
       },
       "120": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_piratepeak"
+          "PrimaryAssetName": "glider_localzillanight"
         },
-        "Weight": 85.0
+        "Weight": 84.0
       },
       "121": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_106_fortnitedj"
+          "PrimaryAssetName": "glider_citadel"
         },
-        "Weight": 84.0
+        "Weight": 83.0
       },
       "122": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_bengalbasher"
+          "PrimaryAssetName": "glider_id_283_obsidianfemale"
         },
-        "Weight": 84.0
+        "Weight": 82.0
       },
       "123": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_shinysear"
+          "PrimaryAssetName": "glider_kartrocket"
         },
-        "Weight": 84.0
+        "Weight": 81.0
       },
       "124": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_localzillanight"
+          "PrimaryAssetName": "glider_id_308_vividmale_h8jas"
         },
-        "Weight": 83.0
+        "Weight": 80.0
       },
       "125": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "founderumbrella"
+          "PrimaryAssetName": "umbrella_season36"
         },
-        "Weight": 82.0
+        "Weight": 80.0
       },
       "126": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_grimhound"
+          "PrimaryAssetName": "glider_id_106_fortnitedj"
         },
-        "Weight": 82.0
+        "Weight": 79.0
       },
       "127": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_satirecaneode"
+          "PrimaryAssetName": "glider_id_335_logarithm_40qgl"
         },
-        "Weight": 81.0
+        "Weight": 79.0
       },
       "128": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_hangspec"
+          "PrimaryAssetName": "glider_bengalbasher"
         },
-        "Weight": 81.0
+        "Weight": 79.0
       },
       "129": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_233_hightowerdefault"
+          "PrimaryAssetName": "glider_id_370_fuchsiafemale"
         },
-        "Weight": 80.0
+        "Weight": 77.0
       },
       "130": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_rankedtandem_reload"
+          "PrimaryAssetName": "umbrella_season_26"
         },
-        "Weight": 80.0
+        "Weight": 76.0
       },
       "131": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_370_fuchsiafemale"
+          "PrimaryAssetName": "glider_satirecaneode"
         },
-        "Weight": 79.0
+        "Weight": 76.0
       },
       "132": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_335_logarithm_40qgl"
+          "PrimaryAssetName": "umbrella_rankedtandem_reload"
         },
-        "Weight": 77.0
+        "Weight": 76.0
       },
       "133": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_095_witch"
+          "PrimaryAssetName": "glider_outlinelove"
         },
-        "Weight": 77.0
+        "Weight": 75.0
       },
       "134": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_rankedremixcarrot"
+          "PrimaryAssetName": "glider_missusmind"
         },
-        "Weight": 77.0
+        "Weight": 74.0
       },
       "135": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_blowwire"
+          "PrimaryAssetName": "umbrella_season_27"
         },
-        "Weight": 76.0
+        "Weight": 74.0
       },
       "136": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_liftaxis"
+          "PrimaryAssetName": "glider_id_378_ensemblesnakemale"
         },
-        "Weight": 76.0
+        "Weight": 72.0
       },
       "137": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season36"
+          "PrimaryAssetName": "umbrella_rankedremixcarrot"
         },
-        "Weight": 75.0
+        "Weight": 72.0
       },
       "138": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_27"
+          "PrimaryAssetName": "glider_zirconsweep"
         },
-        "Weight": 75.0
+        "Weight": 71.0
       },
       "139": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_nebula"
+          "PrimaryAssetName": "umbrella_season_28"
         },
-        "Weight": 74.0
+        "Weight": 70.0
       },
       "140": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_zirconsweep"
+          "PrimaryAssetName": "glider_warthog"
         },
-        "Weight": 73.0
+        "Weight": 70.0
       },
       "141": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_26"
+          "PrimaryAssetName": "glider_ceremonialguard"
         },
-        "Weight": 73.0
+        "Weight": 70.0
       },
       "142": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rosedepth"
+          "PrimaryAssetName": "umbrella_liftaxis"
         },
-        "Weight": 72.0
+        "Weight": 70.0
       },
       "143": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_055_streetracerblack"
+          "PrimaryAssetName": "glider_rosedepth"
         },
-        "Weight": 72.0
+        "Weight": 69.0
       },
       "144": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_kartrocket"
+          "PrimaryAssetName": "glider_id_222_racerzeromale"
         },
-        "Weight": 70.0
+        "Weight": 69.0
       },
       "145": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_28"
+          "PrimaryAssetName": "glider_polishedjade"
         },
-        "Weight": 69.0
+        "Weight": 68.0
       },
       "146": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_303_surfingsummerfemale"
+          "PrimaryAssetName": "glider_polaritywinn"
         },
-        "Weight": 69.0
+        "Weight": 68.0
       },
       "147": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_326_headbandmale"
+          "PrimaryAssetName": "glider_corestreet"
         },
-        "Weight": 67.0
+        "Weight": 68.0
       },
       "148": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_385_staminamale"
+          "PrimaryAssetName": "glider_tonicmailweb"
         },
-        "Weight": 67.0
+        "Weight": 68.0
       },
       "149": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_cubicvice"
+          "PrimaryAssetName": "founderumbrella"
         },
-        "Weight": 67.0
+        "Weight": 68.0
       },
       "150": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_363_snowfallfemale"
+          "PrimaryAssetName": "glider_jellyfishbarren"
         },
-        "Weight": 67.0
+        "Weight": 68.0
       },
       "151": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_20"
+          "PrimaryAssetName": "glider_id_314_spacechimpmale"
         },
         "Weight": 67.0
       },
@@ -1386,16 +1386,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_pixieparts_lava"
+          "PrimaryAssetName": "umbrella_season_15"
         },
-        "Weight": 66.0
+        "Weight": 67.0
       },
       "153": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_05"
+          "PrimaryAssetName": "glider_radiopaca"
         },
         "Weight": 66.0
       },
@@ -1404,7 +1404,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_195_buffcatmale"
+          "PrimaryAssetName": "glider_nebula"
         },
         "Weight": 66.0
       },
@@ -1413,16 +1413,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_15"
+          "PrimaryAssetName": "glider_id_303_surfingsummerfemale"
         },
-        "Weight": 66.0
+        "Weight": 65.0
       },
       "156": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_078_vampire"
+          "PrimaryAssetName": "umbrella_season_20"
         },
         "Weight": 65.0
       },
@@ -1431,7 +1431,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_polishedjade"
+          "PrimaryAssetName": "glider_id_377_ensemblemaroonmale"
         },
         "Weight": 64.0
       },
@@ -1440,7 +1440,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_squibblysquid"
+          "PrimaryAssetName": "glider_piratepeak"
         },
         "Weight": 64.0
       },
@@ -1449,7 +1449,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_radiopaca"
+          "PrimaryAssetName": "glider_nitroflow"
         },
         "Weight": 64.0
       },
@@ -1458,7 +1458,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_222_racerzeromale"
+          "PrimaryAssetName": "glider_id_195_buffcatmale"
         },
         "Weight": 64.0
       },
@@ -1467,7 +1467,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_spatialtravel"
+          "PrimaryAssetName": "glider_id_311_cerealboxmale"
         },
         "Weight": 62.0
       },
@@ -1476,7 +1476,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_plantstand"
+          "PrimaryAssetName": "glider_cubicvice"
         },
         "Weight": 62.0
       },
@@ -1485,25 +1485,25 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_nitroflow"
+          "PrimaryAssetName": "glider_id_055_streetracerblack"
         },
-        "Weight": 61.0
+        "Weight": 62.0
       },
       "164": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_corestreet"
+          "PrimaryAssetName": "glider_pixieparts_lava"
         },
-        "Weight": 61.0
+        "Weight": 62.0
       },
       "165": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_ceremonialguard"
+          "PrimaryAssetName": "umbrella_season_23"
         },
         "Weight": 61.0
       },
@@ -1512,16 +1512,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_311_cerealboxmale"
+          "PrimaryAssetName": "glider_voidredemption"
         },
-        "Weight": 61.0
+        "Weight": 60.0
       },
       "167": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_polaritywinn"
+          "PrimaryAssetName": "glider_plantstand"
         },
         "Weight": 60.0
       },
@@ -1530,27 +1530,27 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_clawpadhost"
+          "PrimaryAssetName": "umbrella_season_05"
         },
-        "Weight": 59.0
+        "Weight": 60.0
       },
       "169": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_23"
+          "PrimaryAssetName": "glider_berryflight"
         },
-        "Weight": 58.0
+        "Weight": 60.0
       },
       "170": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_104_math"
+          "PrimaryAssetName": "glider_spatialtravel"
         },
-        "Weight": 58.0
+        "Weight": 59.0
       },
       "171": {
         "PrimaryAssetId": {
@@ -1559,32 +1559,32 @@
           },
           "PrimaryAssetName": "glider_id_218_mechanicalengineerfemale"
         },
-        "Weight": 58.0
+        "Weight": 59.0
       },
       "172": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_voidredemption"
+          "PrimaryAssetName": "glider_selenecobra"
         },
-        "Weight": 57.0
+        "Weight": 58.0
       },
       "173": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_jellyfishbarren"
+          "PrimaryAssetName": "glider_id_363_snowfallfemale"
         },
-        "Weight": 57.0
+        "Weight": 58.0
       },
       "174": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_13"
+          "PrimaryAssetName": "glider_id_304_buffetfemale_aof61"
         },
         "Weight": 57.0
       },
@@ -1593,7 +1593,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_lazaruslens"
+          "PrimaryAssetName": "glider_modernmilitary_crisp"
         },
         "Weight": 57.0
       },
@@ -1602,16 +1602,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_118_squishy"
+          "PrimaryAssetName": "glider_season_40master"
         },
-        "Weight": 57.0
+        "Weight": 56.0
       },
       "177": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_berryflight"
+          "PrimaryAssetName": "glider_id_385_staminamale"
         },
         "Weight": 56.0
       },
@@ -1620,70 +1620,70 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_315_teriyakifishtoon"
+          "PrimaryAssetName": "glider_id_095_witch"
         },
-        "Weight": 55.0
+        "Weight": 56.0
       },
       "179": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_discobutler"
+          "PrimaryAssetName": "glider_lazaruslens"
         },
-        "Weight": 54.0
+        "Weight": 56.0
       },
       "180": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_season_40master"
+          "PrimaryAssetName": "glider_clawpadhost"
         },
-        "Weight": 54.0
+        "Weight": 55.0
       },
       "181": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_spaceplunge"
+          "PrimaryAssetName": "glider_agentsherbert"
         },
-        "Weight": 54.0
+        "Weight": 55.0
       },
       "182": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_homerange"
+          "PrimaryAssetName": "glider_id_078_vampire"
         },
-        "Weight": 54.0
+        "Weight": 55.0
       },
       "183": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_dimpledot"
+          "PrimaryAssetName": "glider_silenttempo"
         },
-        "Weight": 53.0
+        "Weight": 55.0
       },
       "184": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_clinchmetal"
+          "PrimaryAssetName": "glider_squibblysquid"
         },
-        "Weight": 53.0
+        "Weight": 55.0
       },
       "185": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_silenttempo"
+          "PrimaryAssetName": "glider_quichelorrainelime"
         },
         "Weight": 53.0
       },
@@ -1692,7 +1692,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_agentsherbert"
+          "PrimaryAssetName": "umbrella_season_13"
         },
         "Weight": 52.0
       },
@@ -1701,25 +1701,25 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_buildabrella"
+          "PrimaryAssetName": "glider_sunlit"
         },
-        "Weight": 52.0
+        "Weight": 51.0
       },
       "188": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_selenecobra"
+          "PrimaryAssetName": "glider_discobutler"
         },
-        "Weight": 52.0
+        "Weight": 51.0
       },
       "189": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_quichelorrainelime"
+          "PrimaryAssetName": "umbrella_dimpledot"
         },
         "Weight": 51.0
       },
@@ -1728,7 +1728,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_40_reload"
+          "PrimaryAssetName": "glider_id_356_cyberarmorfemale"
         },
         "Weight": 50.0
       },
@@ -1737,25 +1737,25 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_gogglebud"
+          "PrimaryAssetName": "glider_spaceplunge"
         },
-        "Weight": 49.0
+        "Weight": 50.0
       },
       "192": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_modernmilitary_crisp"
+          "PrimaryAssetName": "glider_id_118_squishy"
         },
-        "Weight": 49.0
+        "Weight": 50.0
       },
       "193": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sunlit"
+          "PrimaryAssetName": "glider_id_315_teriyakifishtoon"
         },
         "Weight": 49.0
       },
@@ -1764,7 +1764,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_304_buffetfemale_aof61"
+          "PrimaryAssetName": "glider_apprentice"
         },
         "Weight": 49.0
       },
@@ -1773,34 +1773,34 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_pinkspike"
+          "PrimaryAssetName": "glider_id_104_math"
         },
-        "Weight": 47.0
+        "Weight": 48.0
       },
       "196": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_gourdriddance"
+          "PrimaryAssetName": "umbrella_buildabrella"
         },
-        "Weight": 47.0
+        "Weight": 48.0
       },
       "197": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rampcanal"
+          "PrimaryAssetName": "glider_clinchmetal"
         },
-        "Weight": 47.0
+        "Weight": 48.0
       },
       "198": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_17"
+          "PrimaryAssetName": "glider_homerange"
         },
         "Weight": 47.0
       },
@@ -1809,27 +1809,27 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_derangedmile"
+          "PrimaryAssetName": "glider_diamondheart"
         },
-        "Weight": 46.0
+        "Weight": 47.0
       },
       "200": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_darkstance"
+          "PrimaryAssetName": "glider_id_133_bandageninja"
         },
-        "Weight": 45.0
+        "Weight": 46.0
       },
       "201": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_apprentice"
+          "PrimaryAssetName": "glider_pinkspike"
         },
-        "Weight": 45.0
+        "Weight": 46.0
       },
       "202": {
         "PrimaryAssetId": {
@@ -1838,14 +1838,14 @@
           },
           "PrimaryAssetName": "glider_synthcontact"
         },
-        "Weight": 45.0
+        "Weight": 46.0
       },
       "203": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_slickswish"
+          "PrimaryAssetName": "umbrella_season_17"
         },
         "Weight": 45.0
       },
@@ -1854,34 +1854,34 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_muffinladlegaschin"
+          "PrimaryAssetName": "glider_slickswish"
         },
-        "Weight": 44.0
+        "Weight": 45.0
       },
       "205": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_19"
+          "PrimaryAssetName": "glider_galaxylevel"
         },
-        "Weight": 44.0
+        "Weight": 45.0
       },
       "206": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_magicmeadow"
+          "PrimaryAssetName": "umbrella_season_19"
         },
-        "Weight": 44.0
+        "Weight": 45.0
       },
       "207": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_marinecarve"
+          "PrimaryAssetName": "glider_darkstance"
         },
         "Weight": 44.0
       },
@@ -1890,16 +1890,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_wingedmedieval"
+          "PrimaryAssetName": "umbrella_season_40_reload"
         },
-        "Weight": 43.0
+        "Weight": 44.0
       },
       "209": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_coppermoggy_prime"
+          "PrimaryAssetName": "glider_wingedmedieval"
         },
         "Weight": 43.0
       },
@@ -1908,16 +1908,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_ogvault"
+          "PrimaryAssetName": "glider_rampcanal"
         },
-        "Weight": 42.0
+        "Weight": 43.0
       },
       "211": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rebelclaw"
+          "PrimaryAssetName": "glider_marinecarve"
         },
         "Weight": 42.0
       },
@@ -1926,7 +1926,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_37"
+          "PrimaryAssetName": "glider_id_200_photographerfemale"
         },
         "Weight": 42.0
       },
@@ -1935,7 +1935,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_candor"
+          "PrimaryAssetName": "glider_gatehound"
         },
         "Weight": 42.0
       },
@@ -1944,34 +1944,34 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_diamondheart"
+          "PrimaryAssetName": "glider_default_jolly"
         },
-        "Weight": 41.0
+        "Weight": 42.0
       },
       "215": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_356_cyberarmorfemale"
+          "PrimaryAssetName": "glider_magicmeadow"
         },
-        "Weight": 41.0
+        "Weight": 42.0
       },
       "216": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_storm"
+          "PrimaryAssetName": "glider_derangedmile"
         },
-        "Weight": 41.0
+        "Weight": 42.0
       },
       "217": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_gatehound"
+          "PrimaryAssetName": "umbrella_season_37"
         },
         "Weight": 41.0
       },
@@ -1980,7 +1980,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_coltfetch"
+          "PrimaryAssetName": "glider_candor"
         },
         "Weight": 41.0
       },
@@ -1989,16 +1989,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_200_photographerfemale"
+          "PrimaryAssetName": "glider_coppermoggy_prime"
         },
-        "Weight": 41.0
+        "Weight": 40.0
       },
       "220": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_megatoof"
+          "PrimaryAssetName": "glider_rebelclaw"
         },
         "Weight": 40.0
       },
@@ -2007,25 +2007,25 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_season_16"
+          "PrimaryAssetName": "glider_muffinladlegaschin"
         },
-        "Weight": 39.0
+        "Weight": 40.0
       },
       "222": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_358_knightcatfemale"
+          "PrimaryAssetName": "glider_indiebucket"
         },
-        "Weight": 39.0
+        "Weight": 40.0
       },
       "223": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_323_gigglemale_xadt7"
+          "PrimaryAssetName": "umbrella_ogvault"
         },
         "Weight": 39.0
       },
@@ -2034,7 +2034,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_bubblepuff"
+          "PrimaryAssetName": "glider_id_358_knightcatfemale"
         },
         "Weight": 39.0
       },
@@ -2043,20 +2043,56 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_vilesting"
+          "PrimaryAssetName": "glider_megatoof"
         },
-        "Weight": 38.0
+        "Weight": 39.0
       },
       "226": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_vendetta"
+          "PrimaryAssetName": "glider_gogglebud"
+        },
+        "Weight": 38.0
+      },
+      "227": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "umbrella_bubblepuff"
+        },
+        "Weight": 38.0
+      },
+      "228": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_strategicspur"
+        },
+        "Weight": 38.0
+      },
+      "229": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "umbrella_unhinged"
         },
         "Weight": 37.0
       },
-      "227": {
+      "230": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_vilesting"
+        },
+        "Weight": 37.0
+      },
+      "231": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2065,246 +2101,210 @@
         },
         "Weight": 37.0
       },
-      "228": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_indiebucket"
-        },
-        "Weight": 36.0
-      },
-      "229": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_season_30"
-        },
-        "Weight": 36.0
-      },
-      "230": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_unhinged"
-        },
-        "Weight": 36.0
-      },
-      "231": {
+      "232": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
           "PrimaryAssetName": "glider_traffichat"
         },
-        "Weight": 36.0
-      },
-      "232": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_296_innovatorfemale"
-        },
-        "Weight": 36.0
+        "Weight": 37.0
       },
       "233": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_strategicspur"
+          "PrimaryAssetName": "umbrella_season_16"
         },
-        "Weight": 35.0
+        "Weight": 37.0
       },
       "234": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_birdnest"
+          "PrimaryAssetName": "umbrella_coltfetch"
         },
-        "Weight": 34.0
+        "Weight": 36.0
       },
       "235": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_default_jolly"
+          "PrimaryAssetName": "umbrella_season_30"
         },
-        "Weight": 34.0
+        "Weight": 35.0
       },
       "236": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_peakvoyage"
+          "PrimaryAssetName": "glider_id_296_innovatorfemale"
         },
-        "Weight": 34.0
+        "Weight": 35.0
       },
       "237": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_futureback"
+          "PrimaryAssetName": "glider_id_369_collectablemale"
         },
-        "Weight": 34.0
+        "Weight": 35.0
       },
       "238": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_puzzleshed"
+          "PrimaryAssetName": "glider_id_272_streetfashioneclipsefemale"
         },
-        "Weight": 33.0
+        "Weight": 35.0
       },
       "239": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_369_collectablemale"
+          "PrimaryAssetName": "umbrella_storm"
         },
-        "Weight": 33.0
+        "Weight": 35.0
       },
       "240": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_medicrow"
+          "PrimaryAssetName": "glider_id_227_sharksuit"
         },
-        "Weight": 33.0
+        "Weight": 35.0
       },
       "241": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_coolslice_golf"
+          "PrimaryAssetName": "glider_gourdriddance"
         },
-        "Weight": 32.0
+        "Weight": 34.0
       },
       "242": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_380_bariumfemale"
+          "PrimaryAssetName": "glider_skullbrite_cotton"
         },
-        "Weight": 32.0
+        "Weight": 33.0
       },
       "243": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_308_vividmale_h8jas"
+          "PrimaryAssetName": "glider_id_371_lancelotmale"
         },
-        "Weight": 31.0
+        "Weight": 32.0
       },
       "244": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_ebony"
+          "PrimaryAssetName": "umbrella_vendetta"
         },
-        "Weight": 31.0
+        "Weight": 32.0
       },
       "245": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_skullbrite_cotton"
+          "PrimaryAssetName": "glider_id_380_bariumfemale"
         },
-        "Weight": 31.0
+        "Weight": 30.0
       },
       "246": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_289_cavernmale_5i9rd"
+          "PrimaryAssetName": "umbrella_peakvoyage"
         },
-        "Weight": 31.0
+        "Weight": 30.0
       },
       "247": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_guidequiz"
+          "PrimaryAssetName": "glider_id_323_gigglemale_xadt7"
         },
-        "Weight": 31.0
+        "Weight": 30.0
       },
       "248": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_140_shatterfly"
+          "PrimaryAssetName": "glider_ebony"
         },
-        "Weight": 31.0
+        "Weight": 30.0
       },
       "249": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_371_lancelotmale"
+          "PrimaryAssetName": "glider_headset"
         },
-        "Weight": 31.0
+        "Weight": 29.0
       },
       "250": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_128_bootybuoy"
+          "PrimaryAssetName": "glider_medicrow"
         },
-        "Weight": 30.0
+        "Weight": 29.0
       },
       "251": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_headset"
+          "PrimaryAssetName": "glider_birdnest"
         },
-        "Weight": 30.0
+        "Weight": 29.0
       },
       "252": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_258_jupitermale_lb0te"
+          "PrimaryAssetName": "glider_id_140_shatterfly"
         },
-        "Weight": 30.0
+        "Weight": 28.0
       },
       "253": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_lemoncartgranite"
+          "PrimaryAssetName": "glider_wiryperk"
         },
-        "Weight": 29.0
+        "Weight": 28.0
       },
       "254": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_wiryperk"
+          "PrimaryAssetName": "glider_id_293_antiquemale"
         },
         "Weight": 28.0
       },
@@ -2322,20 +2322,11 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_293_antiquemale"
+          "PrimaryAssetName": "umbrella_futureback"
         },
-        "Weight": 28.0
+        "Weight": 27.0
       },
       "257": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_trackwaver"
-        },
-        "Weight": 28.0
-      },
-      "258": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2344,70 +2335,25 @@
         },
         "Weight": 27.0
       },
+      "258": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_347_peachmale"
+        },
+        "Weight": 27.0
+      },
       "259": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_229_angler"
-        },
-        "Weight": 27.0
-      },
-      "260": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_032_tacticalwoodland"
-        },
-        "Weight": 27.0
-      },
-      "261": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_083_darkbomber"
-        },
-        "Weight": 27.0
-      },
-      "262": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_boomshot"
-        },
-        "Weight": 27.0
-      },
-      "263": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_inferno"
-        },
-        "Weight": 27.0
-      },
-      "264": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_381_canarymale"
-        },
-        "Weight": 27.0
-      },
-      "265": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_015_brite"
+          "PrimaryAssetName": "glider_coolslice_golf"
         },
         "Weight": 26.0
       },
-      "266": {
+      "260": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2416,25 +2362,25 @@
         },
         "Weight": 26.0
       },
-      "267": {
+      "261": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_347_peachmale"
+          "PrimaryAssetName": "glider_id_258_jupitermale_lb0te"
         },
         "Weight": 26.0
       },
-      "268": {
+      "262": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_blazepuff"
+          "PrimaryAssetName": "glider_id_289_cavernmale_5i9rd"
         },
         "Weight": 26.0
       },
-      "269": {
+      "263": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2443,43 +2389,61 @@
         },
         "Weight": 26.0
       },
+      "264": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_313_divisionfemale"
+        },
+        "Weight": 25.0
+      },
+      "265": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_trackwaver"
+        },
+        "Weight": 25.0
+      },
+      "266": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_inferno"
+        },
+        "Weight": 25.0
+      },
+      "267": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_guidequiz"
+        },
+        "Weight": 25.0
+      },
+      "268": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_boomshot"
+        },
+        "Weight": 25.0
+      },
+      "269": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_lemoncartgranite"
+        },
+        "Weight": 25.0
+      },
       "270": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_197_henchmanmale"
-        },
-        "Weight": 26.0
-      },
-      "271": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_302_majestymale_t1icf"
-        },
-        "Weight": 25.0
-      },
-      "272": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_298_ruckusmale"
-        },
-        "Weight": 25.0
-      },
-      "273": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_wealthlambfateuniversal"
-        },
-        "Weight": 24.0
-      },
-      "274": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2488,43 +2452,7 @@
         },
         "Weight": 24.0
       },
-      "275": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_001"
-        },
-        "Weight": 24.0
-      },
-      "276": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_313_divisionfemale"
-        },
-        "Weight": 24.0
-      },
-      "277": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_165_knightremix"
-        },
-        "Weight": 24.0
-      },
-      "278": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_radiumfox"
-        },
-        "Weight": 24.0
-      },
-      "279": {
+      "271": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2533,7 +2461,52 @@
         },
         "Weight": 24.0
       },
-      "280": {
+      "272": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "umbrella_blazepuff"
+        },
+        "Weight": 24.0
+      },
+      "273": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_285_towersentinelfemale"
+        },
+        "Weight": 24.0
+      },
+      "274": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_261_spacefighterfemale"
+        },
+        "Weight": 24.0
+      },
+      "275": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_302_majestymale_t1icf"
+        },
+        "Weight": 24.0
+      },
+      "276": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_294_believerfemale"
+        },
+        "Weight": 24.0
+      },
+      "277": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2542,66 +2515,93 @@
         },
         "Weight": 24.0
       },
+      "278": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_wealthlambfateuniversal"
+        },
+        "Weight": 23.0
+      },
+      "279": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_229_angler"
+        },
+        "Weight": 23.0
+      },
+      "280": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_197_henchmanmale"
+        },
+        "Weight": 23.0
+      },
       "281": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_solosnooze"
+          "PrimaryAssetName": "glider_id_001"
         },
-        "Weight": 24.0
+        "Weight": 22.0
       },
       "282": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_187_galileokayak_q8thv"
+          "PrimaryAssetName": "glider_id_083_darkbomber"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "283": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_285_towersentinelfemale"
+          "PrimaryAssetName": "glider_id_032_tacticalwoodland"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "284": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_294_believerfemale"
+          "PrimaryAssetName": "glider_radiumfox"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "285": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_176_blackmondaycape_4p79k"
+          "PrimaryAssetName": "glider_id_165_knightremix"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "286": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_134_darkvikingfire"
+          "PrimaryAssetName": "glider_solosnooze"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "287": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_cindermax"
+          "PrimaryAssetName": "glider_id_381_canarymale"
         },
         "Weight": 22.0
       },
@@ -2610,7 +2610,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_024_reaper"
+          "PrimaryAssetName": "glider_id_255_flapjackwranglermale"
         },
         "Weight": 22.0
       },
@@ -2619,7 +2619,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_184_viper"
+          "PrimaryAssetName": "glider_id_015_brite"
         },
         "Weight": 22.0
       },
@@ -2628,7 +2628,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_104_durrburger"
+          "PrimaryAssetName": "glider_id_184_viper"
         },
         "Weight": 22.0
       },
@@ -2637,16 +2637,16 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_261_spacefighterfemale"
+          "PrimaryAssetName": "glider_id_187_galileokayak_q8thv"
         },
-        "Weight": 22.0
+        "Weight": 21.0
       },
       "292": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_255_flapjackwranglermale"
+          "PrimaryAssetName": "glider_cindermax"
         },
         "Weight": 21.0
       },
@@ -2655,7 +2655,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_361_orderguardmale"
+          "PrimaryAssetName": "glider_id_104_durrburger"
         },
         "Weight": 21.0
       },
@@ -2664,29 +2664,20 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_242_kevincouture"
+          "PrimaryAssetName": "glider_id_361_orderguardmale"
         },
-        "Weight": 21.0
+        "Weight": 20.0
       },
       "295": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_017_assassin"
-        },
-        "Weight": 21.0
-      },
-      "296": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_330_lonewolfmale"
+          "PrimaryAssetName": "glider_id_101_tacticalsanta"
         },
         "Weight": 20.0
       },
-      "297": {
+      "296": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2695,12 +2686,21 @@
         },
         "Weight": 20.0
       },
+      "297": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_330_lonewolfmale"
+        },
+        "Weight": 20.0
+      },
       "298": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_peacefulpoemremix"
+          "PrimaryAssetName": "glider_id_134_darkvikingfire"
         },
         "Weight": 20.0
       },
@@ -2709,7 +2709,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_141_ashtonboardwalk"
+          "PrimaryAssetName": "glider_id_355_cadetfemale"
         },
         "Weight": 20.0
       },
@@ -2718,7 +2718,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_pizzaparty"
+          "PrimaryAssetName": "glider_id_298_ruckusmale"
         },
         "Weight": 20.0
       },
@@ -2727,101 +2727,20 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_355_cadetfemale"
+          "PrimaryAssetName": "glider_peacefulpoemremix"
         },
-        "Weight": 20.0
+        "Weight": 19.0
       },
       "302": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_228_celestialfemale"
+          "PrimaryAssetName": "glider_id_097_feathers"
         },
-        "Weight": 20.0
+        "Weight": 19.0
       },
       "303": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_124_medusa"
-        },
-        "Weight": 20.0
-      },
-      "304": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_raisinhunt_rag"
-        },
-        "Weight": 20.0
-      },
-      "305": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_royalangst"
-        },
-        "Weight": 20.0
-      },
-      "306": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_rushrustle"
-        },
-        "Weight": 20.0
-      },
-      "307": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_chillcat"
-        },
-        "Weight": 19.0
-      },
-      "308": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_035_candy"
-        },
-        "Weight": 19.0
-      },
-      "309": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_081_cowboygunslinger"
-        },
-        "Weight": 19.0
-      },
-      "310": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_taperslink"
-        },
-        "Weight": 19.0
-      },
-      "311": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_101_tacticalsanta"
-        },
-        "Weight": 19.0
-      },
-      "312": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -2830,12 +2749,93 @@
         },
         "Weight": 19.0
       },
+      "304": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_royalangst"
+        },
+        "Weight": 19.0
+      },
+      "305": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_pizzaparty"
+        },
+        "Weight": 19.0
+      },
+      "306": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_128_bootybuoy"
+        },
+        "Weight": 19.0
+      },
+      "307": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_chillcat"
+        },
+        "Weight": 18.0
+      },
+      "308": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_puzzleshed"
+        },
+        "Weight": 18.0
+      },
+      "309": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_141_ashtonboardwalk"
+        },
+        "Weight": 18.0
+      },
+      "310": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_124_medusa"
+        },
+        "Weight": 18.0
+      },
+      "311": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_228_celestialfemale"
+        },
+        "Weight": 18.0
+      },
+      "312": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_035_candy"
+        },
+        "Weight": 18.0
+      },
       "313": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_016_tactical"
+          "PrimaryAssetName": "glider_id_024_reaper"
         },
         "Weight": 18.0
       },
@@ -2844,7 +2844,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_100_yeti"
+          "PrimaryAssetName": "glider_id_242_kevincouture"
         },
         "Weight": 18.0
       },
@@ -2853,34 +2853,34 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_musketslinger"
+          "PrimaryAssetName": "glider_id_176_blackmondaycape_4p79k"
         },
-        "Weight": 18.0
+        "Weight": 17.0
       },
       "316": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_272_streetfashioneclipsefemale"
+          "PrimaryAssetName": "glider_id_320_critterravenmale"
         },
-        "Weight": 18.0
+        "Weight": 17.0
       },
       "317": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_quickburst"
+          "PrimaryAssetName": "glider_id_017_assassin"
         },
-        "Weight": 18.0
+        "Weight": 17.0
       },
       "318": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_191_pinetree"
+          "PrimaryAssetName": "glider_quickburst"
         },
         "Weight": 17.0
       },
@@ -2889,7 +2889,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_stagecue"
+          "PrimaryAssetName": "glider_id_191_pinetree"
         },
         "Weight": 17.0
       },
@@ -2898,7 +2898,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_097_feathers"
+          "PrimaryAssetName": "glider_musketslinger"
         },
         "Weight": 17.0
       },
@@ -2907,7 +2907,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rippedharvester"
+          "PrimaryAssetName": "glider_id_081_cowboygunslinger"
         },
         "Weight": 17.0
       },
@@ -2916,7 +2916,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_sacredcuddle"
+          "PrimaryAssetName": "glider_id_100_yeti"
         },
         "Weight": 17.0
       },
@@ -2925,34 +2925,34 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "umbrella_summervividbrainfemale"
+          "PrimaryAssetName": "glider_rippedharvester"
         },
-        "Weight": 17.0
+        "Weight": 16.0
       },
       "324": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_089_muertos"
+          "PrimaryAssetName": "glider_rushrustle"
         },
-        "Weight": 17.0
+        "Weight": 16.0
       },
       "325": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_379_gloomfemale"
+          "PrimaryAssetName": "umbrella_summervividbrainfemale"
         },
-        "Weight": 17.0
+        "Weight": 16.0
       },
       "326": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_rankedfirth"
+          "PrimaryAssetName": "glider_stagecue"
         },
         "Weight": 16.0
       },
@@ -2961,7 +2961,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_178_blackmondaymale_03m3e"
+          "PrimaryAssetName": "glider_sacredcuddle"
         },
         "Weight": 16.0
       },
@@ -2970,128 +2970,29 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_074_raptorarcticcamo"
+          "PrimaryAssetName": "glider_id_105_gingerbread"
         },
-        "Weight": 16.0
+        "Weight": 15.0
       },
       "329": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_320_critterravenmale"
+          "PrimaryAssetName": "glider_id_074_raptorarcticcamo"
         },
-        "Weight": 16.0
+        "Weight": 15.0
       },
       "330": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_164_graffitiremix"
+          "PrimaryAssetName": "glider_id_016_tactical"
         },
-        "Weight": 16.0
+        "Weight": 15.0
       },
       "331": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_105_gingerbread"
-        },
-        "Weight": 16.0
-      },
-      "332": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_048_viking"
-        },
-        "Weight": 16.0
-      },
-      "333": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_088_evilcowboy"
-        },
-        "Weight": 16.0
-      },
-      "334": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "founderglider"
-        },
-        "Weight": 15.0
-      },
-      "335": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_rankedrube"
-        },
-        "Weight": 15.0
-      },
-      "336": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_310_buffllamamale"
-        },
-        "Weight": 15.0
-      },
-      "337": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_sparklechop"
-        },
-        "Weight": 15.0
-      },
-      "338": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_058_shark"
-        },
-        "Weight": 15.0
-      },
-      "339": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_387_staminavigormale"
-        },
-        "Weight": 15.0
-      },
-      "340": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_wealthlambfate"
-        },
-        "Weight": 15.0
-      },
-      "341": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_181_rockclimber"
-        },
-        "Weight": 15.0
-      },
-      "342": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3100,52 +3001,61 @@
         },
         "Weight": 15.0
       },
-      "343": {
+      "332": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_004_disco"
+          "PrimaryAssetName": "glider_id_310_buffllamamale"
         },
         "Weight": 15.0
       },
-      "344": {
+      "333": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_speedypeas"
+          "PrimaryAssetName": "glider_sparklechop"
         },
         "Weight": 15.0
       },
-      "345": {
+      "334": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_146_masako"
+          "PrimaryAssetName": "umbrella_rankedrube"
         },
         "Weight": 15.0
       },
-      "346": {
+      "335": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_stormyearn"
+          "PrimaryAssetName": "glider_taperslink"
         },
-        "Weight": 15.0
+        "Weight": 14.0
       },
-      "347": {
+      "336": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_lazuli"
+          "PrimaryAssetName": "glider_rankedfirth"
         },
-        "Weight": 15.0
+        "Weight": 14.0
       },
-      "348": {
+      "337": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_181_rockclimber"
+        },
+        "Weight": 14.0
+      },
+      "338": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3154,52 +3064,7 @@
         },
         "Weight": 14.0
       },
-      "349": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_129_fireelf"
-        },
-        "Weight": 14.0
-      },
-      "350": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_331_motorcyclistfemale"
-        },
-        "Weight": 14.0
-      },
-      "351": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_014_dragon"
-        },
-        "Weight": 14.0
-      },
-      "352": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_328_exosuitfemale"
-        },
-        "Weight": 14.0
-      },
-      "353": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_rustyraider_spark"
-        },
-        "Weight": 14.0
-      },
-      "354": {
+      "339": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3208,133 +3073,142 @@
         },
         "Weight": 14.0
       },
+      "340": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_328_exosuitfemale"
+        },
+        "Weight": 14.0
+      },
+      "341": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_speedypeas"
+        },
+        "Weight": 14.0
+      },
+      "342": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_048_viking"
+        },
+        "Weight": 14.0
+      },
+      "343": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_stormyearn"
+        },
+        "Weight": 14.0
+      },
+      "344": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_rustyraider_spark"
+        },
+        "Weight": 13.0
+      },
+      "345": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_058_shark"
+        },
+        "Weight": 13.0
+      },
+      "346": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_331_motorcyclistfemale"
+        },
+        "Weight": 13.0
+      },
+      "347": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_379_gloomfemale"
+        },
+        "Weight": 13.0
+      },
+      "348": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_164_graffitiremix"
+        },
+        "Weight": 13.0
+      },
+      "349": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_088_evilcowboy"
+        },
+        "Weight": 13.0
+      },
+      "350": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_307_monarchfemale"
+        },
+        "Weight": 13.0
+      },
+      "351": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_178_blackmondaymale_03m3e"
+        },
+        "Weight": 13.0
+      },
+      "352": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_lazuli"
+        },
+        "Weight": 13.0
+      },
+      "353": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "founderglider"
+        },
+        "Weight": 13.0
+      },
+      "354": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_wealthlambfate"
+        },
+        "Weight": 13.0
+      },
       "355": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_002_medieval"
-        },
-        "Weight": 14.0
-      },
-      "356": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_talonpane"
-        },
-        "Weight": 14.0
-      },
-      "357": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_244_choneglider"
-        },
-        "Weight": 14.0
-      },
-      "358": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_impactevent"
-        },
-        "Weight": 14.0
-      },
-      "359": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_lycheenickel"
-        },
-        "Weight": 14.0
-      },
-      "360": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_bravebuild"
-        },
-        "Weight": 14.0
-      },
-      "361": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_foggydive"
-        },
-        "Weight": 14.0
-      },
-      "362": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_crisprover"
-        },
-        "Weight": 14.0
-      },
-      "363": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_168_streetracerdriftremix"
-        },
-        "Weight": 13.0
-      },
-      "364": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_378_ensemblesnakemale"
-        },
-        "Weight": 13.0
-      },
-      "365": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_256_futuresamuraimale"
-        },
-        "Weight": 13.0
-      },
-      "366": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_stormaviator"
-        },
-        "Weight": 13.0
-      },
-      "367": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_105_snowboard"
-        },
-        "Weight": 13.0
-      },
-      "368": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_339_snowboardgoldmale"
-        },
-        "Weight": 13.0
-      },
-      "369": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3343,196 +3217,61 @@
         },
         "Weight": 13.0
       },
-      "370": {
+      "356": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_132_pirate01octopus"
-        },
-        "Weight": 13.0
-      },
-      "371": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_noisecluelurch"
-        },
-        "Weight": 13.0
-      },
-      "372": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_090_celestial"
-        },
-        "Weight": 13.0
-      },
-      "373": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_179_crazyeight"
-        },
-        "Weight": 13.0
-      },
-      "374": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_vitalpsych"
-        },
-        "Weight": 13.0
-      },
-      "375": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_169_voyagerremix"
-        },
-        "Weight": 13.0
-      },
-      "376": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_199_llamahero"
-        },
-        "Weight": 13.0
-      },
-      "377": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_highbeam"
+          "PrimaryAssetName": "glider_talonpane"
         },
         "Weight": 12.0
       },
-      "378": {
+      "357": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_079_redriding"
+          "PrimaryAssetName": "glider_id_146_masako"
         },
         "Weight": 12.0
       },
-      "379": {
+      "358": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_hydratrumpetcoach"
+          "PrimaryAssetName": "glider_id_256_futuresamuraimale"
         },
         "Weight": 12.0
       },
-      "380": {
+      "359": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_345_turtleneckmale"
+          "PrimaryAssetName": "umbrella_foggydive"
         },
         "Weight": 12.0
       },
-      "381": {
+      "360": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_080_prairiepusher"
+          "PrimaryAssetName": "glider_impactevent"
         },
         "Weight": 12.0
       },
-      "382": {
+      "361": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_chainmail"
+          "PrimaryAssetName": "glider_id_129_fireelf"
         },
         "Weight": 12.0
       },
-      "383": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_instantgravel"
-        },
-        "Weight": 12.0
-      },
-      "384": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_daybreak"
-        },
-        "Weight": 12.0
-      },
-      "385": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_352_thrivefemale"
-        },
-        "Weight": 12.0
-      },
-      "386": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_013_psblue"
-        },
-        "Weight": 12.0
-      },
-      "387": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_377_ensemblemaroonmale"
-        },
-        "Weight": 12.0
-      },
-      "388": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_tideking"
-        },
-        "Weight": 12.0
-      },
-      "389": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_graffititon"
-        },
-        "Weight": 12.0
-      },
-      "390": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_213_blackknightfemale"
-        },
-        "Weight": 12.0
-      },
-      "391": {
+      "362": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3541,70 +3280,205 @@
         },
         "Weight": 12.0
       },
-      "392": {
+      "363": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_307_monarchfemale"
+          "PrimaryAssetName": "glider_vitalpsych"
         },
         "Weight": 12.0
       },
-      "393": {
+      "364": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_322_drifthorrormale"
+          "PrimaryAssetName": "glider_id_168_streetracerdriftremix"
         },
-        "Weight": 11.0
+        "Weight": 12.0
       },
-      "394": {
+      "365": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_123_masterkey"
+          "PrimaryAssetName": "glider_id_387_staminavigormale"
         },
-        "Weight": 11.0
+        "Weight": 12.0
       },
-      "395": {
+      "366": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_282_dinohunterfemale"
+          "PrimaryAssetName": "glider_crisprover"
         },
-        "Weight": 11.0
+        "Weight": 12.0
       },
-      "396": {
+      "367": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_badbear"
+          "PrimaryAssetName": "glider_id_179_crazyeight"
         },
-        "Weight": 11.0
+        "Weight": 12.0
       },
-      "397": {
+      "368": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_383_triflemale"
+          "PrimaryAssetName": "glider_id_339_snowboardgoldmale"
         },
-        "Weight": 11.0
+        "Weight": 12.0
       },
-      "398": {
+      "369": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_safecrackersleek"
+          "PrimaryAssetName": "glider_id_004_disco"
+        },
+        "Weight": 12.0
+      },
+      "370": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_tideking"
+        },
+        "Weight": 12.0
+      },
+      "371": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_instantgravel"
+        },
+        "Weight": 12.0
+      },
+      "372": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_bravebuild"
+        },
+        "Weight": 12.0
+      },
+      "373": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_090_celestial"
         },
         "Weight": 11.0
       },
-      "399": {
+      "374": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_105_snowboard"
+        },
+        "Weight": 11.0
+      },
+      "375": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_raisinhunt_rag"
+        },
+        "Weight": 11.0
+      },
+      "376": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_244_choneglider"
+        },
+        "Weight": 11.0
+      },
+      "377": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_199_llamahero"
+        },
+        "Weight": 11.0
+      },
+      "378": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_002_medieval"
+        },
+        "Weight": 11.0
+      },
+      "379": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_345_turtleneckmale"
+        },
+        "Weight": 11.0
+      },
+      "380": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_hydratrumpetcoach"
+        },
+        "Weight": 11.0
+      },
+      "381": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_chainmail"
+        },
+        "Weight": 11.0
+      },
+      "382": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_079_redriding"
+        },
+        "Weight": 11.0
+      },
+      "383": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_stormaviator"
+        },
+        "Weight": 11.0
+      },
+      "384": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_graffititon"
+        },
+        "Weight": 11.0
+      },
+      "385": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3613,151 +3487,142 @@
         },
         "Weight": 11.0
       },
-      "400": {
+      "386": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_034_carbideblue"
+          "PrimaryAssetName": "glider_safecrackersleek"
         },
         "Weight": 11.0
       },
-      "401": {
+      "387": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_257_historian_vs0bj"
+          "PrimaryAssetName": "glider_id_169_voyagerremix"
         },
         "Weight": 11.0
       },
-      "402": {
+      "388": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_jailbirdsoar"
+          "PrimaryAssetName": "glider_id_352_thrivefemale"
         },
         "Weight": 11.0
       },
-      "403": {
+      "389": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_213_blackknightfemale"
+        },
+        "Weight": 11.0
+      },
+      "390": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
           "PrimaryAssetName": "glider_id_182_sheath"
         },
-        "Weight": 11.0
+        "Weight": 10.0
       },
-      "404": {
+      "391": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_144_strawberrypilot"
+          "PrimaryAssetName": "glider_id_080_prairiepusher"
         },
-        "Weight": 11.0
+        "Weight": 10.0
       },
-      "405": {
+      "392": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_050_streetracercobra"
+          "PrimaryAssetName": "umbrella_daybreak"
         },
-        "Weight": 11.0
+        "Weight": 10.0
       },
-      "406": {
+      "393": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_163_djremix"
+          "PrimaryAssetName": "glider_id_013_psblue"
         },
-        "Weight": 11.0
+        "Weight": 10.0
       },
-      "407": {
+      "394": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_highbeam"
+        },
+        "Weight": 10.0
+      },
+      "395": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_badbear"
+        },
+        "Weight": 10.0
+      },
+      "396": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_034_carbideblue"
+        },
+        "Weight": 10.0
+      },
+      "397": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_282_dinohunterfemale"
+        },
+        "Weight": 10.0
+      },
+      "398": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_jailbirdsoar"
+        },
+        "Weight": 10.0
+      },
+      "399": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_383_triflemale"
+        },
+        "Weight": 10.0
+      },
+      "400": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
           "PrimaryAssetName": "glider_lazylizz"
         },
-        "Weight": 11.0
-      },
-      "408": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_202_bananaagent"
-        },
         "Weight": 10.0
       },
-      "409": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_208_badeggmale"
-        },
-        "Weight": 10.0
-      },
-      "410": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_225_tacticalscubamale"
-        },
-        "Weight": 10.0
-      },
-      "411": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_279_chickenwarriormale"
-        },
-        "Weight": 10.0
-      },
-      "412": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_161_roseleader"
-        },
-        "Weight": 10.0
-      },
-      "413": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_133_bandageninja"
-        },
-        "Weight": 10.0
-      },
-      "414": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_219_oceanriderfemale"
-        },
-        "Weight": 10.0
-      },
-      "415": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_birchjive"
-        },
-        "Weight": 10.0
-      },
-      "416": {
+      "401": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3766,97 +3631,178 @@
         },
         "Weight": 10.0
       },
+      "402": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_noisecluelurch"
+        },
+        "Weight": 10.0
+      },
+      "403": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_lycheenickel"
+        },
+        "Weight": 10.0
+      },
+      "404": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_014_dragon"
+        },
+        "Weight": 10.0
+      },
+      "405": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_163_djremix"
+        },
+        "Weight": 10.0
+      },
+      "406": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_144_strawberrypilot"
+        },
+        "Weight": 10.0
+      },
+      "407": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_208_badeggmale"
+        },
+        "Weight": 10.0
+      },
+      "408": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_123_masterkey"
+        },
+        "Weight": 9.0
+      },
+      "409": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_279_chickenwarriormale"
+        },
+        "Weight": 9.0
+      },
+      "410": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_225_tacticalscubamale"
+        },
+        "Weight": 9.0
+      },
+      "411": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_219_oceanriderfemale"
+        },
+        "Weight": 9.0
+      },
+      "412": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_161_roseleader"
+        },
+        "Weight": 9.0
+      },
+      "413": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_132_pirate01octopus"
+        },
+        "Weight": 9.0
+      },
+      "414": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_050_streetracercobra"
+        },
+        "Weight": 9.0
+      },
+      "415": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_202_bananaagent"
+        },
+        "Weight": 9.0
+      },
+      "416": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_322_drifthorrormale"
+        },
+        "Weight": 9.0
+      },
       "417": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_028_googly"
+          "PrimaryAssetName": "glider_id_257_historian_vs0bj"
         },
-        "Weight": 10.0
+        "Weight": 9.0
       },
       "418": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_227_sharksuit"
+          "PrimaryAssetName": "umbrella_birchjive"
         },
-        "Weight": 10.0
+        "Weight": 9.0
       },
       "419": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_localzilla"
+          "PrimaryAssetName": "glider_carbideweld"
         },
-        "Weight": 10.0
+        "Weight": 9.0
       },
       "420": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_carbideweld"
-        },
-        "Weight": 10.0
-      },
-      "421": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_prismatic"
-        },
-        "Weight": 10.0
-      },
-      "422": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_009_candycoat"
-        },
-        "Weight": 10.0
-      },
-      "423": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_117_warpaint"
-        },
-        "Weight": 10.0
-      },
-      "424": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_067_psburnout"
-        },
-        "Weight": 10.0
-      },
-      "425": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_198_kaboom"
-        },
-        "Weight": 10.0
-      },
-      "426": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
           "PrimaryAssetName": "glider_id_288_bicyclemale"
         },
-        "Weight": 10.0
+        "Weight": 9.0
       },
-      "427": {
+      "421": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3865,25 +3811,7 @@
         },
         "Weight": 9.0
       },
-      "428": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_igniteegg"
-        },
-        "Weight": 9.0
-      },
-      "429": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_011_jollyroger"
-        },
-        "Weight": 9.0
-      },
-      "430": {
+      "422": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -3892,14 +3820,86 @@
         },
         "Weight": 9.0
       },
-      "431": {
+      "423": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_localzilla"
+        },
+        "Weight": 9.0
+      },
+      "424": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_028_googly"
+        },
+        "Weight": 8.0
+      },
+      "425": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
           "PrimaryAssetName": "glider_snowsoldierfashion"
         },
-        "Weight": 9.0
+        "Weight": 8.0
+      },
+      "426": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_198_kaboom"
+        },
+        "Weight": 8.0
+      },
+      "427": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_297_invadermale"
+        },
+        "Weight": 8.0
+      },
+      "428": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_026_shuttleb"
+        },
+        "Weight": 8.0
+      },
+      "429": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "umbrella_rankedfaction"
+        },
+        "Weight": 8.0
+      },
+      "430": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_220_professorpup"
+        },
+        "Weight": 8.0
+      },
+      "431": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_067_psburnout"
+        },
+        "Weight": 8.0
       },
       "432": {
         "PrimaryAssetId": {
@@ -3908,90 +3908,27 @@
           },
           "PrimaryAssetName": "glider_id_166_rustlordremix"
         },
-        "Weight": 9.0
+        "Weight": 8.0
       },
       "433": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_297_invadermale"
+          "PrimaryAssetName": "glider_id_117_warpaint"
         },
-        "Weight": 9.0
+        "Weight": 8.0
       },
       "434": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_026_shuttleb"
+          "PrimaryAssetName": "glider_prismatic"
         },
-        "Weight": 9.0
+        "Weight": 8.0
       },
       "435": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_010_storm"
-        },
-        "Weight": 9.0
-      },
-      "436": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "umbrella_rankedfaction"
-        },
-        "Weight": 9.0
-      },
-      "437": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_177_blackmondayfemale_ho3a9"
-        },
-        "Weight": 9.0
-      },
-      "438": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_220_professorpup"
-        },
-        "Weight": 9.0
-      },
-      "439": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_049_lifeguard"
-        },
-        "Weight": 8.0
-      },
-      "440": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_183_tacticalfisherman"
-        },
-        "Weight": 8.0
-      },
-      "441": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "AthenaGlider"
-          },
-          "PrimaryAssetName": "glider_id_223_spacesuit"
-        },
-        "Weight": 8.0
-      },
-      "442": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
@@ -4000,48 +3937,111 @@
         },
         "Weight": 8.0
       },
-      "443": {
+      "436": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_353_thrivespiritfemale"
+          "PrimaryAssetName": "glider_id_089_muertos"
         },
         "Weight": 8.0
       },
-      "444": {
+      "437": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_084_plague"
+        },
+        "Weight": 8.0
+      },
+      "438": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_177_blackmondayfemale_ho3a9"
+        },
+        "Weight": 8.0
+      },
+      "439": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
           "PrimaryAssetName": "umbrella_rankedpantheon"
         },
-        "Weight": 8.0
+        "Weight": 7.0
+      },
+      "440": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_049_lifeguard"
+        },
+        "Weight": 7.0
+      },
+      "441": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_223_spacesuit"
+        },
+        "Weight": 7.0
+      },
+      "442": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_igniteegg"
+        },
+        "Weight": 7.0
+      },
+      "443": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_009_candycoat"
+        },
+        "Weight": 7.0
+      },
+      "444": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "AthenaGlider"
+          },
+          "PrimaryAssetName": "glider_id_011_jollyroger"
+        },
+        "Weight": 7.0
       },
       "445": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_295_emperormale"
+          "PrimaryAssetName": "glider_id_266_neon"
         },
-        "Weight": 8.0
+        "Weight": 7.0
       },
       "446": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_309_tacticalwoodlandblue"
+          "PrimaryAssetName": "glider_id_183_tacticalfisherman"
         },
-        "Weight": 8.0
+        "Weight": 7.0
       },
       "447": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_inflatododo"
+          "PrimaryAssetName": "glider_id_040_jailbird"
         },
         "Weight": 7.0
       },
@@ -4050,7 +4050,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_018_twitch"
+          "PrimaryAssetName": "glider_inflatododo"
         },
         "Weight": 7.0
       },
@@ -4059,7 +4059,7 @@
           "PrimaryAssetType": {
             "Name": "AthenaGlider"
           },
-          "PrimaryAssetName": "glider_id_299_cavernarmoredmale"
+          "PrimaryAssetName": "glider_id_295_emperormale"
         },
         "Weight": 7.0
       }

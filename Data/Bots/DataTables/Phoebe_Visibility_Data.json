@@ -18,17 +18,25 @@
           "TagDictionary": [
             {
               "TagName": "Athena.Gameplay.Status.Cloaked"
+            },
+            {
+              "TagName": "Athena.AI.FullyInvisible"
             }
           ],
           "QueryTokenStream": [
             0,
             1,
+            5,
+            2,
             1,
             1,
-            0
+            0,
+            3,
+            1,
+            1
           ],
           "UserDescription": "Cloak",
-          "AutoDescription": " ANY( Athena.Gameplay.Status.Cloaked )"
+          "AutoDescription": " ALL(  ANY( Athena.Gameplay.Status.Cloaked ),  NONE( Athena.AI.FullyInvisible ) )"
         },
         "RangeSettings": [
           {
@@ -162,11 +170,16 @@
             },
             {
               "TagName": "Athena.Item.Snowman"
+            },
+            {
+              "TagName": "Athena.AI.FullyInvisible"
             }
           ],
           "QueryTokenStream": [
             0,
             1,
+            5,
+            2,
             4,
             2,
             1,
@@ -179,10 +192,13 @@
             1,
             3,
             1,
-            2
+            2,
+            3,
+            1,
+            3
           ],
           "UserDescription": "Hidden If Not Previously Visible Tags",
-          "AutoDescription": " ANY(  ANY( Athena.AI.Hidden ),  ALL(  ANY( Gameplay.Status.HidingInProp ),  NONE( Athena.Item.Snowman ) ) )"
+          "AutoDescription": " ALL(  ANY(  ANY( Athena.AI.Hidden ),  ALL(  ANY( Gameplay.Status.HidingInProp ),  NONE( Athena.Item.Snowman ) ) ),  NONE( Athena.AI.FullyInvisible ) )"
         },
         "RangeSettings": [
           {
@@ -325,19 +341,27 @@
             },
             {
               "TagName": "Athena.AI.CarryingVisibleActor"
+            },
+            {
+              "TagName": "Athena.AI.FullyInvisible"
             }
           ],
           "QueryTokenStream": [
             0,
             1,
+            5,
+            2,
             1,
             3,
             0,
             1,
-            2
+            2,
+            3,
+            1,
+            3
           ],
           "UserDescription": "Always Visible Tags",
-          "AutoDescription": " ANY( Athena.AI.VisibleInVehicle, Athena.AI.OwnsVisibleActor, Athena.AI.CarryingVisibleActor )"
+          "AutoDescription": " ALL(  ANY( Athena.AI.VisibleInVehicle, Athena.AI.OwnsVisibleActor, Athena.AI.CarryingVisibleActor ),  NONE( Athena.AI.FullyInvisible ) )"
         },
         "RangeSettings": [
           {
@@ -371,6 +395,41 @@
           {
             "bUsesRangeSettings": false,
             "VisibilitySettings": 34,
+            "ObserverRangeReferenceObject": "EAIVisibilityObserverRangeReferenceObject::Pawn",
+            "Range": 0.0,
+            "IdleTime": 0.0
+          }
+        ]
+      },
+      "FullyInvisible": {
+        "VisibilityTagQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [
+            {
+              "TagName": "Athena.AI.FullyInvisible"
+            }
+          ],
+          "QueryTokenStream": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "UserDescription": "Fully Invisible",
+          "AutoDescription": " ANY( Athena.AI.FullyInvisible )"
+        },
+        "RangeSettings": [
+          {
+            "bUsesRangeSettings": true,
+            "VisibilitySettings": 2,
+            "ObserverRangeReferenceObject": "EAIVisibilityObserverRangeReferenceObject::Pawn",
+            "Range": 125.0,
+            "IdleTime": 0.0
+          },
+          {
+            "bUsesRangeSettings": false,
+            "VisibilitySettings": 1,
             "ObserverRangeReferenceObject": "EAIVisibilityObserverRangeReferenceObject::Pawn",
             "Range": 0.0,
             "IdleTime": 0.0

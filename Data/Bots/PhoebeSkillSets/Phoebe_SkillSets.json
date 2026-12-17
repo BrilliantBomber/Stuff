@@ -11712,11 +11712,11 @@
         "Keys": [
           {
             "Time": 0.0,
-            "Value": 10.0
+            "Value": 6.0
           },
           {
             "Time": 3000.0,
-            "Value": 10.0
+            "Value": 6.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -11765,6 +11765,22 @@
           {
             "Time": 3000.0,
             "Value": 3.0
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Phoebe.Skill.Blackboard.ConsecutiveBlockedPathCountToConsiderPathStuck": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 0.0,
+            "Value": 2.0
+          },
+          {
+            "Time": 3000.0,
+            "Value": 2.0
           }
         ],
         "DefaultValue": 3.4028235E+38,

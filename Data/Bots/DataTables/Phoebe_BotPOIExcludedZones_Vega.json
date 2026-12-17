@@ -35,16 +35,16 @@
         "MapPath": "/Vega_Map/Maps/Vega_Terrain",
         "bEnabled": true
       },
-      "RestarterIslandHubVega": {
+      "CattleAsideBrew_09": {
         "Location": {
-          "X": -508920.0,
-          "Y": 296858.0,
-          "Z": 31870.0
+          "X": 559.0,
+          "Y": -18738.0,
+          "Z": 3065.0
         },
         "BoxHalfSize": {
-          "X": 18069.0,
-          "Y": 17633.0,
-          "Z": 36802.0
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {
@@ -57,16 +57,16 @@
         "MapPath": "/Vega_Map/Maps/Vega_Terrain",
         "bEnabled": true
       },
-      "RestarterIslandArena1Vega": {
+      "CattleAsideBrew_08": {
         "Location": {
-          "X": -417400.0,
-          "Y": 361352.0,
-          "Z": 20000.0
+          "X": -5610.0,
+          "Y": 12109.0,
+          "Z": 1441.0
         },
         "BoxHalfSize": {
-          "X": 17500.0,
-          "Y": 17500.0,
-          "Z": 45000.0
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {
@@ -79,16 +79,16 @@
         "MapPath": "/Vega_Map/Maps/Vega_Terrain",
         "bEnabled": true
       },
-      "RestarterIslandArena2Vega": {
+      "CattleAsideBrew_07": {
         "Location": {
-          "X": -274552.0,
-          "Y": 371080.0,
-          "Z": 20000.0
+          "X": -39383.0,
+          "Y": 55921.0,
+          "Z": 1712.0
         },
         "BoxHalfSize": {
-          "X": 17500.0,
-          "Y": 17500.0,
-          "Z": 45000.0
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {
@@ -101,16 +101,16 @@
         "MapPath": "/Vega_Map/Maps/Vega_Terrain",
         "bEnabled": true
       },
-      "RestarterIslandArena3Vega": {
+      "CattleAsideBrew_06": {
         "Location": {
-          "X": -268408.0,
-          "Y": 214408.0,
-          "Z": 20000.0
+          "X": -15716.0,
+          "Y": -69335.0,
+          "Z": 4564.0
         },
         "BoxHalfSize": {
-          "X": 17500.0,
-          "Y": 17500.0,
-          "Z": 45000.0
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {
@@ -123,16 +123,16 @@
         "MapPath": "/Vega_Map/Maps/Vega_Terrain",
         "bEnabled": true
       },
-      "RestarterIslandArena4Vega": {
+      "CattleAsideBrew_05": {
         "Location": {
-          "X": -425592.0,
-          "Y": 214408.0,
-          "Z": 20000.0
+          "X": 54736.0,
+          "Y": 45960.0,
+          "Z": 3045.0
         },
         "BoxHalfSize": {
-          "X": 17500.0,
-          "Y": 17500.0,
-          "Z": 45000.0
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {
@@ -155,6 +155,94 @@
           "X": 4000.0,
           "Y": 3000.0,
           "Z": 3000.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "CattleAsideBrew_01": {
+        "Location": {
+          "X": -115172.0,
+          "Y": 8180.0,
+          "Z": 2669.0
+        },
+        "BoxHalfSize": {
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "CattleAsideBrew_02": {
+        "Location": {
+          "X": -57379.0,
+          "Y": -52331.0,
+          "Z": 1885.0
+        },
+        "BoxHalfSize": {
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "CattleAsideBrew_03": {
+        "Location": {
+          "X": -9320.0,
+          "Y": -95468.0,
+          "Z": 7503.0
+        },
+        "BoxHalfSize": {
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
+        },
+        "UsagesToExclude": 7,
+        "PlaylistQuery": {
+          "TokenStreamVersion": 0,
+          "TagDictionary": [],
+          "QueryTokenStream": [],
+          "UserDescription": "",
+          "AutoDescription": ""
+        },
+        "MapPath": "/Vega_Map/Maps/Vega_Terrain",
+        "bEnabled": true
+      },
+      "CattleAsideBrew_04": {
+        "Location": {
+          "X": 67320.0,
+          "Y": -68232.0,
+          "Z": 3773.0
+        },
+        "BoxHalfSize": {
+          "X": 10500.0,
+          "Y": 10500.0,
+          "Z": 10500.0
         },
         "UsagesToExclude": 7,
         "PlaylistQuery": {

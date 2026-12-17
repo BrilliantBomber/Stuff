@@ -89,7 +89,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_shadedexpanse"
+          "PrimaryAssetName": "sparksaura_splash"
         },
         "Weight": 100.0
       },
@@ -98,7 +98,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_splash"
+          "PrimaryAssetName": "sparksaura_shadedexpanse"
         },
         "Weight": 100.0
       },
@@ -125,7 +125,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_ink"
+          "PrimaryAssetName": "sparksaura_fracturedbeacon"
         },
         "Weight": 100.0
       },
@@ -134,7 +134,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_fracturedbeacon"
+          "PrimaryAssetName": "sparksaura_ink"
         },
         "Weight": 100.0
       },
@@ -152,7 +152,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_graffiti"
+          "PrimaryAssetName": "sparksaura_shimmer"
         },
         "Weight": 100.0
       },
@@ -161,7 +161,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_shimmer"
+          "PrimaryAssetName": "sparksaura_graffiti"
         },
         "Weight": 100.0
       },
@@ -188,7 +188,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_magicstone"
+          "PrimaryAssetName": "sparksaura_stars"
         },
         "Weight": 100.0
       },
@@ -197,7 +197,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_stars"
+          "PrimaryAssetName": "sparksaura_magicstone"
         },
         "Weight": 100.0
       },
@@ -215,7 +215,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_diamondflare"
+          "PrimaryAssetName": "sparksaura_fantasysunburst"
         },
         "Weight": 100.0
       },
@@ -224,7 +224,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_fantasysunburst"
+          "PrimaryAssetName": "sparksaura_diamondflare"
         },
         "Weight": 100.0
       },
@@ -233,7 +233,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_highoctane"
+          "PrimaryAssetName": "sparksaura_lights"
         },
         "Weight": 100.0
       },
@@ -242,9 +242,9 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_lights"
+          "PrimaryAssetName": "sparksaura_highoctane"
         },
-        "Weight": 99.0
+        "Weight": 98.0
       },
       "26": {
         "PrimaryAssetId": {
@@ -253,7 +253,7 @@
           },
           "PrimaryAssetName": "sparksaura_heart"
         },
-        "Weight": 87.0
+        "Weight": 93.0
       },
       "27": {
         "PrimaryAssetId": {
@@ -262,7 +262,7 @@
           },
           "PrimaryAssetName": "sparksaura_centerstage"
         },
-        "Weight": 85.0
+        "Weight": 88.0
       },
       "28": {
         "PrimaryAssetId": {
@@ -271,7 +271,7 @@
           },
           "PrimaryAssetName": "sparksaura_fantasyplant"
         },
-        "Weight": 83.0
+        "Weight": 88.0
       },
       "29": {
         "PrimaryAssetId": {
@@ -280,7 +280,7 @@
           },
           "PrimaryAssetName": "sparksaura_kaleido"
         },
-        "Weight": 70.0
+        "Weight": 66.0
       },
       "30": {
         "PrimaryAssetId": {
@@ -289,18 +289,9 @@
           },
           "PrimaryAssetName": "sparksaura_pixel"
         },
-        "Weight": 67.0
+        "Weight": 64.0
       },
       "31": {
-        "PrimaryAssetId": {
-          "PrimaryAssetType": {
-            "Name": "SparksAura"
-          },
-          "PrimaryAssetName": "sparksaura_ember"
-        },
-        "Weight": 63.0
-      },
-      "32": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
@@ -309,12 +300,21 @@
         },
         "Weight": 60.0
       },
+      "32": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "SparksAura"
+          },
+          "PrimaryAssetName": "sparksaura_ember"
+        },
+        "Weight": 56.0
+      },
       "33": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_squares"
+          "PrimaryAssetName": "sparksaura_westernrush"
         },
         "Weight": 45.0
       },
@@ -323,7 +323,7 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_shard"
+          "PrimaryAssetName": "sparksaura_squares"
         },
         "Weight": 44.0
       },
@@ -341,27 +341,27 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_bubbles"
+          "PrimaryAssetName": "sparksaura_shard"
         },
-        "Weight": 36.0
+        "Weight": 39.0
       },
       "37": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_smoke"
+          "PrimaryAssetName": "sparksaura_bubbles"
         },
-        "Weight": 27.0
+        "Weight": 36.0
       },
       "38": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_boombox"
+          "PrimaryAssetName": "sparksaura_smoke"
         },
-        "Weight": 26.0
+        "Weight": 24.0
       },
       "39": {
         "PrimaryAssetId": {
@@ -370,16 +370,16 @@
           },
           "PrimaryAssetName": "sparksaura_fallleaves"
         },
-        "Weight": 23.0
+        "Weight": 22.0
       },
       "40": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_comic"
+          "PrimaryAssetName": "sparksaura_boombox"
         },
-        "Weight": 20.0
+        "Weight": 22.0
       },
       "41": {
         "PrimaryAssetId": {
@@ -395,18 +395,18 @@
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_cyber"
+          "PrimaryAssetName": "sparksaura_comic"
         },
-        "Weight": 16.0
+        "Weight": 18.0
       },
       "43": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
           },
-          "PrimaryAssetName": "sparksaura_electric"
+          "PrimaryAssetName": "sparksaura_cyber"
         },
-        "Weight": 15.0
+        "Weight": 17.0
       },
       "44": {
         "PrimaryAssetId": {
@@ -415,9 +415,18 @@
           },
           "PrimaryAssetName": "sparksaura_constellation"
         },
-        "Weight": 14.0
+        "Weight": 15.0
       },
       "45": {
+        "PrimaryAssetId": {
+          "PrimaryAssetType": {
+            "Name": "SparksAura"
+          },
+          "PrimaryAssetName": "sparksaura_electric"
+        },
+        "Weight": 13.0
+      },
+      "46": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
@@ -426,7 +435,7 @@
         },
         "Weight": 12.0
       },
-      "46": {
+      "47": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
@@ -435,7 +444,7 @@
         },
         "Weight": 4.0
       },
-      "47": {
+      "48": {
         "PrimaryAssetId": {
           "PrimaryAssetType": {
             "Name": "SparksAura"
