@@ -823,7 +823,7 @@
     "SpatialMetricsHistogramCommands": "Histogram",
     "SelectorFileEditorTree": "Seçici Dosya Editörü Ağacı",
     "SpatialMetricsViewerCommands": "Mekânsal Ölçüm Görüntüleyici",
-    "MemoryCalculationCommands": "UEFN Bellek Hesaplaması",
+    "MemoryCalculationCommands": "UEFN Harita Belleği",
     "ValkyrieEditor": "Valkyrie Editörü"
   },
   "ConversationGraph": {
@@ -1242,7 +1242,8 @@
   },
   "FNOnlineFrameworkSaveFramework": {
     "InvalidPropertyDeserialization": "Serileştirmeyi kaldırmak geçersiz özellik.",
-    "InvalidPropertySerialization": "Serileştirme için geçersiz özellik."
+    "InvalidPropertySerialization": "Serileştirme için geçersiz özellik.",
+    "UnreadableSerializedData": "Stored data could not be deserialized"
   },
   "FProfilerViewModel": {
     "ResetMetricSettingsCache": "Ölçüm Ayarları Önbelleğini Temizle",
@@ -1303,7 +1304,7 @@
     "ConsoleGroup_DisplayName": "Konsol",
     "DesktopGroup_DisplayName": "Masaüstü",
     "DesktopMobilePreviewGroup_DisplayName": "Masaüstü (Mobil Önizleme)",
-    "MapMemoryBudget": "Harita Belleği Bütçesi",
+    "MapMemory": "Harita Belleği",
     "MobileGroup_DisplayName": "Hareketlilik",
     "OtherGroup_DisplayName": "Diğer",
     "OtherPackageSize": "Diğer Bellek",
@@ -1315,7 +1316,7 @@
     "ServerGroup_DisplayName": "Sunucu",
     "ServerSession": "Sunucu",
     "PublishMemoryDescription": "Her örneklenen konumdaki statik bellek kullanımı.Yayınlanabilmesi için, en yüksek değerin eşiğin altına olması gerekir.",
-    "OtherPackageSize_Desc": "Harita bellek bütçesine dahil edilerek, diğer türler tarafından kapsanmayan öğeler tarafından kullanılan statik bellek."
+    "OtherPackageSize_Desc": "Diğer türler tarafından kapsanmayan öğeler tarafından kullanılan statik bellek, harita belleğine dahil edilir."
   },
   "FVkProjectIdVariantDialog": {
     "PromptForProjectIdVariant_DialogTitle": "Proje Kimliği Gir",
@@ -2028,6 +2029,64 @@
     "CreateNewOverlay": "Bir Oyun Özelliği Eklentisinden içerik ekliyorsun. {0} için yeni bir katman bölümü mü oluşturmak istiyorsun?\n\nCevabın 'Hayır' ise, aktör doğrudan bölüme yerleştirilecektir. Bölümü bu geçersiz referansla birlikte gönderme.",
     "PlaceIllegalReferenceAnyway": "Bu aktörü {0} konumuna yerleştiremezsin\n{1}\n\nYine de bu geçersiz aktörü yerleştirmek istiyor musun? Öyleyse, bölümü bu geçersiz referansla birlikte gönderme."
   },
+  "FortNavigationEdgesReport": {
+    "CancelledSuffix": " CANCELLED, partial results.",
+    "SummaryFilter": "\"{0}\"",
+    "SummaryFilterWithExclusion": "\"{0}\" (excluding \"{1}\")",
+    "CsvWritten": "CSV report: {0}",
+    "CancelReport": "Cancel",
+    "RunReportTooltip": "Check window meshes or wall meshes, with a name filter, to run the report",
+    "FortniteNavigationSection": "Fortnite Navigation",
+    "GoToLocation": "Go To",
+    "LimitToSelection": "Limit to the selected actors",
+    "GoToLocationTooltip": "Move the editor camera to one of the placed meshes ({0}). Its actor may need to be loaded to be visible.",
+    "MessageLogLabel": "Navigation Edges",
+    "NoSelectionBoundsTitle": "Navigation Edges Report",
+    "OptionsWindowTitle": "Navigation Edges Report",
+    "ReportMenuEntry": "Navigation Edges Report...",
+    "LimitToSelectionTooltip": "Only scan the actors intersecting the bounds of the selected actors. A level instance intersecting them is scanned entirely.",
+    "OpenFolder": "Open Folder",
+    "OpenMesh": "Open Mesh",
+    "OpenFolderTooltip": "Open the folder containing the report",
+    "OpenMeshTooltip": "Open the mesh in the Static Mesh Editor, where navigation edges can be generated",
+    "ConfirmRegenerateTitle": "Regenerate Navigation Edges",
+    "SummaryRegenerated": "Regenerated the navigation edges of {NumRegenerated} meshes, {NumRegeneratedSaved} saved (the others are still modified in the editor).",
+    "RegeneratingMeshes": "Regenerating navigation edges...",
+    "RunReport": "Run",
+    "ConfirmRegenerate": "Running the navigation edges generation fixes {0} of the reported meshes. Regenerate their navigation edges, then check them out and save them?\n{1}",
+    "SummaryScan": "Scanned {NumActors} actors and {NumLevelInstances} level instances ({NumLevelInstancesFailed} failed to load) in {Duration}s.{Cancelled}",
+    "ScanningLevelInstance": "Scanning level instance {0}...",
+    "ScanningLevels": "Scanning levels...",
+    "ScanningMap": "Scanning {0} actors for navigation edges...",
+    "ReportMenuEntryTooltip": "Scans the map (including unloaded actors and level instances) for static meshes with navigation edges (FortStaticMeshNavigationEdgesUserData) issues:\nwindow meshes missing navigation edges or window edges, wall meshes missing navigation edges that would get window edges, and out of date navigation edges.\nOpens a dialog to choose the checks. Results go to the Navigation Edges message log and a CSV file in Saved/Reports/NavigationEdges.",
+    "OptionsIntro": "Scans {0}: every actor and level instance is loaded in batches, then unloaded. This can take several minutes on large maps, and can be cancelled.\nNavigation edges are generated on temporary copies: the meshes are not modified, unless \"Regenerate And Save Fixable Meshes\" is checked.",
+    "SummaryGenerationNotValidated": "The generation of the window meshes wasn't validated.",
+    "NoSelectionBounds": "The selected actors have no bounds to limit the scan to. Select actors with components, or uncheck \"Limit to the selected actors\".",
+    "StatusEmpty": "an empty navigation edges list",
+    "StatusMissing": "no navigation edges user data",
+    "NotFixed": "running the generation doesn't fix the issue, check the mesh collision",
+    "FixMissing": "running the generation fixes the issue",
+    "FixRemovesWindowEdges": "running the generation would remove its window edges",
+    "FixOutOfDate": "the navigation edges are out of date, running the generation fixes the issue",
+    "WallDetails": "wall mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowNoWindowEdgesDetails": "window mesh generating no window edge ({0} edges), currently {1}",
+    "WindowNoExistingWindowEdgesNotGeneratedDetails": "window mesh whose {0} navigation edges contain no window edge",
+    "WindowNoExistingWindowEdgesDetails": "window mesh whose {0} navigation edges contain no window edge, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowMissingNotGeneratedDetails": "window mesh with {0}",
+    "WindowMissingDetails": "window mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "MessageLogPage": "{0} ({1})",
+    "StatusHasEdges": "{0} navigation edges ({1} window)",
+    "EntryDetails": "{0}, {1} placed ({2} components), e.g. {3}",
+    "DetailsRegeneratedSaved": "{0}; regenerated and saved",
+    "DetailsRegeneratedNotSaved": "{0}; regenerated but not saved, still modified in the editor",
+    "DetailsWithFix": "{0}; {1}",
+    "SummaryMap": "{Map}:",
+    "SummaryFixedByGeneration": "{NumFixedByGeneration} of the reported meshes are fixed by running the generation (checked on temporary copies of their navigation edges).",
+    "SummaryWall": "{NumWallMeshes} {WallFilter} meshes: {NumWallGenerated} missing navigation edges, {NumWallWithWindowEdges} of them generating window edges.",
+    "SummaryWindow": "{NumWindowMeshes} {WindowFilter} meshes: {WindowProblems}.",
+    "SummaryWindowMissing": "{NumWindowMissing} missing navigation edges ({NumWindowMissingUserData} without user data, {NumWindowEmpty} with an empty edges list)",
+    "SummaryWindowNoWindowEdges": "{NumWindowNoWindowEdges} with navigation edges but without window edges"
+  },
   "FortPlayerMannequinDetails": {
     "PreviousColor": "< Önceki",
     "NextColor": "Sonraki >"
@@ -2639,6 +2698,12 @@
   "HeroAssetFormCueReferences": {
     "Check": "İpucu Referanslarını Kontrol Et..."
   },
+  "IAXEstimateResolver": {
+    "ProvenanceLine": "Estimated from config and selector files; final delivery is decided by chunk assignment.",
+    "IadLine": "IAD eligible on {Platforms}.",
+    "IasLine": "IAS on {Platforms}: policy '{Policy}' in {Source}.",
+    "LoadFailedLine": "One or more selector files failed to load; see the Output Log."
+  },
   "IadPlatformOverrideUtils": {
     "ReadOnlyFailed": "{0} üzerindeki salt okunur işaret temizlenemedi.",
     "ProxyLoadFailed": "{0} platformu için, birleştirilmiş oyun yapılandırma hiyerarşisi yüklenemedi.",
@@ -3124,6 +3189,7 @@
     "FailConfig": "‘{0}’ ‘{1}’ bölümündeki UrlConfig çözümlenemedi"
   },
   "McpProfileGroup": {
+    "StaleProfile": "Mcp Profile is no longer in its profile group.",
     "RunCommand_Impl_NoProfile": "Komut işlenmeden önce mcp profili uzaklaştı.",
     "NoMcp": "Mcp olmaması nedeniyle talep başarısız oldu",
     "NoRemoteCalls": "Bu istemci, giden uzaktan çağrılara izin vermeyi devre dışı bıraktı.",
@@ -3142,7 +3208,7 @@
   "MemoryCalculationEntryViewModel": {
     "EntryLabelSeparator": " - ",
     "State_Blocked": "Engellendi",
-    "Blocker_EngineVersionMismatch": "Farklı bir motor sürümüyle oluşturuldu.Yenilemek için oturumu başlat.",
+    "Blocker_EngineVersionMismatch": "Farklı bir motor sürümüyle derlendi. Yenilemek için Bellek Hesaplamasını Başlat",
     "EntryToolTipCalculated": "{0} Hesaplandı",
     "State_Calculating": "Hesaplanıyor.",
     "EntryToolTipInProgress": "Hesaplama devam ediyor.",
@@ -3226,7 +3292,7 @@
   "MemoryCalculationSubsystem": {
     "Cancelling": "İptal Ediliyor",
     "MemoryCalculationTab_Tooltip": "Editör tarafından hesaplanmış bellek sonucunu ve en ağır paketlerini incele.",
-    "MemoryCalculationTab": "Bellek Hesaplaması",
+    "MemoryCalculationTab": "Harita Belleği",
     "WaitingForBudget": "Bellek sınırı bekleniyor."
   },
   "MemoryCalculationTableViewModel": {
@@ -3401,6 +3467,11 @@
     "SelectBundleTemplate": "Görev Paketi Şablonunu Seç",
     "UpdateButtonText": "Güncelle"
   },
+  "QuestComponentClassValidation": {
+    "ClassMissingInterface": "{0}: {1} '{2}' does not implement {3}.",
+    "ClassAbstract": "{0}: {1} '{2}' is abstract and cannot be instantiated.",
+    "ClassUnset": "{0}: {1} is not set; no object will be created at BeginPlay."
+  },
   "QuestCopier": {
     "ColumnHeader_State": "Kopyalanan Görev Adı",
     "CopyButtonText": "Görevleri Kopyala",
@@ -3416,8 +3487,15 @@
     "ViewGameplayTags": "Görünüm Oynanış Etiketleri"
   },
   "QuestDefinitionAsset": {
+    "NestedQuestHasRewards": "Nested quest definition '{0}' has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "RepeatedObjectiveReference": "Objective definition asset '{0}' is referenced {1} times within this quest; each reference reports that asset's template id, so an asset can be referenced only once per quest.",
+    "UnsetObjectiveReference": "Objective reference '{0}' has no objective definition asset set, so it builds no objective.",
+    "ReferencedQuestHasRewards": "Objective reference '{0}' nests quest asset '{1}', which has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "UnloadableObjectiveReference": "Objective reference '{0}' targets '{1}', which does not load, so it builds no objective.",
+    "SelfReferencingObjectiveDefinition": "Objective reference '{0}' targets the asset that owns it, so it builds no objective.",
     "EmptyTemplateId": "Bir veya daha fazla hedef/ödül/uzantı şablonu kimliği boş. Bunlar oluşturulana kadar süreklilik eşleşme anahtarları eksik olacak.",
     "InvalidStaticStorageLocation": "StaticStorageLocation \"{0}\" geçersiz; yalnızca küçük harf, rakam ve alt çizgiden oluşan 1-30 karakter olmalıdır.",
+    "EmptyStaticStorageLocation": "StaticStorageLocation is empty; the quest template export requires it and will fail for this quest until it is set.",
     "DuplicateTemplateId": "Şablon kimliği \"{0}\" bu görevde {1} kez kullanıldı. Kimlikler benzersiz olmalıdır.Kimlikler büyük/küçük harfe bakılmaksızın karşılaştırılır."
   },
   "QuestEditorBulkEditViewModel": {
@@ -3428,6 +3506,12 @@
   "QuestEditorHeader": {
     "CreateNewQuestAsset": "Yeni Görev Oluştur",
     "MakeNextInTheSeries": "Seride Sonraki Yap"
+  },
+  "QuestTemplateExportGameConfig": {
+    "UnknownExcludedPlugin": "Excluded plugin '{0}' is not known to the plugin manager.",
+    "InvalidGameName": "Game name '{0}' must be letters, digits, '_' and '-' only.",
+    "UnknownListedPlugin": "Listed plugin '{0}' is not known to the plugin manager.",
+    "ListedAndExcludedPlugin": "Plugin '{0}' is both listed and excluded."
   },
   "QuestViewTests": {
     "OptionalDisplayText": "Yerelleştirilmiş görev görüntüleme metni"
@@ -3563,14 +3647,16 @@
     "TooltipNormalizedValue": "NormVal: {0}",
     "WorldPartitionBannerDismiss_ToolTip": "Bu uyarıyı göstermeyi durdur.",
     "EnergySaverBannerDismiss_ToolTip": "Bu uyarıyı göstermeyi durdur. Göster alt menüsünden tekrar etkinleştirebilirsin.",
-    "PublishMemoryWarning": "Harita şu anda izin verilenin üzerinde bellek kullanıyor.\nEn fazla belleği hangi öğelerin kullandığını bulmak için bellek hesaplamasını aç.",
+    "PublishMemoryWarning": "Harita şu anda izin verilenden daha fazla bellek kullanıyor.\nEn fazla belleği hangi öğelerin kullandığını bulmak için harita belleğini aç.",
     "FrameTimeWarning": "Bu konum, eşiğin izin verdiğinden daha yüksek ortalamaya sahip.\nNerede sorun olduğunu araştırmak için bir zamanlama analizleri kaydı başlat.",
     "MemoryUsageWarning": "Bu konum, eşiğin izin verdiğinden daha fazla bellek ortalamasına sahip.\nEn fazla belleği hangi öğelerin kullandığını araştırmak için bellek anlık görüntüsünü aç.",
     "EnergySaverDisable_ToolTip": "Duraklatılan ölçümleri sürdürmek için istemcide Enerji Tasarrufu modunu kapat.\nBunu oyun içi Ayarlar menüsünden yeniden etkinleştirebilirsin.",
     "TooltipValue": "Değer: {0}",
     "WorldPartitionBanner": "Dünya akışı devre dışı. Harita belleği, tüm harita için tek bir örnek nokta olarak gösterilir.",
+    "TooltipClusterWorstLocation": "En kötü: {0}",
     "WarningPopupGenericMessage": "Oynanış testin, eşiğin bu konumda izin verdiğinden daha yüksek ortalamaya sahip.",
     "ZoomSpeed": "Yakınlaştırma Hızı: {0}x",
+    "TooltipClusterValue": "{0} örnek noktası, en fazla {1}",
     "ZoomLevel": "{0}x"
   },
   "SHistogramView": {
@@ -3844,7 +3930,7 @@
   },
   "SMemoryCalculationToolbarLabel": {
     "UnknownMapMemory": "???",
-    "MapMemoryToolTip": "İşlenmiş projenin en yüksek harita bellek kullanımını gösterir.\nBellek hesaplamasını açmak için tıkla.",
+    "MapMemoryToolTip": "İşlenmiş projenin en yüksek harita bellek kullanımını gösterir.\nHarita belleğini açmak için tıkla.",
     "MapMemoryLabel": "Harita Belleği:"
   },
   "SMetricsTreeView": {
@@ -3895,6 +3981,7 @@
     "EnableMonitoringButton": "Performans İzlemeyi Etkinleştir",
     "EmptyBodyConnectedDisabled": "Bir sonraki oturumun sırasında canlı ölçümleri görmek için etkinleştir. Mekânsal Profil Oluşturucu'da seçenekleri düzenle.",
     "PerformanceLabel": "Oyun Performansı",
+    "HideStatUnitToolTip": "Kare, oyun, çizim, GPU ve RHI sürelerini oyun içi görünüm penceresinde gizle.",
     "LaterButton": "Daha Sonra",
     "EmptyBodyConnectedEnabled": "Takibi başlatmak için bir oturum başlat.",
     "TooltipWaitingForSession": "Henüz bağlı oturum yok.",
@@ -3906,7 +3993,7 @@
     "TooltipSampling": "Performans ölçümleri örnekleniyor.\nAyrıntılar için tıkla.",
     "TooltipNoData": "Örnekliyor fakat bu koleksiyon için hiçbir ölçüm etkin değil.",
     "TooltipWaitingForData": "Örnekliyor, veri bekleniyor.\nAyrıntılar için tıkla.",
-    "TakeSnapshotButton": "Bellek Anlık Görüntüsü Al",
+    "ShowStatUnitToolTip": "Kare, oyun, çizim, GPU ve RHI sürelerini oyun içi görünüm penceresinde göster.",
     "TakeALookButton": "Göz At",
     "CaptureSourceDescription": "Bir oturum başlatılırken güncellenir.",
     "EmptyHeaderWaitingForGameMode": "Oyun modu bekleniyor",
@@ -4093,6 +4180,7 @@
     "SizeBreakdownListView.Column.Item": "Öğe",
     "Settings.SizeBreakdownView.ToolTip.RequestAllPlatforms": "Bilinen her platformdan işleme isteklerini başlatır (devam edenleri atlar).",
     "Toolbar.CookAllPlatforms.Tooltip": "Bilinen her platformdan işleme isteklerini başlatır (devam edenleri atlar).",
+    "StagedTimeLabel": "Son Hazırlanan:",
     "SummaryList.Column.LastUploaded": "Son Yüklenme",
     "UploadTimeLabel": "Son Yükleme:",
     "SummaryList.Column.DownloadSizeLimit": "Sınır",
@@ -4108,17 +4196,24 @@
     "SettingsText": "Ayarlar",
     "Settings.SizeBreakdownView.Label.ShowDependencies": "Bağımlılıkları Göster",
     "Settings.SizeBreakdownView.ToolTip.Summary": "Önbelleğe alınmış her platform için indirme boyutunu tek bir ekranda göster.",
+    "Settings.SizeSource.ToolTip.Uploaded": "Projenin en son yüklemesinin yükleme ve indirme boyutlarını göster.",
+    "Settings.SizeSource.ToolTip.Staged": "Bu editör oturumunda projenin en son hazırlandığı zamandan itibaren verilerin yükleme boyutunu göster. Bu, bir sonraki yüklemenin göndereceği boyuttur. Bunu çok büyük bir yüklemeyi incelemek için kullan. İndirme boyutları kullanılamaz.",
     "Settings.SizeBreakdownView.GroupingHeading": "Boyut Dökümü Gruplandırma",
     "Settings.SizeBreakdownView.UsageHeading": "Boyut Dökümü Kullanımı",
     "Settings.SizeBreakdownView.GeneralHeading": "Boyut Seçenekleri",
+    "Settings.SizeSource.Heading": "Boyut Kaynağı",
+    "StagedSizeTooltip": "Boyutlar, projenin bu editör oturumunda en son hazırlandığı zamandan itibaren geçerlidir ve bir sonraki yüklemede gönderilecek olan budur.\nEn son yüklemenin boyutlarını görmek için Ayarlar'da Yüklenen'i seç.",
+    "Settings.SizeSource.Label.Staged": "Aşamalandırıldı",
     "StatisticsHeading": "İstatistikler",
     "Settings.SizeBreakdownView.Label.Summary": "Özet",
     "Settings.SizeBreakdownView.SummaryHeading": "Özet",
     "SummaryList.Row.Tooltip": "Bu platformun ayrıntılı görünümüne geç.",
     "SizeBreakdownListView.Column.UploadSizeTooltip": "Bu veriler, projen yükleme limitini aştığında yükleme boyutunu azaltmana ve optimize etmene yardımcı olur.",
+    "StagedTimePlaceholder": "Bilinmiyor, aşama bekleniyor",
     "UnknownPlaceholder": "Bilinmiyor, yükleme bekleniyor",
     "SizeBreakdownListView.Column.UploadSize": "Yükleme Boyutu",
     "UploadSizeLabel": "Yükleme Boyutu:",
+    "Settings.SizeSource.Label.Uploaded": "Yüklendi",
     "Settings.SizeBreakdownView.Label.UseRawSize": "Ham Boyutu Kullan",
     "Settings.SizeBreakdownView.ToolTip.UseRawSize": "Platformlar arası varyansı hesaba katarak boyutlara dolgu uygulamak yerine ham boyutları kullanmamız gerekip gerekmediğini belirtir.",
     "SizeBreakdownListView.Column.DownloadSizeTooltip": "Bu verileri kullanarak projenin yükleme boyutunu optimize edebilir ve oyuncuların deneyimine daha hızlı erişmesini sağlayabilirsin.",
@@ -4156,8 +4251,8 @@
     "LastUpload_ValidateDisabledTooltip": "Doğrulanacak bir yükleme yapmak için bir oturumu başlat veya güncelle ya da bir çatallamaya gönder.",
     "LastUpload_None": "Yakın Zamanda Karşıya Yükleme Yok",
     "PrivateLinkCode_None": "Yakın Zamanda Karşıya Yükleme Yok",
-    "MemoryCheck_OpenMemoryCalculation": "Bellek Hesaplamasını Aç",
-    "MemoryCheck_OpenMemoryCalculationToolTip": "En fazla belleği hangi öğelerin kullandığını bulmak için bellek hesaplamasını aç.",
+    "MemoryCheck_OpenMemoryCalculation": "Harita Belleğini Aç",
+    "MemoryCheck_OpenMemoryCalculationToolTip": "En fazla belleği hangi öğelerin kullandığını bulmak için harita belleğini aç.",
     "MemoryCheck_OpenSpatialProfiler": "Mekânsal Profil Oluşturucu'yu Aç",
     "MemoryCheck_OpenSpatialProfilerToolTip": "Haritada belleğin nerede kullanıldığını görmek için Mekânsal Profil Oluşturucu'yu aç.",
     "ReportPassText": "Başarılı, Yayınlamaya Hazır",
@@ -4438,7 +4533,8 @@
     "ForkSearchOrIdHint": "Ada veya kimliğe göre ara.",
     "ForkGroupTeam": "Takım",
     "ForkSelectorNotLoggedInTooltip": "Oturum açmadın. Bir çatal seçmek için oturum aç.",
-    "EnteredForkAccessDenied": "Bu çatallama için erişimin yok."
+    "EnteredForkAccessDenied": "Bu çatallama için erişimin yok.",
+    "ForkSelectorDisabledTooltipFormat": "{0}\n\n{1}"
   },
   "SVkProjectDuplicationDialog": {
     "AnalyzingSourceProject": "Kaynak proje analiz ediliyor...",
@@ -4474,7 +4570,11 @@
   "SelectorFileDiagnosticCodes": {
     "DuplicateNameDisplay": "Çoğaltma Adı",
     "HostPlatformCaveatDisplay": "Ana Bilgisayar Platformu Uyarısı",
+    "InvalidRegexPathDisplay": "Invalid Regex Path",
+    "InvertedBulkDataDisplay": "Inverted Bulk Data",
     "InvertedMeshLodDisplay": "Tersine Çevrilmiş Örgü Ayrıntı Seviyesi",
+    "InvertedTextureDimensionsDisplay": "Inverted Texture Dimensions",
+    "InvertedTextureQualityDisplay": "Inverted Texture Quality",
     "MalformedBulkDataDisplay": "Hatalı Biçimlendirilmiş Toplu Veri",
     "MalformedTextureLodGroupDisplay": "Hatalı Biçimlendirilmiş Doku LOD Grubu",
     "MissingDocumentDisplay": "Eksik Doküman",
@@ -4488,7 +4588,8 @@
     "UnknownBulkDataPropertyDisplay": "Bilinmeyen Toplu Veri Özelliği",
     "UnknownKeyDisplay": "Bilinmeyen Anahtar",
     "UnopenableDocumentDisplay": "Açılamaz Doküman",
-    "UnresolvedClassPathDisplay": "Çözümlenmemiş Sınıf Yolu"
+    "UnresolvedClassPathDisplay": "Çözümlenmemiş Sınıf Yolu",
+    "UnsupportedVersionDisplay": "Unsupported Version"
   },
   "SelectorFileDiagnostics": {
     "UnknownBulkDataProperty": "Bir bulkData objesi yalnızca minIndex ve maxIndex kabul eder. Ekstra özellik yükleme sırasında atıldı; bu nedenle kaydetmek onu kaldırır.",
@@ -4497,13 +4598,18 @@
     "StrippedSyntaxFormat": "Oluşturulan metin {0} içeriyordu.Çalışma hattındaki her okuyucu bunu kabul eder ancak bu editör bunu koruyamaz. Kaydetme işlemi dosyayı bu olmadan yeniden yazar.",
     "UnresolvableClassPath": "\"{0}\" sınıf yolu bir sınıfa çözümlenmiyor.Bu sınıf varsa ama henüz bu çalışma alanında değilse senkronize et ve Doğrula'ya tekrar bas. Silindiyse giriş kaldırılmalıdır: Atayıcı bulamadığı bir sınıf için sessizce hiçbir şey yakalamaz; bu nedenle kapsamlı görünen bir ilke aslında kapsamlı değildir.",
     "UnopenableDocument": "Doküman hiçbir model üretmedi ve salt okunur açıldı: {0}",
+    "InvertedBulkData": "Filter {0} has bulkData minIndex {1} greater than maxIndex {2}, which selects nothing and is refused outright.",
     "InvertedMeshLod": "{0} filtresinin meshLod minLod değeri ({1}) maxLod değerinden ({2}) büyük; bu da hiçbir şey seçmez ve doğrudan reddedilir.",
-    "NoOpFilter": "{0} filtresi hiçbir yük seçmediğinden yok sayılır.classes ve recursive bir seçim değil, geçerli sınıf sınırlayıcısıdır: Filtre ayrıca bulkData, bulkOptional, textureDimensions, nanite, meshLod, textureLodGroup veya assetData'dan birine de ihtiyaç duyar.",
+    "InvertedTextureDimensions": "Filter {0} has textureDimensions minWidth {1} greater than maxWidth {2}, which selects nothing and is refused outright.",
+    "InvertedTextureQuality": "Filter {0} has textureQuality minQuality {1} greater than maxQuality {2}, which selects nothing and is refused outright.",
+    "NoOpFilter": "Filter {0} selects no payload, so it is ignored. classes and recursive are a viable-class gate, not a selection - the filter needs bulkData, bulkOptional, textureDimensions, textureQuality, nanite, meshLod, textureLodGroup, or assetData as well.",
+    "InvalidRegexPath": "Path pattern \"{0}\" does not compile here, and the assigner will likely refuse the document at stage.",
     "DuplicateName": "\"{0}\" ilke adı bu dosyada zaten {1} ilkesi tarafından kullanılıyor ve adlar bir dosya içinde benzersiz olmalıdır.",
     "MissingDocument": "Kayıtlı yol okunabilir bir dosyaya çözümlenmiyor: {0}",
     "UnknownKeyNamed": "Şema bu düzeyde \"{0}\" anahtarını bildirmez ve atayıcı eşlenmemiş bir üyeyi doğrudan reddeder.Yükleme sırasında atıldı; bu nedenle kaydetmek onu kaldırır.",
     "UnknownKey": "Şema bu düzeyde böyle bir anahtar bildirmez ve atayıcı eşlenmemiş bir üyeyi doğrudan reddeder. Yükleme sırasında atıldı; bu nedenle kaydetmek onu kaldırır.",
     "UnexpectedValueType": "Değer, şemanın burada kabul ettiği türde değil. Yükleme sırasında, atayıcının reddedeceği bir şekilde zorla dönüştürüldü. Kaydetmeden önce alanın şu anda ne okuduğunu kontrol et.",
+    "UnsupportedVersion": "Version {0} is missing or unsupported, and the assigner accepts only version {1}. Saving writes version {1}.",
     "StrippedComment": "bir yorum",
     "StrippedBoth": "bir yorum ve sondaki virgül",
     "StrippedTrailingComma": "sondaki virgül",
@@ -4535,6 +4641,9 @@
     "CreateOutsideProject": "{0} proje dizininin dışında olduğundan kaydedilemedi.",
     "CreateReopenFailed": "{0} yazıldı ancak açılmadı: {1}"
   },
+  "SelectorFileGfpEditingTest": {
+    "RenamePolicy": "Rename GFP Policy"
+  },
   "SelectorFileMessageLog": {
     "NavigateActionName": "İlkeye git",
     "SelectorFileLog": "Seçici Dosyalar",
@@ -4544,6 +4653,10 @@
   },
   "SelectorFileNotImplemented": {
     "Title": "Uygulanmadı"
+  },
+  "SelectorFilePolicy": {
+    "MultipleSelectorFileActions": "GameFeatureData '{0}' has {1} Selector File actions; only one is allowed.",
+    "InvalidSelector": "Selector File action '{0}': {1}"
   },
   "SelectorFileStatusBar": {
     "CountSeparator": " | ",
@@ -4683,6 +4796,7 @@
     "FilterIndexLabel": "Filtre {0}",
     "MeshLodCaption": "Sınırlar dahil LOD dizinleri; ayrıca StaticMesh olduğunu varsayar. Toplu veri gibi değil, yukarıdaki doku bandı gibi okunur: Bandı tanımlamak başlı başına seçimdir ve iki sınır da boşken her LOD yüküyle eşleşir.",
     "TextureDimensionsCaption": "Sınırlar dahil piksel genişlikleri; ayrıca Texture olduğunu varsayar. Bandı tanımlamak başlı başına seçimdir: İki sınır da boşken her mip ile eşleşir. Hiçbir mip seçmemek için tüm satırı temizle.",
+    "TextureQualityCaption": "Inclusive quality levels, matched against each mip's Quality tag. Authoring it at all IS the selection: with both bounds empty it matches every mip.",
     "PayloadSlotsCaption": "Sınırlar dahil, konuma dayalı: Bunlar pikselleri değil, yük yuvalarını sayar. Boş bir sınır sınırsız demektir; iki sınırı da olmayan bir aralık ise tıpkı Hiçbiri gibi hiçbir şey seçmez.",
     "CriterionOneLodGroup": "LOD grubu {0}",
     "CriterionNanite": "Nanite yükleri",
@@ -4707,6 +4821,7 @@
     "PayloadSlotUnbounded": "herhangi biri",
     "CriterionAssetData": "öğe verileri",
     "LodAny": "herhangi bir seviyede",
+    "QualityAny": "at any level",
     "CriterionBulkRange": "toplu yuvalar {0}",
     "WidthBandUnboundedNote": "her mip ile eşleşir",
     "MaxWidthLabel": "maksimum",
@@ -4720,6 +4835,7 @@
     "WidthAny": "herhangi bir genişlikte",
     "CriterionBulkOptional": "isteğe bağlı toplu yükler",
     "UnitPixels": "piksel",
+    "CriterionQuality": "texture quality {0}",
     "CriterionWidth": "dokular {0}",
     "SlotsAny": "sınırsız",
     "ToolTipLinePair": "{0}\n\n{1}",
@@ -4817,15 +4933,15 @@
     "SceneGraphEntityCount": "Scene Graph Varlık Sayısı",
     "ShadersLoadedCount": "Yüklenen Gölgelendirici Sayısı",
     "StaticMeshPackageSize": "Statik Örgü Belleği",
-    "NanitePackageSize_Desc": "Nanite tarafından yeri değiştirilmiş örgüler tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "NiagaraPackageSize_Desc": "Niagara efektleri tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "AnimationPackageSize_Desc": "Animasyonlar tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "AudioPackageSize_Desc": "Ses öğeleri tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "BlueprintPackageSize_Desc": "Blueprint'ler tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "LevelPackageSize_Desc": "Harita bellek bütçesine dahil edilerek bölümler tarafından kullanılan statik bellek.",
-    "MaterialPackageSize_Desc": "Materyaller tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "StaticMeshPackageSize_Desc": "Statik örgüler tarafından kullanılan statik bellek, harita bellek bütçesine dahil edilir.",
-    "TexturePackageSize_Desc": "Harita bellek bütçesine dahil edilerek dokular tarafından kullanılan statik bellek.",
+    "NanitePackageSize_Desc": "Nanite tarafından yeri değiştirilmiş örgüler tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "NiagaraPackageSize_Desc": "Niagara efektleri tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "AnimationPackageSize_Desc": "Animasyonlar tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "AudioPackageSize_Desc": "Ses öğeleri tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "BlueprintPackageSize_Desc": "Blueprint'ler tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "LevelPackageSize_Desc": "Bölümler tarafından kullanılan ve harita belleğine dahil edilen statik bellek.",
+    "MaterialPackageSize_Desc": "Materyaller tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "StaticMeshPackageSize_Desc": "Statik örgüler tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
+    "TexturePackageSize_Desc": "Dokular tarafından kullanılan statik bellek, harita belleğine dahil edilir.",
     "TexturePackageSize": "Doku Belleği",
     "TextureStreamingMemoryUsage": "Doku Akışı Bellek Kullanımı",
     "ActorCount_Desc": "Akış olaylarını hesaba katarak dünyadaki aktörleri takip eder.\nO anda dünyada yüklü olan ve dinamik doğma ve akışa göre değişen (World Partition etkinse) aktörleri sayar.\nYüksek aktör sayısı oyun güncelleme süresini, işleme süresini, bellek kullanımını ve ağ bant genişliğini etkileyebilir.",
@@ -4856,6 +4972,7 @@
   },
   "SpatialMetricsConnectorServer": {
     "MetricClassInvalidText": "Ölçüm sınıfı geçerli değil.",
+    "NoValidGameViewportText": "Geçerli oyun görünüm penceresi yok.",
     "NoValidSubsystemText": "Geçerli mekânsal ölçüm alt sistemi yok.",
     "NoValidWorldText": "Geçerli dünya yok.",
     "SamplerEnabledText": "Örnekleyici etkin.",
@@ -4961,7 +5078,7 @@
   "UE::SpatialMetrics::MetricActionUtils": {
     "AlreadySnapshottingAction": "Zaten İzleniyor",
     "AlreadyTracingAction": "Zaten İzleniyor",
-    "OpenMemoryCalculationAction": "Bellek Hesaplamasını Aç",
+    "OpenMemoryCalculationAction": "Harita Belleğini Aç",
     "StartCaptureAction": "Kaydı Başlat",
     "TakeSnapshotAction": "Anlık Görüntü Al"
   },
@@ -5778,11 +5895,6 @@
     "AssetMigrationDocumentation_ToolTip": "Unreal Engine’den öğeler taşımak için dokümantasyonu aç.",
     "UnsupportedAssetSectionLabel": "Desteklenmeyen Öğeler"
   },
-  "ValkyrieAssetLiveCompile": {
-    "MessageLogLabel": "Öğe Canlı Derlemesi",
-    "PushNiagaraTooltip": "Bu sistemi derle ve bağlı canlı düzenleme istemcilerine gönder. Simülasyonlar yeniden başlatılır.",
-    "PushAsset": "Oturuma Gönder"
-  },
   "ValkyrieAssetReferencerTreeView": {
     "EntityReferencerTooltip": "Bu öğeye doğrudan referans veren bir Scene Graph varlığı.\n\n{0}",
     "OtherWorldTooltip": "Aktörleri bu öğeye referans veren, editörde açık olandan başka bir bölüm.Bunu aç ve bireysel yerleştirmeleri görmek ve bunlara müdahale etmek için yeniden tara.",
@@ -5905,7 +6017,6 @@
     "ProjectVersePath": "Proje Verse Yolu"
   },
   "ValkyrieBeacon": {
-    "MemoryTestResultsPage": "Bellek Hesaplaması - {StartTime}",
     "PushChangesFallbackPromptTitle": "Tüm değişiklikler uygulansın mı?",
     "PushChangesFallbackPrompt": "Yalnızca Verse değişikliklerini uygulama denemesi başarısız oldu. Bunun yerine tüm değişiklikleri uygulamayı denemek ister misin?\nBu muhtemelen daha uzun sürebilir fakat güvenilirdir.\nHayır seçeneği, oturumu başlatma denemesini durdurur.",
     "EServerShutdownReason_IdleNoClients": "Hiçbir oyun istemcisi bağlanmadığından sunucu kapatıldı.",
@@ -5996,7 +6107,6 @@
     "ExportLocalizationAlreadyRunning": "Yerelleştirmeyi dışa aktarma işlemi zaten devam ediyor.",
     "UploadProjectsParallelNoSession": "Geçerli oturum çözümlenemedi",
     "VerseVersion.DocHyperlink": "Verse sürümleri hakkında daha fazla bilgiyi burada bulabilirsin.",
-    "MemoryTestResults": "Bellek Test Sonuçları",
     "VerseVersion.Title": "Yeni Verse Sürümü Mevcut",
     "VerseVersion.RemindMeLater.Tooltip": "Bu proje bir sonraki açılışında en son kararlı Verse sürümünde değilse tekrar bildir.",
     "AssetDelete_VerseCode": "Bir veya daha fazla öğe Verse kodu tarafından kullanılıyor!",
@@ -6135,6 +6245,7 @@
     "MemoryRatioUnitsMb": "{0}/{1}"
   },
   "ValkyrieEditorMenus": {
+    "AdditionalVersePathCountTooltip": "{0} tane daha",
     "FixValidationIssues.ActorOptions.Tooltip": "Bu aktörlerdeki belirli doğrulama sorunlarını otomatik olarak çözmeye çalış.",
     "FixValidationIssues.Tooltip": "Bu öğelerdeki belirli doğrulama sorunlarını otomatik olarak çözmeye çalış.",
     "RunProjectAutoLocalization.Label": "Otomatik Yerelleştirme Oluştur",
@@ -6148,7 +6259,7 @@
     "Coming Soon": "Çok Yakında!",
     "ContentResolution": "İçerik Çözünürlüğü...",
     "ContinueToLoad": "Yüklemeye devam et",
-    "CopyAssetVersePathTooltip": "Seçili öğelerin Verse yollarını panoya kopyalar.",
+    "CopyAssetVersePathTooltip": "Seçili öğelerin Verse yollarını panoya kopyalar:",
     "CopyFolderVersePathTooltip": "Seçili klasörlerin Verse yollarını panoya kopyalar.",
     "CopyContentVersePathLabel": "İçerik Verse Yolunu Kopyala",
     "CopyVersePath": "Verse Yolunu kopyala",
@@ -6170,6 +6281,7 @@
     "AssetModerationSectionLabel": "Denetleme",
     "ModerationMenuEntryText": "Denetleme",
     "ValkyrieOpenProject": "Yeni Proje/Mevcut Proje Aç...",
+    "VersePathTooltipLimitedTooltip": "Seçilen {1} eşyadan yalnızca ilk {0} burada sayılır. Hepsi kopyalanacak.",
     "OpenReferenceContentSourceProjectLabel": "Kaynak İçeriği Aç",
     "ShowProjectSettings_ToolTip": "{0} için proje ayarlarını aç.",
     "ValkyrieProjectSettings_ToolTip": "Mevcut proje ayarlarını aç.",
@@ -6338,12 +6450,11 @@
   "ValkyrieFortniteAddBrandedContent": {
     "ConfirmAdd_Title": "Markalı İçerik Ekle",
     "ExternalContentBrandsDisagree_Title": "Markalı İçerik Ekle",
+    "ExternalContentHasNoBrand_Title": "Markalı İçerik Ekle",
     "IncompatibleChange_Title": "Markalı İçerik Ekle",
     "MainProjectHasUnreadableExternalContent_Title": "Markalı İçerik Ekle",
     "RequiredBrandUnavailable_Title": "Markalı İçerik Ekle",
-    "SourceDependencyHasBrand_Title": "Markalı İçerik Ekle",
-    "SourceDependencyHasUnreadableExternalContent_Title": "Markalı İçerik Ekle",
-    "SourceDependencyReferencesExternalContentWithBrand_Title": "Markalı İçerik Ekle",
+    "UsesSourceProjects_Title": "Markalı İçerik Ekle",
     "AddBrandedContentTitle": "Proje İçin Markalı İçerik Ekle",
     "AddToProject": "Projeye Ekle",
     "BrandRulesLabel": "Marka Kuralları",
@@ -6353,6 +6464,7 @@
     "IncompatibleChange_Cancel": "İptal Et",
     "ConfirmAdd_Confirm": "Onayla",
     "MatchExternalBrand": "Bu projenin referans aldığı içerik zaten {0} kullanıyor, bu yüzden bu proje de bunu kullanmak zorunda.",
+    "ExternalContentHasNoBrand_Message": "Bu projenin referans aldığı içerikte marka yok ve markalı bir proje yalnızca aynı markaya sahip içerikleri kullanabilir.\n\nBu içeriğe yapılan referansları kaldır ve ardından tekrar dene.",
     "IncompatibleChange_Continue": "Devam",
     "DeveloperRulesLabel": "Geliştirici Kuralları",
     "RevenueShareChanged_Dismiss": "Kapat",
@@ -6361,26 +6473,22 @@
     "RevenueShareChanged_LearnMore": "Daha Fazla Bilgi",
     "LinkText": "Bağlantı",
     "ExternalContentBrandsDisagree_Ok": "Tamam",
+    "ExternalContentHasNoBrand_Ok": "Tamam",
     "IncompatibleChange_Ok": "Tamam",
     "MainProjectHasUnreadableExternalContent_Ok": "Tamam",
     "RequiredBrandUnavailable_Ok": "Tamam",
-    "SourceDependencyHasBrand_Ok": "Tamam",
-    "SourceDependencyHasUnreadableExternalContent_Ok": "Tamam",
-    "SourceDependencyReferencesExternalContentWithBrand_Ok": "Tamam",
+    "UsesSourceProjects_Ok": "Tamam",
     "CreationAccessPrompt_CreateRestricted": "{0} içerikleriyle oluşturulan projelerin belirli içerik yönergeleri ve potansiyel etkileşim ödemesi için farklı kuralları vardır.\n\nBu içeriğe erişmek için Ada Üreticisi Programı'na kaydolmalı ve bu markayı kullanmak için gereken hüküm ve koşulları kabul etmelisin.",
     "SearchBrandsHint": "Markaları ara...",
     "NoBrandSelected": "Neler içerdiğini görmek için bir marka seç.",
-    "SourceDependencyHasUnreadableExternalContent_Message": "Bu projeler tarafından referans alınan içerik, bir markaya göre kontrol edilemedi:\n{0}\n\nŞimdi bir marka eklemek, zaten kullanılmakta olan bir marka ile çakışma oluşturabilir.Referans verilen içerik tamamen yüklenene kadar projeyi yeniden aç ve ardından tekrar dene.",
     "ExternalContentBrandsDisagree_Message": "Bu projenin referans aldığı içerik birden fazla marka kullanıyor:\n{0}\n\nBir proje yalnızca bir marka kullanabilir, tümüyle birlikte kullanılabilen bir marka yoktur.Bu referanslardan birini kaldır ve ardından tekrar dene.",
     "RequiredBrandUnavailable_Message": "Bu projenin referans verdiği içerik {0} markasını kullanıyor, bu nedenle bu proje de bunu kullanmak zorunda.Bu marka burada bir projeye eklenemez.\n\nBu içeriğe yapılan referansı kaldır ve ardından tekrar dene.",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Several": "Bu projeler kendi markalı içeriklerine referans veriyor, bu yüzden her birinin de bir markaya ihtiyacı var:\n{0}\n\nBir seferde birden fazla projeye marka eklemek henüz desteklenmiyor.Her birini ayrı ayrı aç ve marka ekle, ardından bu projeyi yeniden aç.",
     "MainProjectHasUnreadableExternalContent_Message": "Referans alınan bu içerikler, bir markaya göre kontrol edilemedi:\n{0}\n\nŞimdi bir marka eklemek, zaten kullanılmakta olan bir marka ile çakışma oluşturabilir.Referans verilen içerik tamamen yüklenene kadar projeyi yeniden aç ve ardından tekrar dene.",
-    "SourceDependencyHasBrand_Message": "Bu proje, {0} markasını kullanan projeleri destekliyor:\n{1}\n\nMarka kullanan bağımlılık projesi varken marka eklemeye şu anda destek verilmiyor.Önce bu bağımlılığı çöz ve ardından tekrar dene.",
     "IncompatibleChange_Unknown": "Bu projenin genel bir API'si var ve yayınlanıp yayınlanmadığı kontrol edilemedi.Yayınlanmışsa bir marka eklendiğinde ona referans veren projeler bozulabilir.\n\nDevam etmek istiyor musun?",
     "IncompatibleChange_Published": "Bu proje herkese açık bir API ile yayınlanmıştır, bu nedenle diğer projeler zaten ona referans verebilir.Bir marka eklemek bunları bozacaktır.",
     "RevenueShareChanged_Body": "Bu proje artık markalı öğeler içeriyor.Gelir paylaşımı ayarlandı.",
-    "RevenueShareChanged_Title": "Gelir Payın Değişiyor",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Single": "{0} kendi markalı içeriğine referans veriyor, bu nedenle bir markaya da ihtiyacı var.Bir seferde birden fazla projeye marka eklemek henüz desteklenmiyor.\n\n{0} öğesini kendi başına aç ve marka ekle, ardından bu projeyi yeniden aç."
+    "UsesSourceProjects_Message": "Bu proje şu projeleri kullanır:\n{0}\n\nMarkalı bir proje yalnızca aynı markaya sahip projeleri kullanabilir ve aynı anda birden fazla projeye marka ekleme henüz desteklenmez. Her birini kendi başına aç ve markayı oraya ekle, ardından bu projeyi aynı markaya getirmek için yeniden aç.",
+    "RevenueShareChanged_Title": "Gelir Payın Değişiyor"
   },
   "ValkyrieFortniteAliasGenerator": {
     "UEFNFolder.AI": "Yapay Zekâ",
@@ -6408,8 +6516,12 @@
     "UEFNFolder.Vehicle": "Araç",
     "GenerateWeaponAliases.DisplayNameWithRarityFmt": "{0} L{1}"
   },
+  "ValkyrieFortniteBrandRules": {
+    "NoBrand": "Fortnite (Markasız)"
+  },
   "ValkyrieFortniteCharacterTemplateDetailCustomization": {
-    "DropdownLockedDuringPIE": "Oyun oturumu sürerken açılır menü kilitlidir; değeri değiştirmek için oturumu durdur."
+    "Description": "Players spawn as the Fort Player Character, which has a Scene Graph entity you can customize with components and values. Your own fort_player_character entity prefabs also appear in this list.",
+    "DropdownLockedDuringPIE": "The character template used by players in this experience.\nThis setting is locked while a game session is running. End the session to change it."
   },
   "ValkyrieFortniteEditor": {
     "ValkyrieNoBuildIdOverride": "-BuildIdOverride=<Your Unique Number> yerel istemci ve sunucuyu başlatmak ve bağlamak için komut satırında veya bir konsol değişkeni (CVar) olarak ayarlanmış olması gereklidir!",
@@ -6454,6 +6566,7 @@
     "PrepareProjectSourceDataForUpload.BuildNavigation": "Navigasyon derleniyor...",
     "UploadProject.ValidationSession_CheckVerseAssetChanges": "Verse öğeleri kontrol ediliyor...",
     "UploadProjects.ValidationSession_Reconnect": "Düzenleme oturumuna bağlantı denetleniyor...",
+    "PrepareProjectSourceDataForUpload.UpdateOutdatedLandscapes": "Manzaralar kontrol ediliyor...",
     "UploadProjects.ValidationSession_AwaitUpdateCheck": "Hizmetler denetleniyor..",
     "UploadProjects.ValidationSession_AwaitLaunchSession": "Düzenleme oturumuna bağlanılıyor...",
     "UploadProjects.ConnectionLost": "Düzenleme oturumuyla bağlantı kesildi.",
@@ -6476,6 +6589,7 @@
     "PrepareProjectSourceDataForUpload.MapOutsideMainProjectNoDefaultMap": "{0} haritası, çalıştırılacak varsayılan haritası olmayan ana projede değil.",
     "PrepareProjectSourceDataForUpload.MapOutsideMainProject": "{0} haritası ana projede değil.Bunun yerine {1} çalıştırılıyor.",
     "UploadProjectError.StopGameNotConnected": "Düzenleme oturumuna bağlı değil.",
+    "OutdatedLandscapeWarningDialog.Title": "Eskimiş Manzara",
     "PrepareProjectSourceDataForUpload.CleanupLevel": "Bölüm hazırlanıyor...",
     "UploadProject.UploadToEditSessionForks": "{0} çatallamasına gönderiliyor...",
     "UploadProject.ValidationSession_VerseHotReload": "Verse kodu yeniden yükleniyor...",
@@ -6486,12 +6600,14 @@
     "UploadProject.ValidationSession_StoreSnapshot": "Proje anlık görüntüsü depolanıyor...",
     "UploadProjects.PushChangesRequired": "Yeni Verse kodu, tüm öğelerin mevcut olduğundan emin olmak için içeriğin işlenmesini gerektirir.",
     "UploadProjects.StopGameTimeout": "Oyunu durdurmaya çalışırken zaman aşımına uğradı.",
+    "OutdatedLandscapeWarningDialog.Button": "Güncelle",
     "UploadProjectsStart": "Projeler yükleniyor",
     "PrepareProjectSourceDataForUpload.FixMissingGameFeatureData": "Oyun özelliği verileri doğrulanıyor...",
     "PrepareUploadProject.Error.ValidationFailed": "Doğrulama başarısız oldu",
     "UploadProject.Error.NoEditSession": "Verse çalışırken yeniden yükleme işlemi başarısız oldu.",
     "UploadProject.Error.VerseHotReloadFailed": "Verse çalışırken yeniden yükleme işlemi başarısız oldu.",
     "UploadProjectError.LoggedOut": "Çıkış yaptın",
+    "OutdatedLandscapeWarningDialog.Message": "Manzara öğelerin güncel değil. Bu projeyi güncelleyebilmen için önce bunları güncellemen ve kaydetmen gerekir.",
     "UploadProject.Error.FailUploadToEditSessionForkWithReason": "{0}\n{1}"
   },
   "ValkyrieFortniteEditorInsightsMenu": {
@@ -6518,6 +6634,7 @@
   "ValkyrieFortniteEditorToolbarMenus": {
     "ValkyrieMemorySamplingInProgress_ToolTip": "Bellek hesaplaması zaten devam ediyor.",
     "FullRecookButtonToolTip": "Tam yeniden işleme yavaş bir işlem ve projen baştan yeniden derlenecek.",
+    "PushToForkUploadInProgressTooltip": "Proje yükleme işlemi devam ediyor. Bir çatallamaya gönderebilmek için yüklemenin tamamlanmasını bekle.",
     "StopActionToolTipRefreshRequired": "Bir yenileme gerekiyor, oyunu sonlandırabilmek için değişikliklerini göndermelisin.",
     "StartActionToolTipRefreshRequired": "Yenileme gerekiyor, oyuna başlayabilmek için değişikliklerini göndermelisin.",
     "ValkyrieAccountSection.Label": "Hesap",
@@ -6544,7 +6661,6 @@
     "GameFeatureSetSettingsToolTip": "Marka ayarları",
     "BrandedContent": "Markalı İçerik",
     "MemorySamplingDialog.ConfirmButton": "Belleği Hesapla",
-    "ValkyrieStatusBoxMemorySamplerInProgress": "Bellek Hesaplanıyor...",
     "PlayerListCameraBookmarksSectionHeader": "Kamera Yer İşaretleri",
     "ValkyrieRelaunchSEWServerLabelBadCmdLine": "{0} bir komut satırı sağlamak üzere bir kez çalışmadığından yeniden başlatılamıyor.",
     "ValkyrieRelaunchSEWServerLabelBadRunning": "{0} zaten çalıştığı için yeniden başlatılamıyor.",
@@ -6618,7 +6734,7 @@
     "ValkyrieLaunchClientAndServerOnPlay_Tooltip": "Test düğmesine ilk kez tıklandığında Fortnite istemcisini ve sunucusunu başlat!",
     "ValkyrieAutoLaunchClient_ToolTip": "Test düğmesine ilk kez tıklandığında Fortnite istemcisini başlat!",
     "ValkyrieLaunchServers_Tooltip": "Fortnite sunucularını başlat.",
-    "ValkyrieMemorySampler": "Bellek Hesaplamasını Başlat",
+    "ValkyrieLaunchMemoryCalculation": "Bellek Hesaplamasını Başlat",
     "ValkyrieLaunchServers": "Sunucuları Başlat",
     "LaunchSessionButtonLabel": "Oturumu Başlat",
     "UploadingStatusBox": "Oturumu Başlat",
@@ -6634,21 +6750,18 @@
     "LogoutAccount": "{0} Oturumunu Kapat",
     "ManageTeam_ToolTip": "Takımı yönet.",
     "ManageTeam": "Takımı Yönet...",
+    "ValkyrieMemorySampler": "Harita Belleği",
     "MemorySamplingDialog.Title": "Bellek Hesaplaması",
-    "PushChangesButtonToolTip_MemorySamplerInProgress": "Bellek Hesaplaması devam ediyor.",
-    "StartActionToolTipMemorySamplerInProgress": "Bellek Hesaplaması devam ediyor.",
-    "MemoryCalculationUploadFailed": "Bellek hesaplaması başarısız oldu: Proje yüklenemedi.",
-    "MemoryCalculationUploadCanceled": "Bellek hesaplaması iptal edildi.",
     "MobilePreview_MenuEntry": "Mobil Önizleme (Bu PC)",
     "ValkyriePlaySubMenuMonitorPerformance": "Performansı İzle",
     "ValkyrieNavmeshPreview": "Navmesh Önizlemesi",
     "PlayStatusWidget_NoAccountEditorSubsystem": "AccountEditorSubsystem bulunamadı",
     "PlayerListNoConnectedUsers": "Bağlı kullanıcı yok.",
-    "UploadToForkSelectForkTooltip": "No fork is active. Select a fork to be able to push to it.",
+    "PushToForkSelectForkTooltip": "Hiçbir çatallama aktif değil. İçine gönderebilmek için bir çatallama seç.",
     "NoPlayersConnected.Label": "Bağlı oyuncu yok.",
     "NoPlayersConnected.Tooltip": "Işınlanacak bağlı oyuncu yok.",
-    "UploadToForkNoProjectNoForkTooltip": "No project is open. Open a project and select a fork to be able to push it.",
-    "UploadToForkNoProjectTooltip": "No project is open. Open a project to be able to push it to the active fork.",
+    "PushToForkNoProjectNoForkTooltip": "Hiçbir proje açık değil. Bir proje aç ve gönderebilmek için bir çatallama seç.",
+    "PushToForkNoProjectTooltip": "Hiçbir proje açık değil. Aktif çatallamaya gönderebilmek için bir proje aç.",
     "ResetProjectBindingsConfirmation.No": "Hayır, olduğu gibi bırak",
     "PlayStatusWidget_NotConnected": "Bağlı Değil",
     "PlayerListNotConnected": "Oturuma bağlı değil",
@@ -6659,6 +6772,7 @@
     "OpenEditListOnLaunch": "Başlangıçta Düzenleme Listesini Aç",
     "EpicDeveloperAssistant_ToolTip": "{0} kullanmak için Epic Geliştirici Asistanı'nı aç",
     "OpenGameViewButton": "Oyun Görünümünü Aç",
+    "ValkyrieMemorySampler_ToolTip": "En fazla belleği hangi öğelerin kullandığını bulmak için harita belleğini aç.",
     "ValkyrieNeedBrowseCSProject_ToolTip": "Bu eylemin kilidini açmak için bir proje aç.",
     "ValkyrieNeedBrowseEpicenterProject_ToolTip": "Bu eylemin kilidini açmak için bir proje aç.",
     "LaunchSessionButtonToolTip": "Oyunu oynamak için bir oturum başlat.",
@@ -6673,7 +6787,6 @@
     "ValkyrieTryPurgeUserScratchStorage_Failed": "Çeşitli hatalar nedeniyle işlem yapılamadı. Ayrıntılar için çıktı günlüğüne bak.",
     "ValkyriePlaySubMenuRegularOperationsSection": "İşlemler",
     "ValkyrieProjectSubMenuOptimizationSection": "Optimizasyon",
-    "OutdatedLandscapeWarningDialog.Title": "Eskimiş Manzara",
     "ValkyriePlaySubMenuPerformanceSection": "Performans",
     "ValkyriePersistSEWSandboxLabel": "Sandbox'ı Kalıcı Hale Getir",
     "ValkyriePlaySubMenuPlatformOptionsSection": "Platform",
@@ -6766,8 +6879,13 @@
     "TeleportLabel": "Işınlanma",
     "PlayerListConnectedPlayersSubMenuTeleportPlayer": "Oyuncuyu şuraya ışınla:",
     "Teleport.Tooltip": "Bağlı bir oyuncuyu tıklanan konuma ışınlar.",
+    "ActiveForkLockedByProjectOperation": "Bir proje işlemi (oluşturma, açma, kapatma) devam ederken aktif çatallama değiştirilemez.",
+    "ActiveForkLockedByUpload": "Proje yüklemesi devam ederken aktif çatallama değiştirilemez. Bir çatallama seçmek için yüklemenin tamamlanmasını bekle.",
+    "ActiveForkLockedBySession": "Bir oturum çalışırken aktif çatallama değiştirilemez. Bir çatallama seçmek için oturumu sonlandır.",
     "PushChangesButtonToolTip_VerseAssetsNeedCook": "Yeni Verse kodu, tüm öğelerin mevcut olduğundan emin olmak için içeriğin işlenmesini gerektirir.",
+    "PushToForkSessionBusyTooltip": "Oturum içeriği yüklüyor. Bir çatallamaya gönderebilmek için bitmesini bekle.",
     "ExitSession.Confirm": "Geçerli oturumda başka {0} {0}|plural(one=oyuncu,other=oyuncular) {0}|plural(one=var,other=var). Çıkmak istediğine emin misin?",
+    "PushToForkForkNotAllowedTooltip": "Bu hesap, \"{0}\" aktif çatallamasına gönderim yapamaz. Gönderebilmek için başka bir çatallama seç.",
     "BookmarkNotSet": "Bu yer işareti yuvası boş veya 3D kamera yer işareti değil.",
     "ValkyriePurgeUserScratchStorage_ConfirmationMessage": "Bu işlem, buluttaki tüm projelerin için kaynak dosya önbelleğini temizler.Bir oturum başlattığında veya projelerinden herhangi birinde değişiklik gönderdiğinde, önbellek yeniden doldurulurken projenin yüklenmesi daha uzun sürer.",
     "ChangeBrand_ToolTip_Unbranded": "Bu projede değiştirilecek marka yok. İçerik Tarayıcısı'nın Markalı İçerik bölümü altındaki Ekle menüsünden bir marka ekle.",
@@ -6780,7 +6898,6 @@
     "Play.Error.Title": "Oynatılamıyor",
     "Refresh.Error.Title": "Yenilenemiyor",
     "ValkyrieFortniteEditor": "Fortnite İçin Unreal Editor",
-    "OutdatedLandscapeWarningDialog.Button": "Güncelle",
     "ConfirmProviderChangeDialogTitle": "Revi̇zyon Kontrolü Sağlayıcısını Güncelle",
     "ConfirmProviderChangeDialog_UpdateSettingsText": "Ayarları Güncelle",
     "CreateBuild.UploadButton": "Yükle",
@@ -6801,13 +6918,14 @@
     "UtilityMenu_ToolTip": "İlerlemeyi hızlandırmak için işlevsellik eylemleri ve widget'lar.",
     "ValkyrieValidateProject_MenuEntry": "Projeyi Doğrula",
     "ValkyrieValidateProject_MenuEntry_ToolTip": "Açılan projeleri doğrula.",
+    "RefreshVerse.Unavailable": "Verse değişiklikleri şu anda kendi başlarına gönderilemez; bunun yerine Değişiklikleri Gönder seçeneğini kullan.",
     "PushVerseChangesButtonToolTip": "Yaptığınız Verse kod değişiklikleri İçerik Hizmeti güncellenmeden doğrudan sunucuya gönderilecek",
     "VkCompatibilityChangelistLabel": "VkCompatibilityChangelist",
     "CreateBuild.ToolTip.Error.BuildInProgress": "Başka bir yüklemeye başlamadan önce geçerli yüklemenin tamamlanmasını bekle...",
     "ValkyrieMemorySamplingBuildInProgress_ToolTip": "Başka bir yüklemeye başlamadan önce geçerli yüklemenin tamamlanmasını bekle...",
     "ConfirmProviderChangeDialogMessage": "Uyarı: Varsayılan revizyon kontrolü sağlayıcısını değiştirmek veya devre dışı bırakmak, projenin global ayarlarını ve tüm ortak çalışanları etkiler. Sağlayıcı ayarlarını güncellemek istediğinden emin misin?",
     "ResetProjectBindingsConfirmation.Yes": "Evet, projeyi değiştir",
-    "UploadToForkNotLoggedInTooltip": "You are not logged in. Log in to be able to push to a fork.",
+    "PushToForkNotLoggedInTooltip": "Oturum açmadın. Bir çatallamaya gönderebilmek için oturum aç.",
     "PushChangesButtonTooltip_LiveEditRefresh": "Oturumu güncellemek için Değişiklikleri Gönder işlemini gerektiren {0} {0}|plural(one=değişiklik,other=değişiklik) yaptın. Bu değişiklikleri görüntülemek için düzenleme listesine göz at.",
     "ValkyrieTryPurgeUserScratchStorage_Offline": "Bu işlemi gerçekleştirmek için oturum açmış olmalısın.",
     "CannotShareTooltip": "Projeyi bir takımla paylaşmak için oturum açmış olmalısın.",
@@ -6815,7 +6933,6 @@
     "ValkyrieMemorySamplingNeedLogin_ToolTip": "Bellek hesaplaması başlatmak için oturum açman gerekir.",
     "ValkyrieNeedProjectPlayAction_ToolTip": "Oynayabilmek için bir proje oluşturman veya yüklemen gerekir.",
     "ValkyrieNeedLogin_ToolTip": "Oynayabilmek için oturum açman gerekir.",
-    "OutdatedLandscapeWarningDialog.Message": "Manzara öğelerin eski. Bu adayı İçerik Üreticisi Portalı'nda yayımlayabilmen için güncelleyip kaydetmen gerekiyor.",
     "ValkyrieBrowseEpicenterProjectNeedsVersePath_ToolTip": "Projenin henüz Verse yolu yok, bu yüzden Epicenter onu bulamıyor.",
     "PushChangesButtonVerseTooltip": "Son Verse derlemen başarılı oldu ve göndermek için hazır.",
     "ValkyrieFortniteEditorMenuCommon_FailedToCreateSessionError": "{0}\n\nArka ucun: {1}\nSürümün: {2}\nBölge: {3}",
@@ -6841,8 +6958,6 @@
   "ValkyrieFortniteProjectBrandResolver": {
     "BrandSeparator": ", ",
     "NameSeparator": ", ",
-    "UnbrandedAncestorsExplanation": "Marka referansları olmayan bir proje, doğrudan veya diğer projeler aracılığıyla markalı projeler oluşturur.Eşleşen bir markaya ihtiyacı var.",
-    "RoleBrandedUnderBlank": "Bir üst öğenin markaya ihtiyacı var",
     "BrandUnreadable": "Marka Bilinmiyor",
     "ExternalBrandUnknown": "Marka bilinmiyor",
     "DataLossWarning": "Bir markayı değiştirmek veya kaldırmak bazı öğelerin yüklenmesini durdurabilir.Bu öğeler eksikken kaydetmek projenin onlara yönelik referanslarını kalıcı olarak kaldırabilir.",
@@ -6862,9 +6977,6 @@
     "Apply": "Projeyi Düzelt",
     "OpenWithoutFixesBack": "Geri Git",
     "RiskOnNode": "Diğer projeleri bozabilir",
-    "RoleBlankAboveBranded": "Bir markaya ihtiyaç var",
-    "BrandNone": "Marka Yok",
-    "TargetBrandNone": "Marka Yok",
     "NoProjectVersePath": "Hiçbir Verse yolu atanmadı",
     "RepairNoContentRemoved": "Hiçbir içerik kaldırılmadı",
     "RepairPossibleContentLoss": "Olası içerik kaybı",
@@ -6880,7 +6992,7 @@
     "GraphFitTooltip": "Tüm grafiği göster.Grafiğe çift tıklayabilirsin.",
     "SourceBadge": "Kaynak",
     "SourceTypeTooltip": "Kaynak proje: Tanımlayıcısı onarım için kullanılabilir.",
-    "DisagreementExplanation": "Bu hiyerarşi farklı markalar içeriyor.Hiyerarşideki tüm markalı projeler aynı markayı kullanmalıdır.",
+    "DisagreementExplanation": "Bu hiyerarşi farklı markalar içerir. Hiyerarşideki her proje aynı markayı kullanmalıdır ve Fortnite (Markasız) kendi başına bir marka olarak kabul edilir.",
     "CompatibilityPublished": "Bu, herkese açık bir API arkasında canlıya alınan {Projects}{Count}|plural(one=,other=) öğesine bağlı herhangi bir şey için geriye dönük olarak uyumsuz bir değişiklik olabilir.",
     "NoDataLoss": "Bu seçenek, projelerin zaten kullandığı öğelere erişimi kaldırmadan marka erişimi ekler.",
     "ResolverHeadline": "Bu projede marka çakışmaları var",
@@ -6895,7 +7007,6 @@
     "GraphFitZoom": "{0} Öğesini Yakınlaştır",
     "ConflictToolTip": "{0}\n\n{1}",
     "RepairToolTip": "{0}\n\n{1}",
-    "UnbrandedAncestorsBody": "{0} markasız {0}|plural(one=proje,other=projel) markalı projelere referans veriyor.",
     "BrandTransition": "{0} → {1}",
     "CompatibilityUnconfirmed": "{Projects} genel API {Count}|plural(one=bildirir,other=bildirir) ve bunun {Count}|plural(one=canlı,other=canlı) olup olmadığı doğrulanamaz. Bu nedenle bu, geriye dönük olarak uyumsuz bir değişiklik olabilir."
   },
@@ -6922,7 +7033,7 @@
   "ValkyrieFortniteReferenceBrandCheck": {
     "ProjectName": "\"{0}\"",
     "ProjectWithBrand": "\"{0}\" ({1})",
-    "ExternalBrandMismatch": "\"{0}\" projesi {1} kullanıyor fakat referans verdiği içerik {2} kullanıyor.Markalı içeriğe referans veren bir proje yine aynı markayı kullanmalıdır.",
+    "ExternalBrandMismatch": "\"{0}\", {1} kullanır ancak referans verdiği içerik {2} kullanır. Bir proje, referans aldığı içerikle aynı markayı kullanmalıdır ve Fortnite (Markasız) kendi başına bir marka olarak kabul edilir.",
     "BrandSeparator": ", ",
     "NameSeparator": ", ",
     "ChangeBrand": "Markayı Değiştir...",
@@ -6937,10 +7048,8 @@
     "ReopenProject": "Projeyi Yeniden Aç",
     "ReviewSourceRepairs": "Kullanılabilir onarımları incelemek için projeyi yeniden aç.",
     "UnreadableHierarchy": "Proje hiyerarşisi okunamadı.",
-    "SourceBrandsDisagree": "Bu projeler farklı markalar kullanıyor: {0}.Markalı her proje aynı markayı kullanmalıdır.",
-    "ReferenceMessage": "\"{0}\" projesini \"{1}\" projesine ekledin.Proje hiyerarşisinde şu marka sorunu var:\n\n{2}\n\n{3}\n\nYeni eklenen referansın kaldırılması zaten mevcut olan çakışmaları düzeltmeyecektir.Bu referansın tutulması bazı öğelerin yüklenmesini engelleyebilir.Kaldırılması ise bunun içeriğini kullanmakta olan öğelerin eksik kalmasına neden olabilir.Öğeler eksikken kaydetmek projenin onlara yönelik referanslarını kalıcı olarak kaldırabilir.",
-    "NoBrand": "marka yok",
-    "SourceUnbrandedAncestors": "{0} {1}|plural(one=marka içermiyor,other=marka içermiyor) fakat markalı projelere {1}|plural(one=referans veriyor,other=referans veriyor): {2}.Markasız bir proje, markalı bir projeye referans veremez."
+    "SourceBrandsDisagree": "Bu projeler farklı markalar kullanıyor: {0}. Her proje aynı markayı kullanmalıdır ve Fortnite (Markasız) kendi başına bir marka olarak kabul edilir.",
+    "ReferenceMessage": "\"{0}\" projesini \"{1}\" projesine ekledin.Proje hiyerarşisinde şu marka sorunu var:\n\n{2}\n\n{3}\n\nYeni eklenen referansın kaldırılması zaten mevcut olan çakışmaları düzeltmeyecektir.Bu referansın tutulması bazı öğelerin yüklenmesini engelleyebilir.Kaldırılması ise bunun içeriğini kullanmakta olan öğelerin eksik kalmasına neden olabilir.Öğeler eksikken kaydetmek projenin onlara yönelik referanslarını kalıcı olarak kaldırabilir."
   },
   "ValkyrieFortniteSwitchBrand": {
     "NoBrandToSwitchAdd": "Markalı İçerik Ekle",
@@ -6955,7 +7064,7 @@
     "IncompatibleChangeTitle": "Markayı Değiştir",
     "InvalidHierarchy_Title": "Markayı Değiştir",
     "NoTargetBrand": "Uyumluluğu kontrol etmek için bir hedef marka seç.",
-    "RequiredByExternalContent": "Bu projenin referans aldığı içerik {0} kullanıyor, bu yüzden bu proje de bunu kullanmak zorunda.Farklı bir marka seçmek için, bir marka kullanan referans verilmiş tüm projelerin kaynağını al. Böylece bu proje ile birlikte değiştirilebilir.",
+    "RequiredByExternalContent": "Bu projenin referans aldığı içerik {0} kullanıyor, bu nedenle bu projenin de bunu kullanması gerekir. Farklı bir marka seçmek için referans verilen her projenin kaynağını al, böylece bu projeyle birlikte değiştirilebilirler.",
     "IncompatibleChangeContinue": "Devam",
     "BrandReloadFailed": "Marka değiştirilemedi",
     "CompatibilityUnavailable": "Bu marka için uyumluluk kontrol edilemedi.Tekrar denemek için Yenile seçeneğini kullan.",
@@ -7379,15 +7488,24 @@
   "ValkyrieProjectDependencies": {
     "AddReferencedContent": "Referanslı İçerik Ekle",
     "AddReferencedContentToolTip": "Projeye Referanslı İçerik Ekle.",
+    "AdvancedSection": "Gelişmiş",
+    "ForceDependencyCancelButton": "İptal Et",
     "CloseReferenceContentSourceProjectLabel": "Kaynak İçeriği Kapat",
     "CloseReferenceContentSourceProjectToolTip": "Kaynak projeyi kapat ve onu aktif çatallamadan veya Canlı'dan indirilen işlenmiş içeriğiyle değiştir.",
     "CopyVersePathLabel": "Verse Yolunu Kopyala",
     "CopyVersePathToolTip": "İçerik Verse yolunu panoya kopyala.",
+    "ForceDependencyConfirmMessage": "Bağımlılıklar normalde, içeriğe referans veren öğelerden ve Verse kodundan algılanır.\n\nBir bağımlılığı zorlamak, hiçbir şey ona referans vermese bile \"{ProjectTitle}\" öğesinin \"{ContentTitle}\" öğesine bağımlı olmasını sağlar. Bu bir istisna durumudur.\n\nBağımlılık zorlansın mı?",
     "OpenDocsUrlLabel": "Dokümantasyon",
     "EditSection": "Düzenle",
+    "ForceDependencyConfirmButton": "Bağımlılığı Zorla",
+    "ForceDependencyConfirmTitle": "Bağımlılığı Zorla",
+    "ForceDependencyLabel": "Bağımlılığı Zorla",
+    "ForcedDependencyBadge": "Zorunlu bağımlılık",
+    "ForceDependencyToolTip": "Bu projeyi, hiçbir öğe veya Verse kodu referans vermese bile bu içeriğe bağımlı hale getir.\nBağımlılıklar normalde referanslardan algılanır. Yalnızca referans verilmeden çalışma zamanında mevcut olması gereken içerik için birini zorla.",
     "OpenReferenceContentSourceProjectLabel": "Kaynak İçeriği Aç",
     "OpenDocsUrlToolTip": "Referans verilen içeriğin çevrimiçi dokümantasyonunu ({0}) aç.",
     "ProjectSection": "Proje",
+    "ForcedDependencyBadgeToolTip": "Hiçbir şey referans vermese bile proje bu içeriğe bağlıdır (menüdeki Zorunlu Bağımlılık kısmına bak).",
     "RemoveReferencedContentLabel": "Referanslı İçeriği Kaldır",
     "RemoveReferencedContentToolTip": "Referans verilen içeriği projeden kaldır.",
     "OpenReferenceContentSourceProjectToolTip": "İndirilen işlenmiş içeriği kaynak içeriğiyle değiştir."
@@ -7481,6 +7599,7 @@
     "VkProjectVersionUpgrade": "\"{0}\" projesinin sürümü {1}, ancak motorun sürümü {2}.\n\nBu projeyi açabilirsin, ancak kaydedersen projenin sürümü güncellenecek.\nBu da projeyi önceki motor sürümlerinde açmanı engelleyecek.\n\nDevam etmek istiyor musun?",
     "NullProjectDuringPluginLoad": "Eklenti yüklenirken bir proje geçersiz hale geldi.",
     "ChangeActiveFork.ProjectOperationInProgress": "Bir proje açılıyor, kapatılıyor veya oluşturuluyor. Bittiğinde tekrar dene.",
+    "ChangeActiveFork.NoPromptEditSession": "Bir oturum çalışıyor. Çatallamayı değiştirmeden önce sonlandır.",
     "OpenProject.SetActiveFork": "Çatallama etkinleştiriliyor...",
     "MultiProjectSameRevisionControl": "Açılan tüm projeler aynı revizyon kontrolü ayarlarına sahip olmalıdır.",
     "Provision.OptProjectIdConflict": "Çağıran tarafından sağlanan proje kimliği {0}, zaten içerik hizmetinde kullanılıyor.",
@@ -7565,11 +7684,13 @@
     "CreateProject.ProvisionContentService": "Proje, içerik hizmetinde saklanıyor...",
     "OpenProject.ScanningAssets": "Proje öğeleri taranıyor...",
     "ShowMessageLogHyperlink": "Çıktı Günlüğü'nü Göster",
+    "ChangeActiveFork.NoPromptUnsavedAssets": "Bazı öğelerde kaydedilmemiş değişiklikler var. Çatallamayı değiştirmeden önce bunları kaydet veya at.",
     "ChangeActiveFork.ReloadPrompt": "Referans verilen bazı içerikler indirildi ve bir çataldan diğerine farklılık gösterebilir.\n\nÇatalın değiştirilmesi, \"{0}\" ve referans verdiği içeriği yeniden yükler.",
     "SubmitProjectTask": "Proje \"{0}\" gönderiliyor...",
     "CreateProject.SyncWithContentService": "İçerik hizmetiyle senkronize ediliyor...",
     "OpenProject.SyncWithContentService": "İçerik hizmetiyle senkronize ediliyor...",
     "CreatePlugin.TemplatePluginDoesntExist": "Şablon eklentisi \"{0}\" mevcut değil.",
+    "ChangeActiveFork.ReloadSkipped": "Proje, çatallama değişikliği için yeniden yüklenmedi: Başka bir proje işlemi başlatıldı veya proje önce kapatıldı.",
     "Deprecated_VModules": "Bu proje aşağıdaki kullanım dışı vmodül dosyasını kullanır{0}:{1}",
     "MissingTemplateProject": "Proje {0} olarak dallanamıyor. Bir dallanma gerçekleştirmek için Şablon Projesi gerekli",
     "ExternalContentUnknownError": "Bilinmeyen Hata",
@@ -7637,10 +7758,11 @@
     "Error.CookVariantMismatch": "{0} modülü, {1} sürümünün seçildiği {2} yapıtı olarak geri döndü.",
     "Error.NoCookArtifactsForPlatform": "Bu platform için işlenmiş içerik yok.",
     "ProjectSizeTabLabel": "Proje Boyutu",
-    "EngineVersionMismatch": "Proje boyutu kullanılamıyor: Modül v{RootModuleVersion}, \"{RootEngineVersion}\" motoruyla derlendi fakat şu anda kullanılan \"{CurrentEngineVersion}\". Yenilemek için oturumu başlat.",
+    "EngineVersionMismatch": "Proje boyutu kullanılamıyor: Modül v{ModuleVersion}, \"{ModuleEngineVersion}\" motoruyla derlendi fakat şu anda kullanılan \"{CurrentEngineVersion}\". Yenilemek için oturumu başlat.",
     "Error.ContentServiceNotAvailable": "İ̇çeri̇k hi̇zmeti̇ mevcut değil.",
     "Error.ModuleMissingFromPackage": "İşlenmiş içerik paketi, {0} modülünü içermedi.",
     "Error.ModuleNotCooked": "İşlenmiş içerik paketi, {0} modülü için işleme yapılmadığını bildirdi.",
+    "Error.NotStaged": "Proje bu editör oturumunda hazırlanmadı.",
     "ProjectSizeTabToolTip": "Proje boyutunun bir dökümünü görüntüle."
   },
   "ValkyrieProjectStagingContext": {
@@ -7965,6 +8087,7 @@
     "GettingDownloadLimitFromServerPlaceholder": "İndirme Boyutu: Sunucudan indirme limiti alınıyor...",
     "StaleDataPlaceholder": "İndirme Boyutu: Yenileniyor…",
     "DownloadSizeOtherVersion": "İndirme Boyutu: Bu sürüm için kullanılamaz.",
+    "StagedSizeSourcePlaceholder": "İndirme Boyutu: Proje Boyutu aracı aşamalı verileri gösterirken kullanılamaz.",
     "WaitingForCookPlaceholder": "İndirme Boyutu: İşleme Bekleniyor...",
     "DownloadSizeWithLimitFmt": "İndirme Boyutu: {CombinedDownloadSize} / {ProjectDownloadSizeLimit} (Maksimum)",
     "PublishingReport_Experimental": "Deneysel Özellikler",
@@ -8044,7 +8167,9 @@
     "ValkyrieRequestManagerEditor_StartingUpdateContent": "Proje Güncellemesi Gönderiliyor",
     "ValkyrieRequestManagerEditor_StartingUnload": "Eski sürüm kaldırılmaya başlanıyor",
     "Reset": "Sunucu bağlantısı kesildi. Ayrıntılar için çıktı günlüğüne bak.",
-    "QueryUserSessionIdTokenLoggedOut": "Kullanıcı oturumu kapattı."
+    "QueryUserSessionIdTokenLoggedOut": "Kullanıcı oturumu kapattı.",
+    "RemoteValidationFailedNoReason": "{0} uzaktan doğrulama başarısız ({1})",
+    "RemoteValidationFailed": "{0} uzaktan doğrulama başarısız: {1} ({2})"
   },
   "ValkyrieResizeTextures": {
     "Texture_Resize": "Doku İçe Aktarma Verilerini Yeniden Boyutlandır",

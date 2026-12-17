@@ -823,7 +823,7 @@
     "SpatialMetricsHistogramCommands": "مخطط تكراري",
     "SelectorFileEditorTree": "شجرة محرر ملف المحدّد",
     "SpatialMetricsViewerCommands": "عارض القياسات المكانية",
-    "MemoryCalculationCommands": "حساب ذاكرة UEFN",
+    "MemoryCalculationCommands": "ذاكرة خريطة UEFN",
     "ValkyrieEditor": "محرر Valkyrie"
   },
   "ConversationGraph": {
@@ -1242,7 +1242,8 @@
   },
   "FNOnlineFrameworkSaveFramework": {
     "InvalidPropertyDeserialization": "خاصية غير صالحة لإلغاء التسلسل",
-    "InvalidPropertySerialization": "خاصية غير صالحة لإنشاء التسلسل"
+    "InvalidPropertySerialization": "خاصية غير صالحة لإنشاء التسلسل",
+    "UnreadableSerializedData": "Stored data could not be deserialized"
   },
   "FProfilerViewModel": {
     "ResetMetricSettingsCache": "مسح ذاكرة التخزين المؤقت لإعدادات القياسات",
@@ -1303,7 +1304,7 @@
     "ConsoleGroup_DisplayName": "منصة اللعب",
     "DesktopGroup_DisplayName": "سطح المكتب",
     "DesktopMobilePreviewGroup_DisplayName": "سطح المكتب (معاينة الجوال)",
-    "MapMemoryBudget": "ميزانية ذاكرة الخريطة",
+    "MapMemory": "ذاكرة الخريطة",
     "MobileGroup_DisplayName": "جوال",
     "OtherGroup_DisplayName": "أخرى",
     "OtherPackageSize": "ذاكرة أخرى",
@@ -1315,7 +1316,7 @@
     "ServerGroup_DisplayName": "الخادم",
     "ServerSession": "الخادم",
     "PublishMemoryDescription": "استخدام الذاكرة الثابتة في كل موقع من مواقع أخذ العينات. يجب أن تقلّ أعلى قيمة عن الحدّ للسماح بالنشر.",
-    "OtherPackageSize_Desc": "الذاكرة الثابتة التي تستخدمها الأصول غير المشمولة بالأنواع الأخرى، مع احتسابها ضمن ميزانية ذاكرة الخريطة."
+    "OtherPackageSize_Desc": "الذاكرة الثابتة المستخدمة من قبل الأصول التي لا تغطيها الأنواع الأخرى، ويتم احتسابها ضمن ذاكرة الخريطة."
   },
   "FVkProjectIdVariantDialog": {
     "PromptForProjectIdVariant_DialogTitle": "أدخل معرّف المشروع",
@@ -2028,6 +2029,64 @@
     "CreateNewOverlay": "أنت تقوم بإضافة محتوى من أداة إضافية لميزة اللعبة. هل تريد إنشاء مستوى تراكب جديد لـ {0}؟\n\nإذا كان جوابك \"لا\"، سيتم وضع الكائن مباشرة في المستوى. لا تقدم المستوى مع هذا المرجع غير القانوني.",
     "PlaceIllegalReferenceAnyway": "لا يجوز لك وضع هذا الكائن في {0}\n{1}\n\nهل تريد وضع هذا الكائن غير القانوني على أي حال؟ إذا كان الأمر كذلك، فلا تقدم المستوى مع هذا المرجع غير القانوني."
   },
+  "FortNavigationEdgesReport": {
+    "CancelledSuffix": " CANCELLED, partial results.",
+    "SummaryFilter": "\"{0}\"",
+    "SummaryFilterWithExclusion": "\"{0}\" (excluding \"{1}\")",
+    "CsvWritten": "CSV report: {0}",
+    "CancelReport": "Cancel",
+    "RunReportTooltip": "Check window meshes or wall meshes, with a name filter, to run the report",
+    "FortniteNavigationSection": "Fortnite Navigation",
+    "GoToLocation": "Go To",
+    "LimitToSelection": "Limit to the selected actors",
+    "GoToLocationTooltip": "Move the editor camera to one of the placed meshes ({0}). Its actor may need to be loaded to be visible.",
+    "MessageLogLabel": "Navigation Edges",
+    "NoSelectionBoundsTitle": "Navigation Edges Report",
+    "OptionsWindowTitle": "Navigation Edges Report",
+    "ReportMenuEntry": "Navigation Edges Report...",
+    "LimitToSelectionTooltip": "Only scan the actors intersecting the bounds of the selected actors. A level instance intersecting them is scanned entirely.",
+    "OpenFolder": "Open Folder",
+    "OpenMesh": "Open Mesh",
+    "OpenFolderTooltip": "Open the folder containing the report",
+    "OpenMeshTooltip": "Open the mesh in the Static Mesh Editor, where navigation edges can be generated",
+    "ConfirmRegenerateTitle": "Regenerate Navigation Edges",
+    "SummaryRegenerated": "Regenerated the navigation edges of {NumRegenerated} meshes, {NumRegeneratedSaved} saved (the others are still modified in the editor).",
+    "RegeneratingMeshes": "Regenerating navigation edges...",
+    "RunReport": "Run",
+    "ConfirmRegenerate": "Running the navigation edges generation fixes {0} of the reported meshes. Regenerate their navigation edges, then check them out and save them?\n{1}",
+    "SummaryScan": "Scanned {NumActors} actors and {NumLevelInstances} level instances ({NumLevelInstancesFailed} failed to load) in {Duration}s.{Cancelled}",
+    "ScanningLevelInstance": "Scanning level instance {0}...",
+    "ScanningLevels": "Scanning levels...",
+    "ScanningMap": "Scanning {0} actors for navigation edges...",
+    "ReportMenuEntryTooltip": "Scans the map (including unloaded actors and level instances) for static meshes with navigation edges (FortStaticMeshNavigationEdgesUserData) issues:\nwindow meshes missing navigation edges or window edges, wall meshes missing navigation edges that would get window edges, and out of date navigation edges.\nOpens a dialog to choose the checks. Results go to the Navigation Edges message log and a CSV file in Saved/Reports/NavigationEdges.",
+    "OptionsIntro": "Scans {0}: every actor and level instance is loaded in batches, then unloaded. This can take several minutes on large maps, and can be cancelled.\nNavigation edges are generated on temporary copies: the meshes are not modified, unless \"Regenerate And Save Fixable Meshes\" is checked.",
+    "SummaryGenerationNotValidated": "The generation of the window meshes wasn't validated.",
+    "NoSelectionBounds": "The selected actors have no bounds to limit the scan to. Select actors with components, or uncheck \"Limit to the selected actors\".",
+    "StatusEmpty": "an empty navigation edges list",
+    "StatusMissing": "no navigation edges user data",
+    "NotFixed": "running the generation doesn't fix the issue, check the mesh collision",
+    "FixMissing": "running the generation fixes the issue",
+    "FixRemovesWindowEdges": "running the generation would remove its window edges",
+    "FixOutOfDate": "the navigation edges are out of date, running the generation fixes the issue",
+    "WallDetails": "wall mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowNoWindowEdgesDetails": "window mesh generating no window edge ({0} edges), currently {1}",
+    "WindowNoExistingWindowEdgesNotGeneratedDetails": "window mesh whose {0} navigation edges contain no window edge",
+    "WindowNoExistingWindowEdgesDetails": "window mesh whose {0} navigation edges contain no window edge, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowMissingNotGeneratedDetails": "window mesh with {0}",
+    "WindowMissingDetails": "window mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "MessageLogPage": "{0} ({1})",
+    "StatusHasEdges": "{0} navigation edges ({1} window)",
+    "EntryDetails": "{0}, {1} placed ({2} components), e.g. {3}",
+    "DetailsRegeneratedSaved": "{0}; regenerated and saved",
+    "DetailsRegeneratedNotSaved": "{0}; regenerated but not saved, still modified in the editor",
+    "DetailsWithFix": "{0}; {1}",
+    "SummaryMap": "{Map}:",
+    "SummaryFixedByGeneration": "{NumFixedByGeneration} of the reported meshes are fixed by running the generation (checked on temporary copies of their navigation edges).",
+    "SummaryWall": "{NumWallMeshes} {WallFilter} meshes: {NumWallGenerated} missing navigation edges, {NumWallWithWindowEdges} of them generating window edges.",
+    "SummaryWindow": "{NumWindowMeshes} {WindowFilter} meshes: {WindowProblems}.",
+    "SummaryWindowMissing": "{NumWindowMissing} missing navigation edges ({NumWindowMissingUserData} without user data, {NumWindowEmpty} with an empty edges list)",
+    "SummaryWindowNoWindowEdges": "{NumWindowNoWindowEdges} with navigation edges but without window edges"
+  },
   "FortPlayerMannequinDetails": {
     "PreviousColor": "< السابق",
     "NextColor": "التالي >"
@@ -2639,6 +2698,12 @@
   "HeroAssetFormCueReferences": {
     "Check": "تحقق من مراجع الإشارة..."
   },
+  "IAXEstimateResolver": {
+    "ProvenanceLine": "Estimated from config and selector files; final delivery is decided by chunk assignment.",
+    "IadLine": "IAD eligible on {Platforms}.",
+    "IasLine": "IAS on {Platforms}: policy '{Policy}' in {Source}.",
+    "LoadFailedLine": "One or more selector files failed to load; see the Output Log."
+  },
   "IadPlatformOverrideUtils": {
     "ReadOnlyFailed": "تعذّر مسح علامة \"مخصّص للقراءة فقط\" على {0}.",
     "ProxyLoadFailed": "تعذّر تحميل التسلسل الهرمي المدمج لتكوين اللعبة للمنصة {0}.",
@@ -3124,6 +3189,7 @@
     "FailConfig": "غير قادر على حل UrlConfig في القسم '{0}' '{1}'"
   },
   "McpProfileGroup": {
+    "StaleProfile": "Mcp Profile is no longer in its profile group.",
     "RunCommand_Impl_NoProfile": "أصبح ملف تعريف Mcp غير موجود قبل التمكن من معالجة الأمر!",
     "NoMcp": "فشل الطلب بسبب عدم وجود Mcp",
     "NoRemoteCalls": "تم تعطيل هذا العميل للسماح بالمكالمات الصادرة عن بعد.",
@@ -3142,7 +3208,7 @@
   "MemoryCalculationEntryViewModel": {
     "EntryLabelSeparator": " - ",
     "State_Blocked": "تمّ الحظر",
-    "Blocker_EngineVersionMismatch": "تمّ إنشاؤه باستخدام إصدار مختلف من المحرك.يُرجى بدء الجلسة للتحديث.",
+    "Blocker_EngineVersionMismatch": "تمّ بناؤه بإصدار محرك مختلف. تشغيل حساب الذاكرة للتحديث",
     "EntryToolTipCalculated": "تمّ حساب {0}",
     "State_Calculating": "جارٍ الحساب",
     "EntryToolTipInProgress": "عملية الحساب قيد التقدّم",
@@ -3226,7 +3292,7 @@
   "MemoryCalculationSubsystem": {
     "Cancelling": "إلغاء الأمر",
     "MemoryCalculationTab_Tooltip": "يُرجى فحص نتيجة الذاكرة التي يحسبها المحرر وأكثر حزمها استهلاكًا للذاكرة.",
-    "MemoryCalculationTab": "حساب الذاكرة",
+    "MemoryCalculationTab": "ذاكرة الخريطة",
     "WaitingForBudget": "في انتظار حدّ الذاكرة"
   },
   "MemoryCalculationTableViewModel": {
@@ -3401,6 +3467,11 @@
     "SelectBundleTemplate": "حدّد نموذج حزمة المهام",
     "UpdateButtonText": "تحديث"
   },
+  "QuestComponentClassValidation": {
+    "ClassMissingInterface": "{0}: {1} '{2}' does not implement {3}.",
+    "ClassAbstract": "{0}: {1} '{2}' is abstract and cannot be instantiated.",
+    "ClassUnset": "{0}: {1} is not set; no object will be created at BeginPlay."
+  },
   "QuestCopier": {
     "ColumnHeader_State": "تم نسخ اسم المهمة",
     "CopyButtonText": "نسخ المهام",
@@ -3416,8 +3487,15 @@
     "ViewGameplayTags": "عرض علامات اللعب الفعلي"
   },
   "QuestDefinitionAsset": {
+    "NestedQuestHasRewards": "Nested quest definition '{0}' has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "RepeatedObjectiveReference": "Objective definition asset '{0}' is referenced {1} times within this quest; each reference reports that asset's template id, so an asset can be referenced only once per quest.",
+    "UnsetObjectiveReference": "Objective reference '{0}' has no objective definition asset set, so it builds no objective.",
+    "ReferencedQuestHasRewards": "Objective reference '{0}' nests quest asset '{1}', which has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "UnloadableObjectiveReference": "Objective reference '{0}' targets '{1}', which does not load, so it builds no objective.",
+    "SelfReferencingObjectiveDefinition": "Objective reference '{0}' targets the asset that owns it, so it builds no objective.",
     "EmptyTemplateId": "يوجد فراغ في معرّف واحد أو أكثر من معرّفات قوالب الأهداف/المكافآت/الامتدادات؛ وستظلّ مفاتيح مطابقة الاستمراريّة مفقودة حتّى يتم توليدها.",
     "InvalidStaticStorageLocation": "قيمة StaticStorageLocation وهي '{0}' غير صالحة؛ يجب أن تتكوّن من 1-30 حرفًا من الأحرف الصغيرة والأرقام والشرطات السفلية فقط.",
+    "EmptyStaticStorageLocation": "StaticStorageLocation is empty; the quest template export requires it and will fail for this quest until it is set.",
     "DuplicateTemplateId": "تمّ استخدام معرّف القالب '{0}'‎ للعدد {1} من المرّات ضمن هذه المهمّة؛ ويجب تمييز كلّ معرّف عن غيره. يتم إجراء مقارنة المعرّفات من دون مراعاة حالة الأحرف."
   },
   "QuestEditorBulkEditViewModel": {
@@ -3428,6 +3506,12 @@
   "QuestEditorHeader": {
     "CreateNewQuestAsset": "إنشاء مهمة جديد",
     "MakeNextInTheSeries": "جعله التالي في السلسلة"
+  },
+  "QuestTemplateExportGameConfig": {
+    "UnknownExcludedPlugin": "Excluded plugin '{0}' is not known to the plugin manager.",
+    "InvalidGameName": "Game name '{0}' must be letters, digits, '_' and '-' only.",
+    "UnknownListedPlugin": "Listed plugin '{0}' is not known to the plugin manager.",
+    "ListedAndExcludedPlugin": "Plugin '{0}' is both listed and excluded."
   },
   "QuestViewTests": {
     "OptionalDisplayText": "نص عرض المهمّة الموطّن"
@@ -3563,14 +3647,16 @@
     "TooltipNormalizedValue": "القيمة المعياريّة: {0}",
     "WorldPartitionBannerDismiss_ToolTip": "إيقاف إظهار هذا التحذير.",
     "EnergySaverBannerDismiss_ToolTip": "إيقاف إظهار هذا التحذير. يمكنك إعادة تمكينه من القائمة الفرعية \"إظهار\".",
-    "PublishMemoryWarning": "يتجاوز استخدام الخريطة الحالي للذاكرة الحد المسموح به.\nيُرجى فتح حساب الذاكرة لمعرفة الأصول التي تستهلك أكبر قدر من الذاكرة.",
+    "PublishMemoryWarning": "تستخدم الخريطة حاليًا ذاكرة أكثر من المسموح به.\nافتح ذاكرة الخريطة لمعرفة الأصول التي تستهلك أكبر قدر من الذاكرة.",
     "FrameTimeWarning": "كان متوسط هذا الموقع أعلى مما يسمح به الحد.\nبدء التقاط رؤى التوقيت للتحقق من مواضع الاختناقات.",
     "MemoryUsageWarning": "استخدم هذا الموقع ذاكرة بمتوسط أعلى مما يسمح به الحد.\nيتم فتح لقطة الذاكرة للتحقق من الأصول التي تشغل أكبر قدر من الذاكرة.",
     "EnergySaverDisable_ToolTip": "عطّل توفير الطاقة في تطبيق العميل لاستئناف جمع المقاييس الموقوفة مؤقتًا.\nيمكنك إعادة تمكينه من قائمة الإعدادات داخل اللعبة.",
     "TooltipValue": "القيمة: {0}",
     "WorldPartitionBanner": "بث العالم معطل. يُعرض استهلاك ذاكرة الخريطة كنقطة عينة واحدة تشمل الخريطة كلها.",
+    "TooltipClusterWorstLocation": "الأسوأ في: {0}",
     "WarningPopupGenericMessage": "بلغت قيمة متوسط اختبار اللعب لديك أعلى مما يسمح به الحد في هذا الموقع.",
     "ZoomSpeed": "سرعة التكبير/التصغير: {0}x",
+    "TooltipClusterValue": "{0} من نقاط العينة، حتى {1}",
     "ZoomLevel": "{0}x"
   },
   "SHistogramView": {
@@ -3844,7 +3930,7 @@
   },
   "SMemoryCalculationToolbarLabel": {
     "UnknownMapMemory": "؟؟؟",
-    "MapMemoryToolTip": "عرض أقصى استهلاك لذاكرة الخريطة في مشروعك المجهز للتشغيل.\nانقر لفتح حساب الذاكرة.",
+    "MapMemoryToolTip": "يعرض ذروة استخدام ذاكرة الخريطة لمشروعك المهيأ.\nانقر لفتح ذاكرة الخريطة.",
     "MapMemoryLabel": "ذاكرة الخريطة:"
   },
   "SMetricsTreeView": {
@@ -3895,6 +3981,7 @@
     "EnableMonitoringButton": "تمكين مراقبة الأداء",
     "EmptyBodyConnectedDisabled": "تمكين عرض المقاييس المباشرة خلال جلستك التالية. تحرير الخيارات في محلل الأداء المكاني.",
     "PerformanceLabel": "أداء اللعبة",
+    "HideStatUnitToolTip": "إخفاء أوقات الإطار، واللعبة، والرسم، ووحدة معالجة الرسومات، وواجهة RHI في منفذ العرض داخل اللعبة.",
     "LaterButton": "لاحقًا",
     "EmptyBodyConnectedEnabled": "يُرجى تشغيل جلسة لبدء التتبّع.",
     "TooltipWaitingForSession": "لا توجد جلسة متصلة بعد.",
@@ -3906,7 +3993,7 @@
     "TooltipSampling": "مقاييس أداء أخذ العينات.\nانقر لمعرفة التفاصيل.",
     "TooltipNoData": "جارٍ أخذ عينات، لكن لا توجد مقاييس ممكنة للتجميع.",
     "TooltipWaitingForData": "جار أخذ عينة، بانتظار البيانات.\nانقر لمعرفة التفاصيل.",
-    "TakeSnapshotButton": "التقاط لقطة ذاكرة",
+    "ShowStatUnitToolTip": "إظهار أوقات الإطار، واللعبة، والرسم، ووحدة معالجة الرسومات، وواجهة RHI في منفذ العرض داخل اللعبة.",
     "TakeALookButton": "ألقِ نظرة",
     "CaptureSourceDescription": "يتم التحديث عند تشغيل جلسة",
     "EmptyHeaderWaitingForGameMode": "انتظار نمط اللعبة",
@@ -4093,6 +4180,7 @@
     "SizeBreakdownListView.Column.Item": "عنصر",
     "Settings.SizeBreakdownView.ToolTip.RequestAllPlatforms": "بدء طلبات التهيئة لكل منصة معروفة (مع تخطي أي طلبات قيد التنفيذ بالفعل).",
     "Toolbar.CookAllPlatforms.Tooltip": "بدء طلبات التهيئة لكل منصة معروفة (مع تخطي أي طلبات قيد التنفيذ بالفعل).",
+    "StagedTimeLabel": "آخر مرحلة:",
     "SummaryList.Column.LastUploaded": "آخر ما تمّ رفعه",
     "UploadTimeLabel": "- التحميل الأخير",
     "SummaryList.Column.DownloadSizeLimit": "الحد",
@@ -4108,17 +4196,24 @@
     "SettingsText": "الإعدادات",
     "Settings.SizeBreakdownView.Label.ShowDependencies": "عرض التبعيات",
     "Settings.SizeBreakdownView.ToolTip.Summary": "عرض حجم التنزيل لكل منصة مخزّنة مؤقتًا على شاشة واحدة.",
+    "Settings.SizeSource.ToolTip.Uploaded": "إظهار أحجام التحميل والتنزيل لأحدث تحميل للمشروع.",
+    "Settings.SizeSource.ToolTip.Staged": "إظهار حجم تحميل البيانات من آخر مرة تم فيها إعداد المشروع في جلسة المحرر هذه، وهو ما سيتم إرساله في التحميل التالي. استخدم هذا للتحقق من عملية تحميل كبيرة جدًا. أحجام التنزيل غير متوفرة.",
     "Settings.SizeBreakdownView.GroupingHeading": "تجمع تصنيف الحجم",
     "Settings.SizeBreakdownView.UsageHeading": "استخدام تصنيف الحجم",
     "Settings.SizeBreakdownView.GeneralHeading": "خيارات الحجم",
+    "Settings.SizeSource.Heading": "مصدر الحجم",
+    "StagedSizeTooltip": "الأحجام من آخر مرة تم فيها إعداد المشروع في جلسة المحرر هذه، وهو ما سيرسله التحميل التالي.\nاختر \"تمّ التحميل\" في الإعدادات لعرض أحجام أحدث عملية تحميل.",
+    "Settings.SizeSource.Label.Staged": "مرحلي",
     "StatisticsHeading": "إحصائيات",
     "Settings.SizeBreakdownView.Label.Summary": "الملخّص",
     "Settings.SizeBreakdownView.SummaryHeading": "الملخّص",
     "SummaryList.Row.Tooltip": "التبديل إلى العرض التفصيلي لهذه المنصة.",
     "SizeBreakdownListView.Column.UploadSizeTooltip": "هذه البيانات سوف تُساعدك على تقليل حجم تحميل مشروعك وتحسينه عندما يتجاوز مشروعك حد التحميل المسموح به.",
+    "StagedTimePlaceholder": "غير معروف، مرحلة قيد الانتظار",
     "UnknownPlaceholder": "غير معروف، في انتظار التحميل",
     "SizeBreakdownListView.Column.UploadSize": "حجم التحميل",
     "UploadSizeLabel": "- حجم التحميل",
+    "Settings.SizeSource.Label.Uploaded": "تمّ التحميل",
     "Settings.SizeBreakdownView.Label.UseRawSize": "استخدام الحجم الافتراضي",
     "Settings.SizeBreakdownView.ToolTip.UseRawSize": "هل تريد استخدام الأحجام الافتراضية بدلاً من تعديلها لمراعاة الاختلافات بين الأنظمة الأساسية؟",
     "SizeBreakdownListView.Column.DownloadSizeTooltip": "يتم استخدام هذه البيانات لتحسين حجم تنزيل مشروعك وتحسين سرعة وصول اللاعبين إلى تجربتك.",
@@ -4156,8 +4251,8 @@
     "LastUpload_ValidateDisabledTooltip": "قم بتشغيل أو تحديث الجلسة، أو الإرسال إلى تفرع، للحصول على تحميل للتحقق من صحته",
     "LastUpload_None": "لا يوجد تحميل حديث",
     "PrivateLinkCode_None": "لا يوجد تحميل حديث",
-    "MemoryCheck_OpenMemoryCalculation": "فتح حساب الذاكرة",
-    "MemoryCheck_OpenMemoryCalculationToolTip": "يُرجى فتح حساب الذاكرة لمعرفة الأصول التي تستهلك أكبر قدر من الذاكرة.",
+    "MemoryCheck_OpenMemoryCalculation": "فتح ذاكرة الخريطة",
+    "MemoryCheck_OpenMemoryCalculationToolTip": "افتح ذاكرة الخريطة لمعرفة الأصول التي تستهلك أكبر قدر من الذاكرة.",
     "MemoryCheck_OpenSpatialProfiler": "فتح المحلّل المكاني",
     "MemoryCheck_OpenSpatialProfilerToolTip": "يتم فتح محلّل البيانات المكانية لمعرفة مواضع استخدام الذاكرة في الخريطة.",
     "ReportPassText": "تم الاجتياز، جاهز للنشر",
@@ -4438,7 +4533,8 @@
     "ForkSearchOrIdHint": "البحث بحسب الاسم أو المعرّف",
     "ForkGroupTeam": "فريق",
     "ForkSelectorNotLoggedInTooltip": "أنت غير مسجل الدخول. تسجيل الدخول لتحديد تفرّع.",
-    "EnteredForkAccessDenied": "ليس لديك حقّ الوصول إلى ذلك التفرّع."
+    "EnteredForkAccessDenied": "ليس لديك حقّ الوصول إلى ذلك التفرّع.",
+    "ForkSelectorDisabledTooltipFormat": "{0}\n\n{1}"
   },
   "SVkProjectDuplicationDialog": {
     "AnalyzingSourceProject": "جارٍ تحليل مشروع المصدر...",
@@ -4474,7 +4570,11 @@
   "SelectorFileDiagnosticCodes": {
     "DuplicateNameDisplay": "اسم مكرّر",
     "HostPlatformCaveatDisplay": "تحذير منصة المضيف",
+    "InvalidRegexPathDisplay": "Invalid Regex Path",
+    "InvertedBulkDataDisplay": "Inverted Bulk Data",
     "InvertedMeshLodDisplay": "مستوى تفاصيل شبكة معكوس",
+    "InvertedTextureDimensionsDisplay": "Inverted Texture Dimensions",
+    "InvertedTextureQualityDisplay": "Inverted Texture Quality",
     "MalformedBulkDataDisplay": "بيانات مجمّعة غير سليمة البنية",
     "MalformedTextureLodGroupDisplay": "مجموعة مستوى تفاصيل النسيج غير سليمة البنية",
     "MissingDocumentDisplay": "مستند مفقود",
@@ -4488,7 +4588,8 @@
     "UnknownBulkDataPropertyDisplay": "خاصية بيانات مجمّعة غير معروفة",
     "UnknownKeyDisplay": "مفتاح مجهول",
     "UnopenableDocumentDisplay": "مستند غير قابل للفتح",
-    "UnresolvedClassPathDisplay": "مسار فئة لم يتم حلّه"
+    "UnresolvedClassPathDisplay": "مسار فئة لم يتم حلّه",
+    "UnsupportedVersionDisplay": "Unsupported Version"
   },
   "SelectorFileDiagnostics": {
     "UnknownBulkDataProperty": "لا يقبل الغرض bulkData إلّا minIndex وmaxIndex. تمّ إسقاط الخاصية الإضافية عند التحميل، لذا يؤدّي الحفظ إلى إزالتها.",
@@ -4497,13 +4598,18 @@
     "StrippedSyntaxFormat": "احتوى النص المؤلّف على {0}. يقبله كل قارئ في مسار التدفق، لكن لا يمكن لهذا المحرر الحفاظ عليه - حيث تعيد عملية الحفظ كتابة الملف بدونه.",
     "UnresolvableClassPath": "لا يؤدّي مسار الفئة \"{0}\" إلى أي فئة. إذا كانت هذه الفئة موجودة ولكنها لم تصل إلى مساحة العمل هذه بعد، فيُرجى المزامنة والضغط على \"التحقّق\" مرّة أخرى. إذا تمّ حذف الفئة، فيجب إزالة الإدخال: لا تلتقط أداة التعيين شيئًا لفئة لا يمكنها العثور عليها، دون إشعار بذلك، لذا فإنّ السياسة التي تبدو محدّدة النطاق ليست كذلك.",
     "UnopenableDocument": "لم ينتج عن المستند أي نموذج؛ تمّ فتحه للقراءة فقط: {0}",
+    "InvertedBulkData": "Filter {0} has bulkData minIndex {1} greater than maxIndex {2}, which selects nothing and is refused outright.",
     "InvertedMeshLod": "عامل التصفية {0} له قيمة minLod في meshLod تبلغ {1} وتتجاوز قيمة maxLod البالغة {2}، فلا يتم تحديد أي شيء ويتم رفض ذلك رفضًا قاطعًا.",
-    "NoOpFilter": "لا يحدّد عامل التصفية {0} أي حمولة، لذا يتم تجاهله. يحدّد classes وrecursive الفئات المؤهّلة، ولا يحدّدان الحمولة - يحتاج عامل التصفية أيضًا إلى bulkData أو bulkOptional أو textureDimensions أو nanite أو meshLod أو textureLodGroup أو assetData.",
+    "InvertedTextureDimensions": "Filter {0} has textureDimensions minWidth {1} greater than maxWidth {2}, which selects nothing and is refused outright.",
+    "InvertedTextureQuality": "Filter {0} has textureQuality minQuality {1} greater than maxQuality {2}, which selects nothing and is refused outright.",
+    "NoOpFilter": "Filter {0} selects no payload, so it is ignored. classes and recursive are a viable-class gate, not a selection - the filter needs bulkData, bulkOptional, textureDimensions, textureQuality, nanite, meshLod, textureLodGroup, or assetData as well.",
+    "InvalidRegexPath": "Path pattern \"{0}\" does not compile here, and the assigner will likely refuse the document at stage.",
     "DuplicateName": "اسم السياسة \"{0}\" مستخدم بالفعل من قبل السياسة {1} في هذا الملف، ويجب أن تكون الأسماء فريدة داخل الملف.",
     "MissingDocument": "لا يؤدّي المسار المسجّل إلى أي ملف قابل للقراءة: {0}",
     "UnknownKeyNamed": "لا يعلن المخطط عن مفتاح '{0}' في هذا المستوى، وترفض أداة التعيين أي عضو غير مرتبط رفضًا قاطعًا. تمّ إسقاطه عند التحميل، لذا يؤدّي الحفظ إلى إزالته.",
     "UnknownKey": "لا يعلن المخطط عن مثل هذا المفتاح في هذا المستوى، وترفض أداة التعيين أي عضو غير مرتبط رفضًا قاطعًا. تمّ إسقاطه عند التحميل، لذا يؤدّي الحفظ إلى إزالته.",
     "UnexpectedValueType": "القيمة ليست من النوع الذي يقبله المخطط هنا. تمّ تحويل نوعها قسرًا عند التحميل، في حين كانت أداة التعيين سترفضها - يُرجى التحقّق من قيمة الحقل الحالية قبل الحفظ.",
+    "UnsupportedVersion": "Version {0} is missing or unsupported, and the assigner accepts only version {1}. Saving writes version {1}.",
     "StrippedComment": "تعليق",
     "StrippedBoth": "تعليق وفاصلة لاحقة",
     "StrippedTrailingComma": "فاصلة لاحقة",
@@ -4535,6 +4641,9 @@
     "CreateOutsideProject": "{0} خارج دليل المشروع، لذا تعذّر تسجيله.",
     "CreateReopenFailed": "{0} تمّت كتابته ولكن لم يتم فتحه: {1}"
   },
+  "SelectorFileGfpEditingTest": {
+    "RenamePolicy": "Rename GFP Policy"
+  },
   "SelectorFileMessageLog": {
     "NavigateActionName": "الانتقال إلى السياسة",
     "SelectorFileLog": "ملفّات المحدّد",
@@ -4544,6 +4653,10 @@
   },
   "SelectorFileNotImplemented": {
     "Title": "غير منفّذ"
+  },
+  "SelectorFilePolicy": {
+    "MultipleSelectorFileActions": "GameFeatureData '{0}' has {1} Selector File actions; only one is allowed.",
+    "InvalidSelector": "Selector File action '{0}': {1}"
   },
   "SelectorFileStatusBar": {
     "CountSeparator": " | ",
@@ -4683,6 +4796,7 @@
     "FilterIndexLabel": "عامل التصفية {0}",
     "MeshLodCaption": "فهارس مستويات تفاصيل تشمل الحدين وتستلزم اختيار StaticMesh. تتم قراءته كنطاق النسيج أعلاه، لا كالبيانات المجمّعة: إنشاؤه بحد ذاته يمثّل التحديد، وإذا كان كلا الحدين فارغًا، فسيطابق كل حمولة مستوى تفاصيل.",
     "TextureDimensionsCaption": "قيم عرض بالبكسل تشمل الحدين وتستلزم اختيار النسيج. إنشاء النطاق بحد ذاته يمثّل التحديد: إذا كان كلا الحدين فارغًا، فسيطابق كل مستوى تصغير. يُرجى مسح الصف بأكمله لعدم تحديد أي مستوى تصغير.",
+    "TextureQualityCaption": "Inclusive quality levels, matched against each mip's Quality tag. Authoring it at all IS the selection: with both bounds empty it matches every mip.",
     "PayloadSlotsCaption": "تشمل الحدين وتستند إلى الموضع - فهي تعد فتحات الحمولة، لا البكسلات. الحد الفارغ غير محدود، والنطاق الذي لا يحتوي على أي حد لا يحدّد أي شيء، تمامًا كما يفعل الخيار \"لا شيء\".",
     "CriterionOneLodGroup": "مجموعة مستويات التفصيل {0}",
     "CriterionNanite": "حمولات Nanite",
@@ -4707,6 +4821,7 @@
     "PayloadSlotUnbounded": "أي",
     "CriterionAssetData": "بيانات الأصل",
     "LodAny": "في أي مستوى",
+    "QualityAny": "at any level",
     "CriterionBulkRange": "فتحات البيانات المجمّعة {0}",
     "WidthBandUnboundedNote": "يطابق كل مستوى تصغير",
     "MaxWidthLabel": "الحد الأقصى",
@@ -4720,6 +4835,7 @@
     "WidthAny": "من أي عرض",
     "CriterionBulkOptional": "الحمولات المجمّعة الاختيارية",
     "UnitPixels": "بيكسل",
+    "CriterionQuality": "texture quality {0}",
     "CriterionWidth": "الأنسجة {0}",
     "SlotsAny": "غير محدود",
     "ToolTipLinePair": "{0}\n\n{1}",
@@ -4817,15 +4933,15 @@
     "SceneGraphEntityCount": "عدد كيانات مخطط المشهد",
     "ShadersLoadedCount": "عدد المظلل المحمل",
     "StaticMeshPackageSize": "ذاكرة الشبكات الثابتة",
-    "NanitePackageSize_Desc": "ذاكرة ثابتة تستخدمها شبكات Nanite المزاحة ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "NiagaraPackageSize_Desc": "ذاكرة ثابتة تستخدمها تأثيرات Niagara ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "AnimationPackageSize_Desc": "ذاكرة ثابتة تستخدمها الحركات ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "AudioPackageSize_Desc": "ذاكرة ثابتة تستخدمها الأصول الصوتية ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "BlueprintPackageSize_Desc": "ذاكرة ثابتة تستخدمها الخطط ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "LevelPackageSize_Desc": "ذاكرة ثابتة تستخدمها المراحل ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "MaterialPackageSize_Desc": "ذاكرة ثابتة تستخدمها المواد ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "StaticMeshPackageSize_Desc": "ذاكرة ثابتة تستخدمها الشبكات الثابتة ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
-    "TexturePackageSize_Desc": "ذاكرة ثابتة تستخدمها الأنسجة ويتم احتسابها ضمن ميزانية ذاكرة الخريطة.",
+    "NanitePackageSize_Desc": "الذاكرة الثابتة المستخدمة من قبل شبكات Nanite المزاحة، وتُحتسب ضمن ذاكرة الخريطة.",
+    "NiagaraPackageSize_Desc": "الذاكرة الثابتة المستخدمة بواسطة تأثيرات Niagara، وتُحتسب ضمن ذاكرة الخريطة.",
+    "AnimationPackageSize_Desc": "الذاكرة الثابتة المستخدمة بواسطة الحركات، ويتم احتسابها ضمن ذاكرة الخريطة.",
+    "AudioPackageSize_Desc": "الذاكرة الثابتة المستخدمة من أصول الصوت، وتُحتسب ضمن ذاكرة الخريطة.",
+    "BlueprintPackageSize_Desc": "الذاكرة الثابتة المستخدمة من الخطط، وتُحتسب ضمن ذاكرة الخريطة.",
+    "LevelPackageSize_Desc": "الذاكرة الثابتة المستخدمة من قبل المستويات، وتُحتسب ضمن ذاكرة الخريطة.",
+    "MaterialPackageSize_Desc": "الذاكرة الثابتة المستخدمة من قبل المواد، وتُحتسب ضمن ذاكرة الخريطة.",
+    "StaticMeshPackageSize_Desc": "الذاكرة الثابتة المستخدمة بواسطة الشبكات الثابتة، وتُحتسب ضمن ذاكرة الخريطة.",
+    "TexturePackageSize_Desc": "الذاكرة الثابتة المستخدمة من قبل الأنسجة، وتُحتسب ضمن ذاكرة الخريطة.",
     "TexturePackageSize": "ذاكرة النسيج",
     "TextureStreamingMemoryUsage": "استخدام ذاكرة دفق النسيج",
     "ActorCount_Desc": "تتبّع الكائنات في العالم، مع أخذ أحداث البث في الاعتبار.\nحساب عدد الكائنات المُحمّلة حاليًا في العالم، والمتأثرة بالنشر والبث الديناميكيين (عند تمكين World Partition).\nقد يؤثر ارتفاع عدد الكائنات على وقت تحديث اللعبة، ووقت العرض، واستخدام الذاكرة، والنطاق الترددي للشبكة.",
@@ -4856,6 +4972,7 @@
   },
   "SpatialMetricsConnectorServer": {
     "MetricClassInvalidText": "الفئة المترية غير صالحة.",
+    "NoValidGameViewportText": "لا يوجد منفذ عرض صالح للعبة.",
     "NoValidSubsystemText": "لا يوجد نظام فرعي للمقاييس المكانية صالح.",
     "NoValidWorldText": "لا يوجد عالم صالح.",
     "SamplerEnabledText": "تمكين أداة أخذ العينات.",
@@ -4961,7 +5078,7 @@
   "UE::SpatialMetrics::MetricActionUtils": {
     "AlreadySnapshottingAction": "جارٍ التتبّع بالفعل",
     "AlreadyTracingAction": "جارٍ التتبّع بالفعل",
-    "OpenMemoryCalculationAction": "فتح حساب الذاكرة",
+    "OpenMemoryCalculationAction": "فتح ذاكرة الخريطة",
     "StartCaptureAction": "بدء الالتقاط",
     "TakeSnapshotAction": "خذ لقطة"
   },
@@ -5778,11 +5895,6 @@
     "AssetMigrationDocumentation_ToolTip": "فتح الوثائق لترحيل الأصول من Unreal Engine",
     "UnsupportedAssetSectionLabel": "الأصول غير المدعومة"
   },
-  "ValkyrieAssetLiveCompile": {
-    "MessageLogLabel": "الشرح المباشر للأصول",
-    "PushNiagaraTooltip": "يتم شرح هذا النظام وإرساله إلى عملاء التحرير المباشر المتّصلين. تتم إعادة تشغيل عمليات المحاكاة.",
-    "PushAsset": "إرسال إلى الجلسة"
-  },
   "ValkyrieAssetReferencerTreeView": {
     "EntityReferencerTooltip": "كيان في مخطط المشهد يشير مباشرة إلى هذا الأصل.\n\n{0}",
     "OtherWorldTooltip": "مرحلة أخرى غير المرحلة المفتوحة في المحرر، تشير كائناتها إلى هذا الأصل.يتم فتحها وإعادة مسحها لرؤية المواضع الفردية والتعامل معها.",
@@ -5905,7 +6017,6 @@
     "ProjectVersePath": "مسار Verse في المشروع"
   },
   "ValkyrieBeacon": {
-    "MemoryTestResultsPage": "حساب الذاكرة - {StartTime}",
     "PushChangesFallbackPromptTitle": "هل تريد تطبيق كافة التغييرات؟",
     "PushChangesFallbackPrompt": "فشل دفع تغييرات الآية فقط؛ هل ترغب بدلاً من ذلك في محاولة دفع كافة التغييرات؟\nقد يستغرق هذا وقتًا أطول، لكن يجب أن يكون موثوقًا به.\nسيؤدي تحديد لا إلى إيقاف محاولة بدء الجلسة.",
     "EServerShutdownReason_IdleNoClients": "تمّ إيقاف تشغيل الخادم لأنّه لا يوجد أي عملاء متصلين للعبة.",
@@ -5996,7 +6107,6 @@
     "ExportLocalizationAlreadyRunning": "تصدير الترجمة جارٍ بالفعل",
     "UploadProjectsParallelNoSession": "فشل في حل جلسة عمل صالحة",
     "VerseVersion.DocHyperlink": "تعرف على المزيد حول إصدارات Verse هنا",
-    "MemoryTestResults": "نتائج اختبار الذاكرة",
     "VerseVersion.Title": "نسخة Verse الجديدة المتاحة",
     "VerseVersion.RemindMeLater.Tooltip": "قم بإعلام مرة أخرى إذا لم يكن هذا المشروع في أحدث إصدار ثابت من Verse في المرة القادمة التي يتم فيها فتحه",
     "AssetDelete_VerseCode": "يتم استخدام واحد أو أكثر من الأصول بواسطة كود Verse!",
@@ -6135,6 +6245,7 @@
     "MemoryRatioUnitsMb": "{0} / {1}"
   },
   "ValkyrieEditorMenus": {
+    "AdditionalVersePathCountTooltip": "+{0} المزيد",
     "FixValidationIssues.ActorOptions.Tooltip": "محاولة لحل بعض مشكلات التحقق من الصحة على هذه الكائنات تلقائيًا.",
     "FixValidationIssues.Tooltip": "محاولة حل مشكلات التحقق من صحة معينة على هذه الأصول تلقائيًا.",
     "RunProjectAutoLocalization.Label": "توطين تلقائي للبناء",
@@ -6148,7 +6259,7 @@
     "Coming Soon": "قريبًا!",
     "ContentResolution": "دقة المحتوى...",
     "ContinueToLoad": "استمرار في التحميل",
-    "CopyAssetVersePathTooltip": "ينسخ مسارات Verse  الأصل(الأصول) المحددة إلى الحافظة.",
+    "CopyAssetVersePathTooltip": "نسخ مسارات Verse للأصول المحدّدة إلى الحافظة:",
     "CopyFolderVersePathTooltip": "ينسخ مسارات Verse  المجلد(المجلدات) المحددة إلى الحافظة.",
     "CopyContentVersePathLabel": "نسخ مسار محتوى Verse",
     "CopyVersePath": "نسخ مسار Verse",
@@ -6170,6 +6281,7 @@
     "AssetModerationSectionLabel": "إدارة المحتوى",
     "ModerationMenuEntryText": "إدارة المحتوى",
     "ValkyrieOpenProject": "إنشاء/فتح مشروع...",
+    "VersePathTooltipLimitedTooltip": "يتم احتساب أول {0} من {1} من العناصر المحدّدة هنا فقط. سيتم نسخها جميعًا.",
     "OpenReferenceContentSourceProjectLabel": "فتح مصدر المحتوى",
     "ShowProjectSettings_ToolTip": "افتح إعدادات المشروع لـ {0}",
     "ValkyrieProjectSettings_ToolTip": "فتح إعدادات المشروع الحالية.",
@@ -6338,12 +6450,11 @@
   "ValkyrieFortniteAddBrandedContent": {
     "ConfirmAdd_Title": "إضافة محتوى ذي علامة تجارية",
     "ExternalContentBrandsDisagree_Title": "إضافة محتوى ذي علامة تجارية",
+    "ExternalContentHasNoBrand_Title": "إضافة محتوى ذي علامة تجارية",
     "IncompatibleChange_Title": "إضافة محتوى ذي علامة تجارية",
     "MainProjectHasUnreadableExternalContent_Title": "إضافة محتوى ذي علامة تجارية",
     "RequiredBrandUnavailable_Title": "إضافة محتوى ذي علامة تجارية",
-    "SourceDependencyHasBrand_Title": "إضافة محتوى ذي علامة تجارية",
-    "SourceDependencyHasUnreadableExternalContent_Title": "إضافة محتوى ذي علامة تجارية",
-    "SourceDependencyReferencesExternalContentWithBrand_Title": "إضافة محتوى ذي علامة تجارية",
+    "UsesSourceProjects_Title": "إضافة محتوى ذي علامة تجارية",
     "AddBrandedContentTitle": "إضافة محتوى ذي علامة تجارية إلى المشروع",
     "AddToProject": "إضافة إلى المشروع",
     "BrandRulesLabel": "قواعد العلامة التجارية",
@@ -6353,6 +6464,7 @@
     "IncompatibleChange_Cancel": "إلغاء",
     "ConfirmAdd_Confirm": "تأكيد",
     "MatchExternalBrand": "يستخدم المحتوى الذي يشير إليه هذا المشروع العلامة التجاريّة {0} بالفعل، لذا يجب أن يستخدمها هذا المشروع أيضًا.",
+    "ExternalContentHasNoBrand_Message": "لا يحتوي المحتوى الذي يشير إليه هذا المشروع على علامة تجارية، ولا يمكن للمشروع ذي العلامة التجارية استخدام إلا المحتوى الذي يحمل العلامة التجارية نفسها.\n\nأزِل المراجع إلى هذا المحتوى، ثم المحاولة مرة أخرى.",
     "IncompatibleChange_Continue": "متابعة",
     "DeveloperRulesLabel": "قواعد المطوّر",
     "RevenueShareChanged_Dismiss": "تجاهُل",
@@ -6361,26 +6473,22 @@
     "RevenueShareChanged_LearnMore": "معرفة المزيد",
     "LinkText": "الرابط",
     "ExternalContentBrandsDisagree_Ok": "موافق",
+    "ExternalContentHasNoBrand_Ok": "حسنًا",
     "IncompatibleChange_Ok": "موافق",
     "MainProjectHasUnreadableExternalContent_Ok": "موافق",
     "RequiredBrandUnavailable_Ok": "موافق",
-    "SourceDependencyHasBrand_Ok": "موافق",
-    "SourceDependencyHasUnreadableExternalContent_Ok": "موافق",
-    "SourceDependencyReferencesExternalContentWithBrand_Ok": "موافق",
+    "UsesSourceProjects_Ok": "حسنًا",
     "CreationAccessPrompt_CreateRestricted": "تخضع المشاريع التي تستخدم محتوى {0} لإرشادات محتوى محدّدة، بالإضافة إلى قواعد مختلفة لمدفوعات حجم التفاعل المحتملة.\n\nللوصول إلى هذا المحتوى، يلزمك التسجيل في برنامج مبدعي الجزر والموافقة على الشروط والأحكام الخاصة باستخدام هذه العلامة التجارية.",
     "SearchBrandsHint": "البحث عن علامات تجارية...",
     "NoBrandSelected": "تحديد علامة تجارية لمعرفة ما تتضمنه.",
-    "SourceDependencyHasUnreadableExternalContent_Message": "تعذّر التحقّق من وجود علامة تجاريّة في المحتوى الذي تشير إليه هذه المشروعات:‎\n{0}\n\nقد تتعارض إضافة علامة تجاريّة الآن مع علامة تجاريّة مستخدمة بالفعل. يُرجى إعادة فتح المشروع حتّى يكتمل تحميل المحتوى المشار إليه، ثمّ المحاولة مرّة أخرى.",
     "ExternalContentBrandsDisagree_Message": "يستخدم المحتوى الذي يشير إليه هذا المشروع أكثر من علامة تجاريّة واحدة:‎\n{0}\n\nلا يمكن للمشروع استخدام سوى علامة تجاريّة واحدة، لذا لا توجد علامة تجاريّة تتوافق معها جميعًا. يُرجى إزالة أحد هذه المراجع، ثمّ المحاولة مرّة أخرى.",
     "RequiredBrandUnavailable_Message": "يستخدم المحتوى الذي يشير إليه هذا المشروع العلامة التجاريّة {0}، لذا سيتعيّن على هذا المشروع استخدامها أيضًا. لا يمكن إضافة تلك العلامة التجاريّة إلى مشروع هنا.‎\n\nيُرجى إزالة المرجع إلى ذلك المحتوى، ثمّ المحاولة مرّة أخرى.",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Several": "تشير هذه المشروعات إلى محتوى بعلامات تجاريّة خاصّة بها، لذا يحتاج كلّ منها أيضًا إلى علامة تجاريّة:‎\n{0}\n\nإضافة علامة تجاريّة إلى أكثر من مشروع واحد في الوقت نفسه غير مدعومة بعد. يُرجى فتح كلّ منها بمفرده وإضافة العلامة التجاريّة إليه، ثمّ إعادة فتح هذا المشروع.",
     "MainProjectHasUnreadableExternalContent_Message": "تعذّر التحقّق من وجود علامة تجاريّة في هذه المشروعات المشار إليها:‎\n{0}\n\nقد تتعارض إضافة علامة تجاريّة الآن مع علامة تجاريّة مستخدمة بالفعل. يُرجى إعادة فتح المشروع حتّى يكتمل تحميل المحتوى المشار إليه، ثمّ المحاولة مرّة أخرى.",
-    "SourceDependencyHasBrand_Message": "يعتمد هذا المشروع على مشاريع تستخدم العلامة التجارية {0}:\n{1}\n\nلا يتوفر حاليًا دعم إضافة العلامات التجارية عندما يستخدم أحد المشاريع التي يعتمد عليها هذا المشروع علامة تجارية.يُرجى حل هذا الاعتماد أولًا، ثم إعادة المحاولة.",
     "IncompatibleChange_Unknown": "لدى هذا المشروع واجهة برمجة تطبيقات عامّة، وقد تعذّر التحقّق ممّا إذا كان منشورًا. إذا كان منشورًا، فقد تؤدّي إضافة علامة تجاريّة إلى تعطّل المشروعات التي تشير إليه.‎\n\nهل تريد المتابعة؟",
     "IncompatibleChange_Published": "هذا المشروع منشور بواجهة برمجة تطبيقات عامّة، لذا قد تكون مشروعات أخرى تشير إليه بالفعل. ستؤدّي إضافة علامة تجاريّة إلى تعطّلها.",
     "RevenueShareChanged_Body": "يتضمن هذا المشروع الآن أصولًا ذات علامة تجارية.يتم تعديل حصة الإيرادات.",
-    "RevenueShareChanged_Title": "ستتغير حصتك من الإيرادات",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Single": "يشير {0} إلى محتوى بعلامة تجاريّة خاصّة به، لذا يحتاج هو أيضًا إلى علامة تجاريّة. إضافة علامة تجاريّة إلى أكثر من مشروع واحد في الوقت نفسه غير مدعومة بعد.‎\n\nيُرجى فتح {0} بمفرده وإضافة العلامة التجاريّة إليه، ثمّ إعادة فتح هذا المشروع."
+    "UsesSourceProjects_Message": "يستخدم هذا المشروع هذه المشاريع:\n{0}\n\nلا يمكن للمشروع ذي العلامة التجارية استخدام إلا المشاريع التي تحمل نفس العلامة التجارية، ولا يتم دعم إضافة علامة تجارية إلى أكثر من مشروع واحد في الوقت نفسه حتى الآن. افتح كل واحد منها على حدة وأضف العلامة التجارية هناك، ثم أعد فتح هذا المشروع لإدراجه ضمن العلامة التجارية نفسها.",
+    "RevenueShareChanged_Title": "ستتغير حصتك من الإيرادات"
   },
   "ValkyrieFortniteAliasGenerator": {
     "UEFNFolder.AI": "الذكاء الاصطناعي",
@@ -6408,8 +6516,12 @@
     "UEFNFolder.Vehicle": "مركبة",
     "GenerateWeaponAliases.DisplayNameWithRarityFmt": "{0} L{1}"
   },
+  "ValkyrieFortniteBrandRules": {
+    "NoBrand": "Fortnite (بدون علامة تجارية)"
+  },
   "ValkyrieFortniteCharacterTemplateDetailCustomization": {
-    "DropdownLockedDuringPIE": "القائمة المنسدلة مقفلة أثناء جلسة اللعبة، ويُرجى إيقاف الجلسة لتغيير القيمة."
+    "Description": "Players spawn as the Fort Player Character, which has a Scene Graph entity you can customize with components and values. Your own fort_player_character entity prefabs also appear in this list.",
+    "DropdownLockedDuringPIE": "The character template used by players in this experience.\nThis setting is locked while a game session is running. End the session to change it."
   },
   "ValkyrieFortniteEditor": {
     "ValkyrieNoBuildIdOverride": "-BuildIdOverride=<Your Unique Number> مطلوب في سطر الأوامر أو تعيينه كمتغيّر وحدة تحكّم لتشغيل العميل والخادم المحليَّين والاتصال بهما!",
@@ -6454,6 +6566,7 @@
     "PrepareProjectSourceDataForUpload.BuildNavigation": "جارٍ بناء التجوال...",
     "UploadProject.ValidationSession_CheckVerseAssetChanges": "يتم التحقّق من أصول Verse...",
     "UploadProjects.ValidationSession_Reconnect": "جارٍ التحقق من الاتصال بجلسة التحرير...",
+    "PrepareProjectSourceDataForUpload.UpdateOutdatedLandscapes": "جارٍ التحقق من التضاريس...",
     "UploadProjects.ValidationSession_AwaitUpdateCheck": "جارٍ التحقق من الخدمات...",
     "UploadProjects.ValidationSession_AwaitLaunchSession": "جارٍ الاتصال بجلسة التحرير...",
     "UploadProjects.ConnectionLost": "فُقد الاتصال بجلسة التحرير.",
@@ -6476,6 +6589,7 @@
     "PrepareProjectSourceDataForUpload.MapOutsideMainProjectNoDefaultMap": "الخريطة {0} ليست في المشروع الرئيسيّ، ولا يحتوي المشروع الرئيسيّ على خريطة افتراضيّة لتشغيلها.",
     "PrepareProjectSourceDataForUpload.MapOutsideMainProject": "الخريطة {0} ليست في المشروع الرئيسيّ. يتم تشغيل {1} بدلًا منها.",
     "UploadProjectError.StopGameNotConnected": "غير متصل بجلسة التحرير.",
+    "OutdatedLandscapeWarningDialog.Title": "تضاريس قديمة",
     "PrepareProjectSourceDataForUpload.CleanupLevel": "جارٍ تجهيز المرحلة...",
     "UploadProject.UploadToEditSessionForks": "جارٍ الإرسال إلى التفرع {0}...",
     "UploadProject.ValidationSession_VerseHotReload": "جارٍ إعادة تحميل كود Verse...",
@@ -6486,12 +6600,14 @@
     "UploadProject.ValidationSession_StoreSnapshot": "جارٍ حفظ لقطة المشروع...",
     "UploadProjects.PushChangesRequired": "يتطلب كود Verse الجديد تهيئة المحتوى للتأكّد من وجود جميع الأصول.",
     "UploadProjects.StopGameTimeout": "انتهت مهلة محاولة إيقاف اللعبة.",
+    "OutdatedLandscapeWarningDialog.Button": "تحديث",
     "UploadProjectsStart": "تحميل المشاريع",
     "PrepareProjectSourceDataForUpload.FixMissingGameFeatureData": "التحقق من بيانات ميزة اللعبة...",
     "PrepareUploadProject.Error.ValidationFailed": "فشل التحقق",
     "UploadProject.Error.NoEditSession": "فشل إعادة التحميل السريع لـ Verse",
     "UploadProject.Error.VerseHotReloadFailed": "فشل إعادة التحميل السريع لـ Verse",
     "UploadProjectError.LoggedOut": "تمّ تسجيل خروجك",
+    "OutdatedLandscapeWarningDialog.Message": "أصول التضاريس الخاصة بك قديمة. قبل أن تتمكن من تحديث هذا المشروع، تحتاج إلى تحديثها وحفظها.",
     "UploadProject.Error.FailUploadToEditSessionForkWithReason": "{0}\n{1}"
   },
   "ValkyrieFortniteEditorInsightsMenu": {
@@ -6518,6 +6634,7 @@
   "ValkyrieFortniteEditorToolbarMenus": {
     "ValkyrieMemorySamplingInProgress_ToolTip": "حساب الذاكرة قيد التقدم بالفعل.",
     "FullRecookButtonToolTip": "إعادة التهيئة الكاملة عملية بطيئة وستعيد بناء مشروعك من الصفر.",
+    "PushToForkUploadInProgressTooltip": "جارٍ تحميل المشروع. انتظر حتى ينتهي التحميل لتتمكن من الإرسال إلى التفرّع.",
     "StopActionToolTipRefreshRequired": "التحديث مطلوب، يجب عليك دفع التغييرات الخاصة بك لتتمكن من إنهاء اللعبة.",
     "StartActionToolTipRefreshRequired": "التحديث مطلوب، يجب عليك دفع التغييرات الخاصة بك لتتمكن من بدء اللعبة.",
     "ValkyrieAccountSection.Label": "حساب",
@@ -6544,7 +6661,6 @@
     "GameFeatureSetSettingsToolTip": "إعدادات العلامة التجارية",
     "BrandedContent": "محتوى ذو علامة تجارية",
     "MemorySamplingDialog.ConfirmButton": "حساب الذاكرة",
-    "ValkyrieStatusBoxMemorySamplerInProgress": "جارٍ حساب الذاكرة...",
     "PlayerListCameraBookmarksSectionHeader": "الإشارات المرجعية للكاميرا",
     "ValkyrieRelaunchSEWServerLabelBadCmdLine": "لا يمكن إعادة تشغيل {0} لأنها لم تُشغَّل مرة واحدة بعد لتوفير سطر الأوامر.",
     "ValkyrieRelaunchSEWServerLabelBadRunning": "لا يمكن إعادة تشغيل {0} لأنّه قيد التشغيل بالفعل.",
@@ -6618,7 +6734,7 @@
     "ValkyrieLaunchClientAndServerOnPlay_Tooltip": "بدء تشغيل عميل وخادم Fortnite كلما نقرت على زر الاختبار لأول مرة!",
     "ValkyrieAutoLaunchClient_ToolTip": "بدء تشغيل عميل Fortnite كلما نقرت على زر الاختبار لأول مرة!",
     "ValkyrieLaunchServers_Tooltip": "بدء تشغيل خادم (خوادم) Fortnite ",
-    "ValkyrieMemorySampler": "إطلاق حساب الذاكرة",
+    "ValkyrieLaunchMemoryCalculation": "إطلاق حساب الذاكرة",
     "ValkyrieLaunchServers": "بدء تشغيل الخادم (الخوادم)",
     "LaunchSessionButtonLabel": "إطلاق الجلسة",
     "UploadingStatusBox": "تشغيل الجلسة",
@@ -6634,21 +6750,18 @@
     "LogoutAccount": "تسجيل الخروج {0}",
     "ManageTeam_ToolTip": "إدارة فريق",
     "ManageTeam": "إدارة فريق...",
+    "ValkyrieMemorySampler": "ذاكرة الخريطة",
     "MemorySamplingDialog.Title": "حساب الذاكرة",
-    "PushChangesButtonToolTip_MemorySamplerInProgress": "حساب الذاكرة قيد التقدم.",
-    "StartActionToolTipMemorySamplerInProgress": "حساب الذاكرة قيد التقدم.",
-    "MemoryCalculationUploadFailed": "فشل حساب الذاكرة لتعذر رفع المشروع",
-    "MemoryCalculationUploadCanceled": "تمّ إلغاء حساب الذاكرة",
     "MobilePreview_MenuEntry": "معاينة الجوال (هذا الكمبيوتر)",
     "ValkyriePlaySubMenuMonitorPerformance": "مراقبة الأداء",
     "ValkyrieNavmeshPreview": "معاينة شبكة التجوال",
     "PlayStatusWidget_NoAccountEditorSubsystem": "لم يعثر على AccountEditorSubsystem",
     "PlayerListNoConnectedUsers": "لا يوجد مستخدمون متصلون",
-    "UploadToForkSelectForkTooltip": "No fork is active. Select a fork to be able to push to it.",
+    "PushToForkSelectForkTooltip": "لا يوجد تفرّع نشط. تحديد تفرّع لتتمكن من الدفع إليه.",
     "NoPlayersConnected.Label": "لا يوجد لاعبين متصلين",
     "NoPlayersConnected.Tooltip": "لا يوجد لاعبين متصلين بالنقل الآني",
-    "UploadToForkNoProjectNoForkTooltip": "No project is open. Open a project and select a fork to be able to push it.",
-    "UploadToForkNoProjectTooltip": "No project is open. Open a project to be able to push it to the active fork.",
+    "PushToForkNoProjectNoForkTooltip": "لا يوجد مشروع مفتوح. افتح مشروعًا وحدد تفرّعًا لتتمكن من دفعه.",
+    "PushToForkNoProjectTooltip": "لا يوجد مشروع مفتوح. افتح مشروعًا لتتمكن من دفعه إلى التفرّع النشط.",
     "ResetProjectBindingsConfirmation.No": "لا، اتركه كما هو",
     "PlayStatusWidget_NotConnected": "غير متصل",
     "PlayerListNotConnected": "غير متصل بالجلسة",
@@ -6659,6 +6772,7 @@
     "OpenEditListOnLaunch": "فتح قائمة التحرير عند التشغيل",
     "EpicDeveloperAssistant_ToolTip": "افتح الأداة المساعدة للمطورين من Epic لاستخدام {0}",
     "OpenGameViewButton": "فتح عرض اللعبة",
+    "ValkyrieMemorySampler_ToolTip": "افتح ذاكرة الخريطة لمعرفة الأصول التي تستهلك أكبر قدر من الذاكرة.",
     "ValkyrieNeedBrowseCSProject_ToolTip": "افتح مشروعًا لإلغاء قفل هذا الإجراء.",
     "ValkyrieNeedBrowseEpicenterProject_ToolTip": "افتح مشروعًا لإلغاء قفل هذا الإجراء.",
     "LaunchSessionButtonToolTip": "افتح جلسة من أجل لعب اللعبة",
@@ -6673,7 +6787,6 @@
     "ValkyrieTryPurgeUserScratchStorage_Failed": "تعذّر تنفيذ العملية، مع وجود أخطاء، يُرجى مراجعة سجل المخرجات للاطلاع على التفاصيل",
     "ValkyriePlaySubMenuRegularOperationsSection": "عمليات",
     "ValkyrieProjectSubMenuOptimizationSection": "تحسين",
-    "OutdatedLandscapeWarningDialog.Title": "تضاريس قديمة",
     "ValkyriePlaySubMenuPerformanceSection": "الأداء",
     "ValkyriePersistSEWSandboxLabel": "حفظ وضع اللعب الحر",
     "ValkyriePlaySubMenuPlatformOptionsSection": "المنصة",
@@ -6766,8 +6879,13 @@
     "TeleportLabel": "نقل آني",
     "PlayerListConnectedPlayersSubMenuTeleportPlayer": "نقل اللاعب آنيًا إلى...",
     "Teleport.Tooltip": "ينقل اللاعب المتصل آنيًا إلى الموقع الذي تم النقر عليه",
+    "ActiveForkLockedByProjectOperation": "لا يمكن تغيير التفرع النشط أثناء سير عملية المشروع (إنشاء، فتح، إغلاق).",
+    "ActiveForkLockedByUpload": "لا يمكن تغيير التفرع النشط أثناء تقدم تحميل المشروع. انتظر حتى ينتهي التحميل لتحديد تفرع.",
+    "ActiveForkLockedBySession": "لا يمكن تغيير التفرع النشط أثناء تشغيل الجلسة. إنهاء الجلسة لتحديد تفرع.",
     "PushChangesButtonToolTip_VerseAssetsNeedCook": "يتطلب رمز الآية الجديد تهيئة المحتوى للتأكد من وجود جميع الأصول.",
+    "PushToForkSessionBusyTooltip": "الجلسة تقوم بتحميل المحتوى. انتظر حتى ينتهي لتتمكن من الدفع إلى التفرع.",
     "ExitSession.Confirm": "هناك {0}|plural(zero=من الموجودين,one=من الموجودين,two=من الموجودين,few=من الموجودين,many=من الموجودين,other=من الموجودين) {0} الآخرين {0}|plural(zero=من الاعبين,one=من الاعبين,two=من الاعبين,few=من الاعبين,many=من الاعبين,other=من الاعبين) في الجلسة الحالية. هل أنت متأكد من أنك تريد الخروج؟",
+    "PushToForkForkNotAllowedTooltip": "لا يمكن لهذا الحساب الإرسال إلى التفرع النشط \"{0}\". حدد تفرعًا آخر لتتمكن من الإرسال.",
     "BookmarkNotSet": "خانة الإشارة المرجعية هذه فارغة أو ليست إشارة مرجعية لكاميرا ثلاثية الأبعاد",
     "ValkyriePurgeUserScratchStorage_ConfirmationMessage": "تمسح هذه العملية ذاكرة التخزين المؤقت للملفات المصدرية لجميع مشروعاتك على السحابة.في المرة التالية التي تبدأ فيها جلسة أو تدفع التغييرات لكل مشروع من مشروعاتك، سيستغرق رفع المشروع وقتًا أطول أثناء إعادة تعبئة ذاكرة التخزين المؤقت.",
     "ChangeBrand_ToolTip_Unbranded": "لا توجد علامة تجارية لتغييرها في هذا المشروع. أضِف علامة تجارية من قائمة إضافة في مستعرض المحتويات ضمن المحتوى ذي العلامة التجارية.",
@@ -6780,7 +6898,6 @@
     "Play.Error.Title": "‏‏تعذر التشغيل",
     "Refresh.Error.Title": "‏‏تعذر التحديث",
     "ValkyrieFortniteEditor": "Unreal Editor الخاص بـ Fortnite",
-    "OutdatedLandscapeWarningDialog.Button": "تحديث",
     "ConfirmProviderChangeDialogTitle": "تحديث مزود Revision Control.",
     "ConfirmProviderChangeDialog_UpdateSettingsText": "تحديث الإعدادات",
     "CreateBuild.UploadButton": "تحميل",
@@ -6801,13 +6918,14 @@
     "UtilityMenu_ToolTip": "إجراءات الأداة المساعدة وأدواتها لتسريع التطوير.",
     "ValkyrieValidateProject_MenuEntry": "التحقق من صحة المشروع",
     "ValkyrieValidateProject_MenuEntry_ToolTip": "التحقق من صحة المشاريع المفتوحة",
+    "RefreshVerse.Unavailable": "لا يمكن إرسال تغييرات Verse بمفردها الآن؛ استخدم إرسال التغييرات بدلاً من ذلك.",
     "PushVerseChangesButtonToolTip": "سيتم دفع تغييرات كود Verse التي أجريتها مباشرةً إلى الخادم دون تحديث خدمة المحتوى",
     "VkCompatibilityChangelistLabel": "VkCompatibilityChangelist",
     "CreateBuild.ToolTip.Error.BuildInProgress": "انتظر حتى ينتهي التحميل الحالي قبل البدء في تحميل آخر...",
     "ValkyrieMemorySamplingBuildInProgress_ToolTip": "انتظر حتى ينتهي التحميل الحالي قبل البدء في تحميل آخر...",
     "ConfirmProviderChangeDialogMessage": "تحذير: سيؤثر تغيير أو تعطيل مزوّد Revision Control الافتراضي على إعدادات المشروع العامة وجميع المشاركين. هل أنت متأكد من رغبتك في تحديث إعدادات المزوّد؟",
     "ResetProjectBindingsConfirmation.Yes": "نعم، غير المشروع",
-    "UploadToForkNotLoggedInTooltip": "You are not logged in. Log in to be able to push to a fork.",
+    "PushToForkNotLoggedInTooltip": "أنت غير مسجل الدخول. يجب تسجيل الدخول لتتمكن من الإرسال إلى التفرع.",
     "PushChangesButtonTooltip_LiveEditRefresh": "لقد أجريت {0} {0}|plural(zero=من التغييرات, one=من التغييرات, two=من التغييرات, few=من التغييرات, many=من التغييرات, other=من التغييرات) والتي تتطلب استخدام «دفع التغييرات» لتحديث الجلسة. تحقّق من قائمة التحرير لعرض هذه التغييرات.",
     "ValkyrieTryPurgeUserScratchStorage_Offline": "يجب تسجيل الدخول لإجراء تلك العملية",
     "CannotShareTooltip": "عليك تسجيل الدخول لمشاركة المشروع مع فريق",
@@ -6815,7 +6933,6 @@
     "ValkyrieMemorySamplingNeedLogin_ToolTip": "يجب تسجيل الدخول لتشغيل حساب الذاكرة.",
     "ValkyrieNeedProjectPlayAction_ToolTip": "يجب عليك إنشاء مشروع أو تحميله لتتمكن من اللعب.",
     "ValkyrieNeedLogin_ToolTip": "تحتاج إلى تسجيل الدخول لتتمكن من اللعب.",
-    "OutdatedLandscapeWarningDialog.Message": "أصول التضاريس الخاصة بك غير محدثة. قبل أن تتمكن من نشر هذه الجزيرة إلى بوابة المبدع، يجب عليك تحديثها وحفظها.",
     "ValkyrieBrowseEpicenterProjectNeedsVersePath_ToolTip": "لا يحتوي مشروعك على مسار Verse بعد، لذا يتعذّر على Epicenter العثور عليه.",
     "PushChangesButtonVerseTooltip": "تم جمع آخر Verse بنجاح وجاهز للإرسال.",
     "ValkyrieFortniteEditorMenuCommon_FailedToCreateSessionError": "{0}\n\nالواجهة الخلفية الخاصة بك: {1}\nالإصدار الخاص بك: {2}\nالمنطقة: {3}",
@@ -6841,8 +6958,6 @@
   "ValkyrieFortniteProjectBrandResolver": {
     "BrandSeparator": "، ",
     "NameSeparator": "، ",
-    "UnbrandedAncestorsExplanation": "يشير مشروع بدون علامة تجاريّة إلى مشروعات ذات علامات تجاريّة، سواء مباشرة أو عبر مشروعات أخرى. يحتاج إلى علامة تجاريّة مطابقة.",
-    "RoleBrandedUnderBlank": "يحتاج العنصر السلف إلى علامة تجاريّة",
     "BrandUnreadable": "علامة تجاريّة غير معروفة",
     "ExternalBrandUnknown": "علامة تجاريّة غير معروفة",
     "DataLossWarning": "قد يؤدّي تغيير العلامة التجاريّة أو إزالتها إلى توقّف تحميل بعض الأصول. قد يؤدّي الحفظ في أثناء غياب تلك الأصول إلى إزالة مراجع مشروعك إليها نهائيًّا.",
@@ -6862,9 +6977,6 @@
     "Apply": "إصلاح المشروع",
     "OpenWithoutFixesBack": "رجوع",
     "RiskOnNode": "قد يعطّل مشروعات أخرى",
-    "RoleBlankAboveBranded": "يحتاج إلى علامة تجاريّة",
-    "BrandNone": "بدون علامة تجاريّة",
-    "TargetBrandNone": "بدون علامة تجاريّة",
     "NoProjectVersePath": "لم يتم تعيين مسار Verse",
     "RepairNoContentRemoved": "لم تتمّ إزالة أيّ محتوى",
     "RepairPossibleContentLoss": "فقدان محتمل للمحتوى",
@@ -6880,7 +6992,7 @@
     "GraphFitTooltip": "عرض المخطّط بالكامل. يمكنك أيضًا النقر نقرًا مزدوجًا على المخطّط.",
     "SourceBadge": "المصدر",
     "SourceTypeTooltip": "المشروع المصدر: الواصف الخاص به متاح للإصلاح.",
-    "DisagreementExplanation": "يحتوي هذا التسلسل الهرميّ على علامات تجاريّة مختلفة. يجب أن تستخدم كلّ المشروعات ذات العلامات التجاريّة في التسلسل الهرميّ العلامة التجاريّة نفسها.",
+    "DisagreementExplanation": "يحتوي هذا التسلسل الهرمي على علامات تجارية مختلفة. يجب أن يستخدم كل مشروع في التسلسل الهرمي نفس العلامة التجارية، وتُعد Fortnite (بدون علامة تجارية) علامة تجارية خاصة بها.",
     "CompatibilityPublished": "قد يكون هذا تغييرًا غير متوافق مع الإصدارات السابقة لأي شيء يعتمد على {Projects}، حيث {Count}|plural(zero=يتم نشره, one=يتم نشره, two=يتم نشرهما, few=يتم نشرها, many=يتم نشرها, other=يتم نشرها) مباشرة خلف واجهة برمجة تطبيقات عامة.",
     "NoDataLoss": "يضيف هذا الخيار إمكانيّة الوصول إلى العلامة التجاريّة من دون إزالة إمكانيّة الوصول إلى الأصول التي تستخدمها مشروعاتك بالفعل.",
     "ResolverHeadline": "يحتوي هذا المشروع على تعارضات بين العلامات التجاريّة",
@@ -6895,7 +7007,6 @@
     "GraphFitZoom": "تكبير/تصغير {0}",
     "ConflictToolTip": "{0}\n\n{1}",
     "RepairToolTip": "{0}\n\n{1}",
-    "UnbrandedAncestorsBody": "{0} من المشروعات غير المرتبطة بعلامة تجارية {0}|plural(zero= تشير إلى, one=تشير إلى, two=تشير إلى, few=تشير إلى, many=تشير إلى, other=تشير إلى) مشروعات مرتبطة بعلامة تجارية",
     "BrandTransition": "{0} → {1}",
     "CompatibilityUnconfirmed": "{Projects} {Count}|plural(zero=تعلن, one=يعلن, two=يعلنان, few=تعلن, many=تعلن, other=تعلن) عن واجهة برمجة تطبيقات عامة، ولم نتمكن من التأكّد مما إذا {Count}|plural(zero=كانت, one=كان, two=كانا, few=كانت, many=كانت, other=كانت) منشورة مباشرة، لذا قد يكون هذا تغييرًا غير متوافق مع الإصدارات السابقة."
   },
@@ -6922,7 +7033,7 @@
   "ValkyrieFortniteReferenceBrandCheck": {
     "ProjectName": "'{0}'",
     "ProjectWithBrand": "'{0}' ({1})",
-    "ExternalBrandMismatch": "'{0}' يستخدم {1}، لكنّ المحتوى الذي يشير إليه يستخدم {2}. يجب أن يستخدم المشروع الذي يشير إلى محتوى ذي علامة تجاريّة العلامة التجاريّة نفسها.",
+    "ExternalBrandMismatch": "'{0}' يستخدم {1}، ولكن المحتوى الذي يشير إليه يستخدم {2}. يجب أن يستخدم المشروع نفس العلامة التجارية للمحتوى الذي يشير إليه، وتعتبر Fortnite (بدون علامة تجارية) علامة تجارية خاصة بها.",
     "BrandSeparator": "، ",
     "NameSeparator": "، ",
     "ChangeBrand": "تغيير العلامة التجارية...",
@@ -6937,10 +7048,8 @@
     "ReopenProject": "إعادة فتح المشروع",
     "ReviewSourceRepairs": "يتم إعادة فتح المشروع لمراجعة الإصلاحات المتاحة.",
     "UnreadableHierarchy": "تعذّرت قراءة التسلسل الهرميّ للمشروع.",
-    "SourceBrandsDisagree": "تستخدم هذه المشروعات علامات تجاريّة مختلفة: {0}. يجب أن يستخدم كلّ مشروع ذي علامة تجاريّة العلامة التجاريّة نفسها.",
-    "ReferenceMessage": "لقد أضفت '‎{0}‎' إلى '‎{1}‎'. يواجه التسلسل الهرميّ للمشروع المشكلة التالية في العلامة التجاريّة:‎\n\n{2}\n\n{3}\n\nلن تؤدّي إزالة المرجع المضاف حديثًا إلى حلّ التعارضات الموجودة مسبقًا. قد يؤدّي الاحتفاظ بهذا المرجع إلى منع تحميل بعض الأصول. قد تؤدّي إزالته أيضًا إلى فقدان أصول تستخدم محتواه بالفعل. قد يؤدّي الحفظ أثناء فقدان الأصول إلى إزالة مراجع مشروعك إليها بشكل دائم.",
-    "NoBrand": "بدون علامة تجاريّة",
-    "SourceUnbrandedAncestors": "{0} {1}|plural(zero=ليس لها, one=ليس له, two=ليس لهما, few=ليس لها, many=ليس لها, other=ليس لها) علامة تجارية، {1}|plural(zero=ولكنها تشير, one=ولكنه يشير, two=ولكنهما يشيران, few=ولكنها تشير, many=ولكنها تشير, other=ولكنها تشير) إلى مشروعات مرتبطة بعلامة تجارية: {2}. لا يمكن لمشروع بدون علامة تجاريّة أن يشير إلى مشروع ذي علامة تجاريّة."
+    "SourceBrandsDisagree": "تستخدم هذه المشاريع علامات تجارية مختلفة: {0}. يجب أن يستخدم كل مشروع نفس العلامة التجارية، وتُعد Fortnite (بدون علامة تجارية) علامة تجارية خاصة بها.",
+    "ReferenceMessage": "لقد أضفت '‎{0}‎' إلى '‎{1}‎'. يواجه التسلسل الهرميّ للمشروع المشكلة التالية في العلامة التجاريّة:‎\n\n{2}\n\n{3}\n\nلن تؤدّي إزالة المرجع المضاف حديثًا إلى حلّ التعارضات الموجودة مسبقًا. قد يؤدّي الاحتفاظ بهذا المرجع إلى منع تحميل بعض الأصول. قد تؤدّي إزالته أيضًا إلى فقدان أصول تستخدم محتواه بالفعل. قد يؤدّي الحفظ أثناء فقدان الأصول إلى إزالة مراجع مشروعك إليها بشكل دائم."
   },
   "ValkyrieFortniteSwitchBrand": {
     "NoBrandToSwitchAdd": "إضافة محتوى ذي علامة تجارية",
@@ -6955,7 +7064,7 @@
     "IncompatibleChangeTitle": "تغيير العلامة التجارية",
     "InvalidHierarchy_Title": "تغيير العلامة التجارية",
     "NoTargetBrand": "يتم اختيار علامة تجارية مستهدفة للتحقق من التوافق.",
-    "RequiredByExternalContent": "يستخدم المحتوى الذي يشير إليه هذا المشروع العلامة التجاريّة {0}، لذا يجب على هذا المشروع استخدامها أيضًا. لاختيار علامة تجاريّة مختلفة، يُرجى الحصول على المصدر لجميع المشاريع المشار إليها التي تستخدم علامة تجاريّة، حتّى يمكن تغيير علاماتها التجاريّة إلى جانب العلامة التجاريّة لهذا المشروع.",
+    "RequiredByExternalContent": "يستخدم المحتوى الذي يشير إليه هذا المشروع {0}، لذا يجب على هذا المشروع استخدامه أيضًا. لاختيار علامة تجارية مختلفة، احصل على المصدر لكل مشروع مشار إليه، حتى يمكن تغييرها مع هذا المشروع.",
     "IncompatibleChangeContinue": "متابعة",
     "BrandReloadFailed": "تعذّر تغيير العلامة التجاريّة",
     "CompatibilityUnavailable": "تعذّر التحقق من توافق هذه العلامة التجارية.يتم استخدام زر التحديث للمحاولة مجدّدًا.",
@@ -7379,15 +7488,24 @@
   "ValkyrieProjectDependencies": {
     "AddReferencedContent": "إضافة المحتوى المشار إليه",
     "AddReferencedContentToolTip": "إضافة المحتوى المرجعي إلى المشروع",
+    "AdvancedSection": "متقدّم",
+    "ForceDependencyCancelButton": "إلغاء",
     "CloseReferenceContentSourceProjectLabel": "إغلاق مصدر المحتوى",
     "CloseReferenceContentSourceProjectToolTip": "إغلاق المشروع المصدر واستبداله بالمحتوى المهيّأ الذي تمّ تنزيله من التفرع النشط أو مباشر",
     "CopyVersePathLabel": "نسخ مسار Verse",
     "CopyVersePathToolTip": "نسخ مسارات محتوى Verse إلى الحافظة",
+    "ForceDependencyConfirmMessage": "يتم اكتشاف الاعتمادات عادةً من الأصول وكود Verse الذي يشير إلى المحتوى.فرض الاعتماد يجعل \"{ProjectTitle}\" يعتمد على \"{ContentTitle}\"، حتى عندما لا يشير إليه أي شيء. هذه حالة استثنائية.\n\nفرض الاعتماد؟",
     "OpenDocsUrlLabel": "الوثائق",
     "EditSection": "تحرير",
+    "ForceDependencyConfirmButton": "فرض الاعتماد",
+    "ForceDependencyConfirmTitle": "فرض الاعتماد",
+    "ForceDependencyLabel": "فرض الاعتماد",
+    "ForcedDependencyBadge": "تم فرض الاعتماد",
+    "ForceDependencyToolTip": "اجعل هذا المشروع يعتمد على هذا المحتوى، حتى في حالة عدم وجود أصل أو كود Verse يشير إليه.\nيتم اكتشاف الاعتمادات عادةً من المراجع؛ يتم فرض واحد فقط للمحتوى الذي يجب أن يكون موجودًا في وقت التشغيل دون الإشارة إليه.",
     "OpenReferenceContentSourceProjectLabel": "فتح محتوى المصدر",
     "OpenDocsUrlToolTip": "فتح التوثيق عبر الإنترنت للمحتوى المرجعي ({0})",
     "ProjectSection": "مشروع",
+    "ForcedDependencyBadgeToolTip": "يعتمد المشروع على هذا المحتوى حتى عندما لا يشير إليه أي شيء (راجع فرض الاعتماد في القائمة)",
     "RemoveReferencedContentLabel": "إزالة المحتوى المشار إليه",
     "RemoveReferencedContentToolTip": "إزالة المحتوى المرجعي من المشروع",
     "OpenReferenceContentSourceProjectToolTip": "يُرجى استبدال المحتوى المهيّأ الذي تمّ تنزيله بالمحتوى المصدر"
@@ -7481,6 +7599,7 @@
     "VkProjectVersionUpgrade": "إصدار هذا المشروع{0}هو{1}، لكن إصدار المحرك هو {2}\n\nيمكنك فتح هذا المشروع، ولكن سيحدث إصدار المشروع إذا قمت بالحفظ\nسيمنعك هذا من فتحه في إصدارات المحرك السابقة\n\nهل ترغب في الاستمرار؟",
     "NullProjectDuringPluginLoad": "أصبح أحد المشاريع غير صالح أثناء تحميل الأداة الإضافية",
     "ChangeActiveFork.ProjectOperationInProgress": "هناك مشروع قيد الفتح أو الإغلاق أو الإنشاء. حاول مرة أخرى بمجرد الانتهاء.",
+    "ChangeActiveFork.NoPromptEditSession": "هناك جلسة قيد التشغيل. إنهاء ذلك قبل تغيير التفرع.",
     "OpenProject.SetActiveFork": "جارٍ تفعيل التفرّع...",
     "MultiProjectSameRevisionControl": "يجب أن تحتوي جميع المشاريع المفتوحة على نفس إعدادات متحكم المراجعة",
     "Provision.OptProjectIdConflict": "معرّف المشروع {0} المقدّم من المستدعي قيد الاستخدام بالفعل في خدمة المحتوى",
@@ -7565,11 +7684,13 @@
     "CreateProject.ProvisionContentService": "جارٍ حجز المشروع في خدمة المحتوى...",
     "OpenProject.ScanningAssets": "جارٍ فحص أصول المشروع...",
     "ShowMessageLogHyperlink": "عرض سجل الإخراجات",
+    "ChangeActiveFork.NoPromptUnsavedAssets": "تحتوي بعض الأصول على تغييرات غير محفوظة. احفظها أو تخلص منها قبل تغيير التفرع.",
     "ChangeActiveFork.ReloadPrompt": "نُزّل بعض المحتوى المشار إليه، وقد يختلف من تفرّع إلى آخر.\n\nسيؤدي تغيير التفرّع إلى إعادة تحميل '{0}' والمحتوى الذي يشير إليه.",
     "SubmitProjectTask": "جارٍ تقديم المشروع '{0}'...",
     "CreateProject.SyncWithContentService": "جاري المزامنة مع خدمة المحتوى...",
     "OpenProject.SyncWithContentService": "جاري المزامنة مع خدمة المحتوى...",
     "CreatePlugin.TemplatePluginDoesntExist": "قالب أدوات إضافية '{0}' غير موجودة",
+    "ChangeActiveFork.ReloadSkipped": "لم يتم إعادة تحميل المشروع لتغيير التفرع: بدأت عملية مشروع أخرى أو تم إغلاق المشروع أولاً.",
     "Deprecated_VModules": "يستخدم هذا المشروع ملف vmodule المهمل التالي{0}:{1}",
     "MissingTemplateProject": "لا يمكن تفريع المشروع إلى {0}. يُطلب مشروع قالب لتنفيذ فرع",
     "ExternalContentUnknownError": "خطأ غير معروف",
@@ -7637,10 +7758,11 @@
     "Error.CookVariantMismatch": "تمّ إرجاع الوحدة النمطيّة {0} على هيئة الناتج ‎{1} رغم تحديد ‎{2}‎.",
     "Error.NoCookArtifactsForPlatform": "لا يتوفّر محتوى مهيّأ لهذه المنصّة.",
     "ProjectSizeTabLabel": "حجم المشروع",
-    "EngineVersionMismatch": "حجم المشروع غير متاح: تمّ إنشاء الوحدة النمطية بالإصدار {RootModuleVersion} باستخدام المحرك '{RootEngineVersion}'، بينما الإصدار الحالي '{CurrentEngineVersion}'. يتم تشغيل الجلسة للتحديث.",
+    "EngineVersionMismatch": "حجم المشروع غير متاح: تمّ إنشاء الوحدة النمطية بالإصدار {ModuleVersion} باستخدام المحرك '{ModuleEngineVersion}'، بينما الإصدار الحالي '{CurrentEngineVersion}'. يتم تشغيل الجلسة للتحديث.",
     "Error.ContentServiceNotAvailable": "خدمة المحتوى غير متاحة.",
     "Error.ModuleMissingFromPackage": "لم تتضمّن حزمة المحتوى المهيّأ الوحدة النمطيّة {0}.",
     "Error.ModuleNotCooked": "أفادت حزمة المحتوى المهيّأ بعدم تهيئة الوحدة النمطيّة {0}.",
+    "Error.NotStaged": "لم يتم إعداد المشروع في جلسة المحرر هذه.",
     "ProjectSizeTabToolTip": "عرض سرد تفصيلي لحجم مشروعك"
   },
   "ValkyrieProjectStagingContext": {
@@ -7965,6 +8087,7 @@
     "GettingDownloadLimitFromServerPlaceholder": "حجم التنزيل: جارٍ الحصول على حد التنزيل من الخادم...",
     "StaleDataPlaceholder": "حجم التنزيل: جارٍ التحديث...",
     "DownloadSizeOtherVersion": "حجم التنزيل: غير متاح لهذا الإصدار",
+    "StagedSizeSourcePlaceholder": "حجم التنزيل: غير متاح أثناء عرض أداة حجم المشروع للبيانات المرحلية",
     "WaitingForCookPlaceholder": "حجم التنزيل: بانتظار إعداد المحتوى المهيأ...",
     "DownloadSizeWithLimitFmt": "حجم التنزيل: {CombinedDownloadSize} / {ProjectDownloadSizeLimit} (الحد الأقصى)",
     "PublishingReport_Experimental": "الميزات التجريبية",
@@ -8044,7 +8167,9 @@
     "ValkyrieRequestManagerEditor_StartingUpdateContent": "جارٍإرسال تحديث المشروع",
     "ValkyrieRequestManagerEditor_StartingUnload": "يبدأ إلغاء تحميل الإصدار القديم",
     "Reset": "تم فقد اتصال الخادم. راجع سجل المخرجات لمعرفة التفاصيل.",
-    "QueryUserSessionIdTokenLoggedOut": "سجّل المستخدم الخروج"
+    "QueryUserSessionIdTokenLoggedOut": "سجّل المستخدم الخروج",
+    "RemoteValidationFailedNoReason": "فشل {0} في التحقق عن بُعد ({1})",
+    "RemoteValidationFailed": "فشل {0} في التحقق عن بُعد: {1} ({2})"
   },
   "ValkyrieResizeTextures": {
     "Texture_Resize": "تغيير حجم بيانات استيراد الأنسجة",

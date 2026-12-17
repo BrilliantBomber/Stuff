@@ -823,7 +823,7 @@
     "SpatialMetricsHistogramCommands": "Histograma",
     "SelectorFileEditorTree": "Árvore do editor de arquivos do seletor",
     "SpatialMetricsViewerCommands": "O visualizador de métricas espaciais.",
-    "MemoryCalculationCommands": "Cálculo de memória do UEFN",
+    "MemoryCalculationCommands": "UEFN Memória do mapa",
     "ValkyrieEditor": "Valkyrie Editor"
   },
   "ConversationGraph": {
@@ -1242,7 +1242,8 @@
   },
   "FNOnlineFrameworkSaveFramework": {
     "InvalidPropertyDeserialization": "Propriedade inválida para desserialização.",
-    "InvalidPropertySerialization": "Propriedade inválida para serialização."
+    "InvalidPropertySerialization": "Propriedade inválida para serialização.",
+    "UnreadableSerializedData": "Stored data could not be deserialized"
   },
   "FProfilerViewModel": {
     "ResetMetricSettingsCache": "Limpar cache de configurações de métricas",
@@ -1303,7 +1304,7 @@
     "ConsoleGroup_DisplayName": "Console",
     "DesktopGroup_DisplayName": "Desktop",
     "DesktopMobilePreviewGroup_DisplayName": "Desktop (pré-visualização para dispositivos móveis)",
-    "MapMemoryBudget": "Orçamento de memória do mapa",
+    "MapMemory": "Memória do mapa",
     "MobileGroup_DisplayName": "Dispositivos móveis",
     "OtherGroup_DisplayName": "Outros",
     "OtherPackageSize": "Outra memória",
@@ -1315,7 +1316,7 @@
     "ServerGroup_DisplayName": "Servidor",
     "ServerSession": "Servidor",
     "PublishMemoryDescription": "O uso de memória estática em cada local amostrado.O mais alto deve ficar abaixo do limite para publicação.",
-    "OtherPackageSize_Desc": "A memória estática usada por ativos que não são cobertos pelos outros tipos, contando para o orçamento de memória do mapa."
+    "OtherPackageSize_Desc": "A memória estática usada por ativos que não são cobertos pelos outros tipos, contando para a memória do mapa."
   },
   "FVkProjectIdVariantDialog": {
     "PromptForProjectIdVariant_DialogTitle": "Inserir ID do projeto",
@@ -2028,6 +2029,64 @@
     "CreateNewOverlay": "Você está adicionando conteúdo de um plugin de funcionalidade de jogo. Deseja criar um novo nível de sobreposição para {0}?\n\nSe responder \"Não\", o ator será colocado diretamente no nível. Não envie o nível com esta referência ilegal.",
     "PlaceIllegalReferenceAnyway": "Você não pode posicionar este ator em {0}\n{1}\n\nDeseja posicionar este ator ilegal mesmo assim? Nesse caso, não envie o nível com esta referência ilegal."
   },
+  "FortNavigationEdgesReport": {
+    "CancelledSuffix": " CANCELLED, partial results.",
+    "SummaryFilter": "\"{0}\"",
+    "SummaryFilterWithExclusion": "\"{0}\" (excluding \"{1}\")",
+    "CsvWritten": "CSV report: {0}",
+    "CancelReport": "Cancel",
+    "RunReportTooltip": "Check window meshes or wall meshes, with a name filter, to run the report",
+    "FortniteNavigationSection": "Fortnite Navigation",
+    "GoToLocation": "Go To",
+    "LimitToSelection": "Limit to the selected actors",
+    "GoToLocationTooltip": "Move the editor camera to one of the placed meshes ({0}). Its actor may need to be loaded to be visible.",
+    "MessageLogLabel": "Navigation Edges",
+    "NoSelectionBoundsTitle": "Navigation Edges Report",
+    "OptionsWindowTitle": "Navigation Edges Report",
+    "ReportMenuEntry": "Navigation Edges Report...",
+    "LimitToSelectionTooltip": "Only scan the actors intersecting the bounds of the selected actors. A level instance intersecting them is scanned entirely.",
+    "OpenFolder": "Open Folder",
+    "OpenMesh": "Open Mesh",
+    "OpenFolderTooltip": "Open the folder containing the report",
+    "OpenMeshTooltip": "Open the mesh in the Static Mesh Editor, where navigation edges can be generated",
+    "ConfirmRegenerateTitle": "Regenerate Navigation Edges",
+    "SummaryRegenerated": "Regenerated the navigation edges of {NumRegenerated} meshes, {NumRegeneratedSaved} saved (the others are still modified in the editor).",
+    "RegeneratingMeshes": "Regenerating navigation edges...",
+    "RunReport": "Run",
+    "ConfirmRegenerate": "Running the navigation edges generation fixes {0} of the reported meshes. Regenerate their navigation edges, then check them out and save them?\n{1}",
+    "SummaryScan": "Scanned {NumActors} actors and {NumLevelInstances} level instances ({NumLevelInstancesFailed} failed to load) in {Duration}s.{Cancelled}",
+    "ScanningLevelInstance": "Scanning level instance {0}...",
+    "ScanningLevels": "Scanning levels...",
+    "ScanningMap": "Scanning {0} actors for navigation edges...",
+    "ReportMenuEntryTooltip": "Scans the map (including unloaded actors and level instances) for static meshes with navigation edges (FortStaticMeshNavigationEdgesUserData) issues:\nwindow meshes missing navigation edges or window edges, wall meshes missing navigation edges that would get window edges, and out of date navigation edges.\nOpens a dialog to choose the checks. Results go to the Navigation Edges message log and a CSV file in Saved/Reports/NavigationEdges.",
+    "OptionsIntro": "Scans {0}: every actor and level instance is loaded in batches, then unloaded. This can take several minutes on large maps, and can be cancelled.\nNavigation edges are generated on temporary copies: the meshes are not modified, unless \"Regenerate And Save Fixable Meshes\" is checked.",
+    "SummaryGenerationNotValidated": "The generation of the window meshes wasn't validated.",
+    "NoSelectionBounds": "The selected actors have no bounds to limit the scan to. Select actors with components, or uncheck \"Limit to the selected actors\".",
+    "StatusEmpty": "an empty navigation edges list",
+    "StatusMissing": "no navigation edges user data",
+    "NotFixed": "running the generation doesn't fix the issue, check the mesh collision",
+    "FixMissing": "running the generation fixes the issue",
+    "FixRemovesWindowEdges": "running the generation would remove its window edges",
+    "FixOutOfDate": "the navigation edges are out of date, running the generation fixes the issue",
+    "WallDetails": "wall mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowNoWindowEdgesDetails": "window mesh generating no window edge ({0} edges), currently {1}",
+    "WindowNoExistingWindowEdgesNotGeneratedDetails": "window mesh whose {0} navigation edges contain no window edge",
+    "WindowNoExistingWindowEdgesDetails": "window mesh whose {0} navigation edges contain no window edge, generating navigation edges gives {1} window edges ({2} edges)",
+    "WindowMissingNotGeneratedDetails": "window mesh with {0}",
+    "WindowMissingDetails": "window mesh with {0}, generating navigation edges gives {1} window edges ({2} edges)",
+    "MessageLogPage": "{0} ({1})",
+    "StatusHasEdges": "{0} navigation edges ({1} window)",
+    "EntryDetails": "{0}, {1} placed ({2} components), e.g. {3}",
+    "DetailsRegeneratedSaved": "{0}; regenerated and saved",
+    "DetailsRegeneratedNotSaved": "{0}; regenerated but not saved, still modified in the editor",
+    "DetailsWithFix": "{0}; {1}",
+    "SummaryMap": "{Map}:",
+    "SummaryFixedByGeneration": "{NumFixedByGeneration} of the reported meshes are fixed by running the generation (checked on temporary copies of their navigation edges).",
+    "SummaryWall": "{NumWallMeshes} {WallFilter} meshes: {NumWallGenerated} missing navigation edges, {NumWallWithWindowEdges} of them generating window edges.",
+    "SummaryWindow": "{NumWindowMeshes} {WindowFilter} meshes: {WindowProblems}.",
+    "SummaryWindowMissing": "{NumWindowMissing} missing navigation edges ({NumWindowMissingUserData} without user data, {NumWindowEmpty} with an empty edges list)",
+    "SummaryWindowNoWindowEdges": "{NumWindowNoWindowEdges} with navigation edges but without window edges"
+  },
   "FortPlayerMannequinDetails": {
     "PreviousColor": "< Anterior",
     "NextColor": "Seguinte >"
@@ -2639,6 +2698,12 @@
   "HeroAssetFormCueReferences": {
     "Check": "Verificar referências de referência..."
   },
+  "IAXEstimateResolver": {
+    "ProvenanceLine": "Estimated from config and selector files; final delivery is decided by chunk assignment.",
+    "IadLine": "IAD eligible on {Platforms}.",
+    "IasLine": "IAS on {Platforms}: policy '{Policy}' in {Source}.",
+    "LoadFailedLine": "One or more selector files failed to load; see the Output Log."
+  },
   "IadPlatformOverrideUtils": {
     "ReadOnlyFailed": "Não foi possível eliminar o sinalizador referente a somente leitura em {0}.",
     "ProxyLoadFailed": "Não foi possível mesclar a hierarquia das configurações de jogo para a plataforma {0}.",
@@ -3124,6 +3189,7 @@
     "FailConfig": "Não foi possível resolver UrlConfig na seção \"{0}\" \"{1}\""
   },
   "McpProfileGroup": {
+    "StaleProfile": "Mcp Profile is no longer in its profile group.",
     "RunCommand_Impl_NoProfile": "O perfil do MCP sumiu antes que o comando pudesse ser processado.",
     "NoMcp": "Falha na solicitação devido à falta de MCP",
     "NoRemoteCalls": "Este cliente desabilitou as chamadas remotas de saída.",
@@ -3142,7 +3208,7 @@
   "MemoryCalculationEntryViewModel": {
     "EntryLabelSeparator": " - ",
     "State_Blocked": "Bloqueado",
-    "Blocker_EngineVersionMismatch": "Compilado com uma versão diferente da engine.Iniciar sessão para atualizar",
+    "Blocker_EngineVersionMismatch": "Compilado com uma versão diferente da engine. Inicializar cálculo de memória para atualizar",
     "EntryToolTipCalculated": "Calculado {0}",
     "State_Calculating": "Calculando",
     "EntryToolTipInProgress": "Cálculo em andamento",
@@ -3226,7 +3292,7 @@
   "MemoryCalculationSubsystem": {
     "Cancelling": "Cancelando",
     "MemoryCalculationTab_Tooltip": "Inspecione o resultado de memória calculado pelo editor e os pacotes que mais consomem memória.",
-    "MemoryCalculationTab": "Cálculo de memória",
+    "MemoryCalculationTab": "Memória do mapa",
     "WaitingForBudget": "Aguardando limite de memória"
   },
   "MemoryCalculationTableViewModel": {
@@ -3401,6 +3467,11 @@
     "SelectBundleTemplate": "Selecione o modelo de pacotão de tarefas",
     "UpdateButtonText": "Atualizar"
   },
+  "QuestComponentClassValidation": {
+    "ClassMissingInterface": "{0}: {1} '{2}' does not implement {3}.",
+    "ClassAbstract": "{0}: {1} '{2}' is abstract and cannot be instantiated.",
+    "ClassUnset": "{0}: {1} is not set; no object will be created at BeginPlay."
+  },
   "QuestCopier": {
     "ColumnHeader_State": "Nome da tarefa copiada",
     "CopyButtonText": "Copiar tarefas",
@@ -3416,8 +3487,15 @@
     "ViewGameplayTags": "Visualizar tags de jogabilidade"
   },
   "QuestDefinitionAsset": {
+    "NestedQuestHasRewards": "Nested quest definition '{0}' has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "RepeatedObjectiveReference": "Objective definition asset '{0}' is referenced {1} times within this quest; each reference reports that asset's template id, so an asset can be referenced only once per quest.",
+    "UnsetObjectiveReference": "Objective reference '{0}' has no objective definition asset set, so it builds no objective.",
+    "ReferencedQuestHasRewards": "Objective reference '{0}' nests quest asset '{1}', which has rewards; a nested quest never joins a collection, so its rewards are never granted.",
+    "UnloadableObjectiveReference": "Objective reference '{0}' targets '{1}', which does not load, so it builds no objective.",
+    "SelfReferencingObjectiveDefinition": "Objective reference '{0}' targets the asset that owns it, so it builds no objective.",
     "EmptyTemplateId": "Um ou mais IDs de modelo de objetivo/recompensa/extensão estão vazios; as chaves de correspondência de persistência estarão ausentes até serem geradas.",
     "InvalidStaticStorageLocation": "StaticStorageLocation \"{0}\" é inválido; deve ter de 1 a 30 caracteres, apenas letras minúsculas, dígitos e sublinhados.",
+    "EmptyStaticStorageLocation": "StaticStorageLocation is empty; the quest template export requires it and will fail for this quest until it is set.",
     "DuplicateTemplateId": "O ID do modelo \"{0}\" é usado {1} vezes nesta tarefa; os IDs devem ser únicos. Os IDs são comparados sem diferenciar maiúsculas de minúsculas."
   },
   "QuestEditorBulkEditViewModel": {
@@ -3428,6 +3506,12 @@
   "QuestEditorHeader": {
     "CreateNewQuestAsset": "Criar nova tarefa",
     "MakeNextInTheSeries": "Criar o próximo da série"
+  },
+  "QuestTemplateExportGameConfig": {
+    "UnknownExcludedPlugin": "Excluded plugin '{0}' is not known to the plugin manager.",
+    "InvalidGameName": "Game name '{0}' must be letters, digits, '_' and '-' only.",
+    "UnknownListedPlugin": "Listed plugin '{0}' is not known to the plugin manager.",
+    "ListedAndExcludedPlugin": "Plugin '{0}' is both listed and excluded."
   },
   "QuestViewTests": {
     "OptionalDisplayText": "Texto de exibição da tarefa localizado"
@@ -3563,14 +3647,16 @@
     "TooltipNormalizedValue": "NormVal: {0}",
     "WorldPartitionBannerDismiss_ToolTip": "Pare de mostrar este aviso.",
     "EnergySaverBannerDismiss_ToolTip": "Pare de mostrar este aviso. Reabilite-o no submenu \"Mostrar\".",
-    "PublishMemoryWarning": "O mapa está usando mais memória do que o permitido.\nAbra o cálculo de memória para descobrir quais ativos estão ocupando a maior parte da memória.",
+    "PublishMemoryWarning": "O mapa está usando mais memória do que o permitido.\nAbra a memória do mapa para descobrir quais ativos estão ocupando mais memória.",
     "FrameTimeWarning": "Esta posição tem uma média maior que o permitido pelo limite.\nInicie um captura de Insights de Sincronização para investigar onde há gargalos.",
     "MemoryUsageWarning": "Esta posição tem uma média de memória maior que o permitido pelo limite.\nAbra o instantâneo de memória para investigar quais ativos ocupam mais memória.",
     "EnergySaverDisable_ToolTip": "Desative a economia de energia no cliente para retomar as métricas pausadas.\nVocê pode reativá-la no menu Configurações do jogo.",
     "TooltipValue": "Valor: {0}",
     "WorldPartitionBanner": "O streaming do mundo está desabilitado. A memória do mapa é exibida como um ponto de amostra para todo o mapa.",
+    "TooltipClusterWorstLocation": "Pior em: {0}",
     "WarningPopupGenericMessage": "Seu teste obteve uma média maior que o permitido pelo limite nesta posição.",
     "ZoomSpeed": "Velocidade de zoom: {0}x",
+    "TooltipClusterValue": "{0} pontos de amostra, até {1}",
     "ZoomLevel": "{0}x"
   },
   "SHistogramView": {
@@ -3844,7 +3930,7 @@
   },
   "SMemoryCalculationToolbarLabel": {
     "UnknownMapMemory": "???",
-    "MapMemoryToolTip": "Exibe o pico de uso de memória do mapa do seu projeto preparado.\nClique para abrir o Cálculo de Memória.",
+    "MapMemoryToolTip": "Exibe o pico de uso da memória do mapa do seu projeto preparado.\nClique para abrir a memória do mapa.",
     "MapMemoryLabel": "Memória do mapa:"
   },
   "SMetricsTreeView": {
@@ -3895,6 +3981,7 @@
     "EnableMonitoringButton": "Habilitar monitoramento de desempenho",
     "EmptyBodyConnectedDisabled": "Habilite para ver métricas em tempo real na sua próxima sessão. Edite as opções no Gerador de Perfil Espacial.",
     "PerformanceLabel": "Desempenho do jogo",
+    "HideStatUnitToolTip": "Oculte os tempos de quadro, jogo, desenho, GPU e RHI na janela de visualização do jogo.",
     "LaterButton": "Mais tarde",
     "EmptyBodyConnectedEnabled": "Inicie uma sessão para começar a rastrear.",
     "TooltipWaitingForSession": "Ainda não há sessões conectadas.",
@@ -3906,7 +3993,7 @@
     "TooltipSampling": "Amostrando métricas de desempenho.\nClique para obter mais detalhes.",
     "TooltipNoData": "Amostrando, mas nenhuma métrica está habilitada para coleção.",
     "TooltipWaitingForData": "Amostrando, aguardando dados.\nClique para obter mais detalhes.",
-    "TakeSnapshotButton": "Capturar instantâneo de memória",
+    "ShowStatUnitToolTip": "Mostrar tempos de quadro, jogo, desenho, GPU e RHI na janela de visualização do jogo.",
     "TakeALookButton": "Verificar",
     "CaptureSourceDescription": "Atualiza ao iniciar uma sessão.",
     "EmptyHeaderWaitingForGameMode": "Aguardando modo de jogo",
@@ -4093,6 +4180,7 @@
     "SizeBreakdownListView.Column.Item": "Item",
     "Settings.SizeBreakdownView.ToolTip.RequestAllPlatforms": "Inicializa solicitações de preparação para todas as plataformas conhecidas (ignorando todas as que já estejam em execução).",
     "Toolbar.CookAllPlatforms.Tooltip": "Inicializa solicitações de preparação para todas as plataformas conhecidas (ignorando todas as que já estejam em execução).",
+    "StagedTimeLabel": "Última preparação:",
     "SummaryList.Column.LastUploaded": "Carregado recentemente",
     "UploadTimeLabel": "Carregado pela última vez:",
     "SummaryList.Column.DownloadSizeLimit": "Limite",
@@ -4108,17 +4196,24 @@
     "SettingsText": "Configurações",
     "Settings.SizeBreakdownView.Label.ShowDependencies": "Mostrar dependências",
     "Settings.SizeBreakdownView.ToolTip.Summary": "Mostre o tamanho do download para todas as plataformas em cache em uma única tela.",
+    "Settings.SizeSource.ToolTip.Uploaded": "Mostre os tamanhos de upload e download do upload mais recente do projeto.",
+    "Settings.SizeSource.ToolTip.Staged": "Mostre o tamanho do upload dos dados da última vez que o projeto foi preparado nesta sessão do editor, que é o que o próximo upload enviaria. Use este elemento para investigar um upload que é grande demais. Os tamanhos de download não estão disponíveis.",
     "Settings.SizeBreakdownView.GroupingHeading": "Agrupamento do detalhamento de tamanho",
     "Settings.SizeBreakdownView.UsageHeading": "Uso do detalhamento de tamanho",
     "Settings.SizeBreakdownView.GeneralHeading": "Opções de tamanho",
+    "Settings.SizeSource.Heading": "Tamanho da fonte",
+    "StagedSizeTooltip": "Os tamanhos são da última vez que o projeto foi preparado nesta sessão do editor, que é o que o próximo upload enviaria.\nEscolha Carregados nas configurações para ver os tamanhos do último envio.",
+    "Settings.SizeSource.Label.Staged": "Na área de preparo",
     "StatisticsHeading": "Estatísticas",
     "Settings.SizeBreakdownView.Label.Summary": "Resumo",
     "Settings.SizeBreakdownView.SummaryHeading": "Resumo",
     "SummaryList.Row.Tooltip": "Passe para a visualização detalhada desta plataforma.",
     "SizeBreakdownListView.Column.UploadSizeTooltip": "Esses dados ajudarão a reduzir e otimizar o tamanho do upload do seu projeto quando ele ultrapassar o limite de upload.",
+    "StagedTimePlaceholder": "Desconhecido, estágio pendente",
     "UnknownPlaceholder": "Desconhecido, upload pendente",
     "SizeBreakdownListView.Column.UploadSize": "Tamanho do carregamento",
     "UploadSizeLabel": "Tamanho do carregamento:",
+    "Settings.SizeSource.Label.Uploaded": "Carregado",
     "Settings.SizeBreakdownView.Label.UseRawSize": "Usar tamanho bruto",
     "Settings.SizeBreakdownView.ToolTip.UseRawSize": "Usar os tamanhos brutos ao invés de preenchê-los para contabilizar por variâncias entre plataformas?",
     "SizeBreakdownListView.Column.DownloadSizeTooltip": "Use esses dados para otimizar o tamanho do download do seu projeto e aumentar a rapidez com que o público jogador pode acessar a sua experiência.",
@@ -4156,8 +4251,8 @@
     "LastUpload_ValidateDisabledTooltip": "Inicie ou atualize uma sessão, ou envie para uma bifurcação, para ter um upload a validar.",
     "LastUpload_None": "Nenhum upload recente",
     "PrivateLinkCode_None": "Nenhum upload recente",
-    "MemoryCheck_OpenMemoryCalculation": "Abrir cálculo de memória",
-    "MemoryCheck_OpenMemoryCalculationToolTip": "Abra o cálculo de memória para descobrir quais ativos estão ocupando a maior parte da memória.",
+    "MemoryCheck_OpenMemoryCalculation": "Abrir memória do mapa",
+    "MemoryCheck_OpenMemoryCalculationToolTip": "Abra a memória do mapa para descobrir quais ativos estão ocupando mais memória.",
     "MemoryCheck_OpenSpatialProfiler": "Abrir Analista Espacial",
     "MemoryCheck_OpenSpatialProfilerToolTip": "Abra o Analista Espacial para ver onde a memória do mapa está sendo usada.",
     "ReportPassText": "Aprovada, pronta para publicação",
@@ -4438,7 +4533,8 @@
     "ForkSearchOrIdHint": "Pesquise por nome ou ID",
     "ForkGroupTeam": "Equipe",
     "ForkSelectorNotLoggedInTooltip": "Você não está conectado. Faça login para selecionar uma bifurcação.",
-    "EnteredForkAccessDenied": "Você não tem acesso a essa bifurcação."
+    "EnteredForkAccessDenied": "Você não tem acesso a essa bifurcação.",
+    "ForkSelectorDisabledTooltipFormat": "{0}\n\n{1}"
   },
   "SVkProjectDuplicationDialog": {
     "AnalyzingSourceProject": "Analisando projeto de origem...",
@@ -4474,7 +4570,11 @@
   "SelectorFileDiagnosticCodes": {
     "DuplicateNameDisplay": "Duplicar nome",
     "HostPlatformCaveatDisplay": "Ressalva da plataforma host",
+    "InvalidRegexPathDisplay": "Invalid Regex Path",
+    "InvertedBulkDataDisplay": "Inverted Bulk Data",
     "InvertedMeshLodDisplay": "LOD de malha invertido",
+    "InvertedTextureDimensionsDisplay": "Inverted Texture Dimensions",
+    "InvertedTextureQualityDisplay": "Inverted Texture Quality",
     "MalformedBulkDataDisplay": "Dados em massa malformados",
     "MalformedTextureLodGroupDisplay": "Grupo de LOD de textura malformado",
     "MissingDocumentDisplay": "Documento ausente",
@@ -4488,7 +4588,8 @@
     "UnknownBulkDataPropertyDisplay": "Propriedade de dados em massa desconhecida",
     "UnknownKeyDisplay": "Tecla desconhecida",
     "UnopenableDocumentDisplay": "Documento que não pode ser aberto",
-    "UnresolvedClassPathDisplay": "Caminho de classe não resolvido"
+    "UnresolvedClassPathDisplay": "Caminho de classe não resolvido",
+    "UnsupportedVersionDisplay": "Unsupported Version"
   },
   "SelectorFileDiagnostics": {
     "UnknownBulkDataProperty": "Um objeto bulkData aceita apenas minIndex e maxIndex. A propriedade extra foi descartada no carregamento, então salvá-la a remove.",
@@ -4497,13 +4598,18 @@
     "StrippedSyntaxFormat": "O texto criado carregava {0}.Todos os leitores no pipeline o aceitam, mas este editor não pode preservá-lo: o salvamento reescreve o arquivo sem ele.",
     "UnresolvableClassPath": "O caminho da classe \"{0}\" não é resolvido para uma classe.Se essa classe existir, mas ainda não estiver neste espaço de trabalho, sincronize e pressione \"Validar\" novamente. Se tiver sido excluída, a entrada deve ser: o atribuidor captura silenciosamente nada para uma classe que não consegue encontrar, então uma política que é lida como com escopo não é.",
     "UnopenableDocument": "O documento não gerou nenhum modelo e foi aberto somente leitura: {0}",
+    "InvertedBulkData": "Filter {0} has bulkData minIndex {1} greater than maxIndex {2}, which selects nothing and is refused outright.",
     "InvertedMeshLod": "O filtro {0} tem meshLod minLod {1} maior que maxLod {2}, o que não seleciona nada e é recusado de imediato.",
-    "NoOpFilter": "O filtro {0} não seleciona nenhuma carga útil, por isso é ignorado.classes e recursivas são uma restrição de classe viável, não uma seleção. O filtro também precisa de bulkData, bulkOptional, textureDimensions, nanite, meshLod, textureLodGroup ou assetData.",
+    "InvertedTextureDimensions": "Filter {0} has textureDimensions minWidth {1} greater than maxWidth {2}, which selects nothing and is refused outright.",
+    "InvertedTextureQuality": "Filter {0} has textureQuality minQuality {1} greater than maxQuality {2}, which selects nothing and is refused outright.",
+    "NoOpFilter": "Filter {0} selects no payload, so it is ignored. classes and recursive are a viable-class gate, not a selection - the filter needs bulkData, bulkOptional, textureDimensions, textureQuality, nanite, meshLod, textureLodGroup, or assetData as well.",
+    "InvalidRegexPath": "Path pattern \"{0}\" does not compile here, and the assigner will likely refuse the document at stage.",
     "DuplicateName": "O nome da política \"{0}\" já é usado pela política {1} neste arquivo, e os nomes devem ser exclusivos dentro de um arquivo.",
     "MissingDocument": "O caminho registrado não resolve para nenhum arquivo legível: {0}",
     "UnknownKeyNamed": "O esquema não declara a chave \"{0}\" neste nível, e o atribuidor recusa um membro não mapeado de imediato.Foi solto no carregamento, então salvá-lo o remove.",
     "UnknownKey": "O esquema não declara essa chave neste nível, e o atribuidor recusa um membro não mapeado de imediato. Foi solto no carregamento, então salvá-lo o remove.",
     "UnexpectedValueType": "O valor não é do tipo que o esquema aceita aqui. Foi forçado no carregamento, onde o atribuidor o teria recusado. Verifique o que o campo lê agora antes de salvar.",
+    "UnsupportedVersion": "Version {0} is missing or unsupported, and the assigner accepts only version {1}. Saving writes version {1}.",
     "StrippedComment": "um comentário",
     "StrippedBoth": "um comentário e uma vírgula final",
     "StrippedTrailingComma": "uma vírgula final",
@@ -4535,6 +4641,9 @@
     "CreateOutsideProject": "{0} está fora do diretório do projeto, por isso não pôde ser registrado.",
     "CreateReopenFailed": "{0} foi gravado, mas não abriu: {1}"
   },
+  "SelectorFileGfpEditingTest": {
+    "RenamePolicy": "Rename GFP Policy"
+  },
   "SelectorFileMessageLog": {
     "NavigateActionName": "Ir para política",
     "SelectorFileLog": "Arquivos do seletor",
@@ -4544,6 +4653,10 @@
   },
   "SelectorFileNotImplemented": {
     "Title": "Não implementado"
+  },
+  "SelectorFilePolicy": {
+    "MultipleSelectorFileActions": "GameFeatureData '{0}' has {1} Selector File actions; only one is allowed.",
+    "InvalidSelector": "Selector File action '{0}': {1}"
   },
   "SelectorFileStatusBar": {
     "CountSeparator": " | ",
@@ -4683,6 +4796,7 @@
     "FilterIndexLabel": "Filtro {0}",
     "MeshLodCaption": "Índices de LOD inclusivos, implica StaticMesh. Lê como a banda de textura acima, não como dados em massa: a criação é a seleção, e com ambas as delimitações vazias, corresponde a todas as cargas úteis de LOD.",
     "TextureDimensionsCaption": "Larguras de pixels inclusivas, implica textura. A criação da banda em que TUDO é a seleção: com ambas as delimitações vazias, corresponde a todos os mips. Limpe a linha inteira para não selecionar nenhum mip.",
+    "TextureQualityCaption": "Inclusive quality levels, matched against each mip's Quality tag. Authoring it at all IS the selection: with both bounds empty it matches every mip.",
     "PayloadSlotsCaption": "Inclusivo, posicional: contam espaços de carga útil, não pixels. Um limite vazio não é delimitado, e um intervalo sem limites não seleciona nada, exatamente como ocorre com \"Nenhum\".",
     "CriterionOneLodGroup": "Grupo de LODs {0}",
     "CriterionNanite": "Cargas úteis do Nanite",
@@ -4707,6 +4821,7 @@
     "PayloadSlotUnbounded": "qualquer",
     "CriterionAssetData": "dados de ativos",
     "LodAny": "em qualquer nível",
+    "QualityAny": "at any level",
     "CriterionBulkRange": "espaços em massa {0}",
     "WidthBandUnboundedNote": "corresponde a todos os mips",
     "MaxWidthLabel": "máx.",
@@ -4720,6 +4835,7 @@
     "WidthAny": "de qualquer largura",
     "CriterionBulkOptional": "cargas úteis em massa opcionais",
     "UnitPixels": "px",
+    "CriterionQuality": "texture quality {0}",
     "CriterionWidth": "texturas {0}",
     "SlotsAny": "sem delimitação",
     "ToolTipLinePair": "{0}\n\n{1}",
@@ -4817,15 +4933,15 @@
     "SceneGraphEntityCount": "Contagem de entidades no gráfico de cena",
     "ShadersLoadedCount": "Contagem de shaders carregados",
     "StaticMeshPackageSize": "Memória de malha estática",
-    "NanitePackageSize_Desc": "A memória estática usada por malhas deslocadas do Nanite, contando para o orçamento de memória do mapa.",
-    "NiagaraPackageSize_Desc": "A memória estática usada pelos efeitos do Niagara, contando para o orçamento de memória do mapa.",
-    "AnimationPackageSize_Desc": "A memória estática usada por animações, contando para o orçamento de memória do mapa.",
-    "AudioPackageSize_Desc": "A memória estática usada por ativos de áudio, contando para o orçamento de memória do mapa.",
-    "BlueprintPackageSize_Desc": "A memória estática usada por Blueprints, contando para o orçamento de memória do mapa.",
-    "LevelPackageSize_Desc": "A memória estática usada pelos níveis, contando para o orçamento de memória do mapa.",
-    "MaterialPackageSize_Desc": "A memória estática usada por materiais, contando para o orçamento de memória do mapa.",
-    "StaticMeshPackageSize_Desc": "A memória estática usada por malhas estáticas, contando para o orçamento de memória do mapa.",
-    "TexturePackageSize_Desc": "A memória estática usada por texturas, contando para o orçamento de memória do mapa.",
+    "NanitePackageSize_Desc": "A memória estática usada por malhas deslocadas do Nanite, contando para a memória do mapa.",
+    "NiagaraPackageSize_Desc": "A memória estática usada pelos efeitos do Niagara, contando para a memória do mapa.",
+    "AnimationPackageSize_Desc": "A memória estática usada pelas animações, contando para a memória do mapa.",
+    "AudioPackageSize_Desc": "A memória estática usada por ativos de áudio, contando para a memória do mapa.",
+    "BlueprintPackageSize_Desc": "A memória estática usada pelos blueprints, contando para a memória do mapa.",
+    "LevelPackageSize_Desc": "A memória estática usada pelos níveis, contando para a memória do mapa.",
+    "MaterialPackageSize_Desc": "A memória estática usada pelos materiais, contando para a memória do mapa.",
+    "StaticMeshPackageSize_Desc": "A memória estática usada por malhas estáticas, contando para a memória do mapa.",
+    "TexturePackageSize_Desc": "A memória estática usada por texturas, contando para a memória do mapa.",
     "TexturePackageSize": "Memória de textura",
     "TextureStreamingMemoryUsage": "Uso de memória da transmissão de textura",
     "ActorCount_Desc": "Acompanha os atores no mundo, levando em conta eventos de transmissão.\nConta os atores atualmente carregados no mundo, afetados por geração dinâmica e transmissão (se a World Partition estiver habilitada).\nContagens de atores altas podem afetar o tempo de atualização do jogo, o tempo de renderização, o uso de memória e a largura de banda da rede.",
@@ -4856,6 +4972,7 @@
   },
   "SpatialMetricsConnectorServer": {
     "MetricClassInvalidText": "A classe métrica não é válida.",
+    "NoValidGameViewportText": "Nenhuma janela de visualização de jogo válida.",
     "NoValidSubsystemText": "Nenhum subsistema de métricas espaciais válido.",
     "NoValidWorldText": "Nenhum mundo válido.",
     "SamplerEnabledText": "O amostrador está habilitado.",
@@ -4961,7 +5078,7 @@
   "UE::SpatialMetrics::MetricActionUtils": {
     "AlreadySnapshottingAction": "Rastreamento já em andamento",
     "AlreadyTracingAction": "Rastreamento já em andamento",
-    "OpenMemoryCalculationAction": "Abrir cálculo de memória",
+    "OpenMemoryCalculationAction": "Abrir memória do mapa",
     "StartCaptureAction": "Iniciar captura",
     "TakeSnapshotAction": "Capturar instantâneo"
   },
@@ -5778,11 +5895,6 @@
     "AssetMigrationDocumentation_ToolTip": "Abrir documentação para migração de ativos da Unreal Engine.",
     "UnsupportedAssetSectionLabel": "Ativos não suportados"
   },
-  "ValkyrieAssetLiveCompile": {
-    "MessageLogLabel": "Compilação ao vivo de ativos",
-    "PushNiagaraTooltip": "Compile este sistema e envie-o para os clientes de edição ao vivo conectados. As simulações são reiniciadas.",
-    "PushAsset": "Enviar para sessão"
-  },
   "ValkyrieAssetReferencerTreeView": {
     "EntityReferencerTooltip": "Uma entidade do Scene Graph que referencia diretamente este ativo.\n\n{0}",
     "OtherWorldTooltip": "Um nível diferente daquele aberto no editor, cujos atores referenciam este ativo. Abra-o e faça uma nova varredura para ver e agir sobre as posições individuais.",
@@ -5905,7 +6017,6 @@
     "ProjectVersePath": "Caminho em Verse do projeto"
   },
   "ValkyrieBeacon": {
-    "MemoryTestResultsPage": "Cálculo de memória - {StartTime}",
     "PushChangesFallbackPromptTitle": "Impulsionar todas as alterações?",
     "PushChangesFallbackPrompt": "Falha ao enviar apenas as alterações do Verse. Deseja tentar fazer todas as alterações em vez isso?\nIsso pode levar mais tempo, mas deve ser confiável.\nSelecionar não interromperá a tentativa de iniciar a sessão.",
     "EServerShutdownReason_IdleNoClients": "O servidor foi desligado pois nenhum cliente de jogo está conectado.",
@@ -5996,7 +6107,6 @@
     "ExportLocalizationAlreadyRunning": "A exportação da localização já está em andamento",
     "UploadProjectsParallelNoSession": "Falha ao resolver sessão válida.",
     "VerseVersion.DocHyperlink": "Saiba mais sobre as versões da linguagem Verse aqui",
-    "MemoryTestResults": "Resultados do teste de memória",
     "VerseVersion.Title": "Nova versão de Verse disponível",
     "VerseVersion.RemindMeLater.Tooltip": "Notifique novamente se este projeto não estiver na versão estável mais recente de Verse da próxima vez que for aberto.",
     "AssetDelete_VerseCode": "Um ou mais ativos são usados pelo código Verse!",
@@ -6135,6 +6245,7 @@
     "MemoryRatioUnitsMb": "{0} / {1}"
   },
   "ValkyrieEditorMenus": {
+    "AdditionalVersePathCountTooltip": "+{0} mais",
     "FixValidationIssues.ActorOptions.Tooltip": "Tentar solucionar automaticamente determinados problemas de validação nestes atores.",
     "FixValidationIssues.Tooltip": "Tente resolver automaticamente certos problemas de validação nesses ativos.",
     "RunProjectAutoLocalization.Label": "Compilar localização automática",
@@ -6148,7 +6259,7 @@
     "Coming Soon": "Em breve!",
     "ContentResolution": "Resolução de conteúdo...",
     "ContinueToLoad": "Continuar carregando",
-    "CopyAssetVersePathTooltip": "Copia os caminhos em Verse dos ativos selecionados para a área de transferência.",
+    "CopyAssetVersePathTooltip": "Copia os caminhos em Verse dos ativos selecionados para a área de transferência:",
     "CopyFolderVersePathTooltip": "Copia os caminhos em Verse das pastas selecionadas para a área de transferência.",
     "CopyContentVersePathLabel": "Copar caminho em Verse do conteúdo",
     "CopyVersePath": "Copiar caminho em Verse",
@@ -6170,6 +6281,7 @@
     "AssetModerationSectionLabel": "Moderação",
     "ModerationMenuEntryText": "Moderação",
     "ValkyrieOpenProject": "Novo/abrir projeto...",
+    "VersePathTooltipLimitedTooltip": "Apenas os primeiros {0} de {1} itens selecionados são contados aqui.Todos eles serão copiados.",
     "OpenReferenceContentSourceProjectLabel": "Conteúdo de código aberto",
     "ShowProjectSettings_ToolTip": "Abrir configurações de projeto para {0}",
     "ValkyrieProjectSettings_ToolTip": "Abrir as configurações do projeto atual.",
@@ -6338,12 +6450,11 @@
   "ValkyrieFortniteAddBrandedContent": {
     "ConfirmAdd_Title": "Adicionar conteúdo com marca",
     "ExternalContentBrandsDisagree_Title": "Adicionar conteúdo com marca",
+    "ExternalContentHasNoBrand_Title": "Adicionar conteúdo com marca",
     "IncompatibleChange_Title": "Adicionar conteúdo com marca",
     "MainProjectHasUnreadableExternalContent_Title": "Adicionar conteúdo com marca",
     "RequiredBrandUnavailable_Title": "Adicionar conteúdo com marca",
-    "SourceDependencyHasBrand_Title": "Adicionar conteúdo com marca",
-    "SourceDependencyHasUnreadableExternalContent_Title": "Adicionar conteúdo com marca",
-    "SourceDependencyReferencesExternalContentWithBrand_Title": "Adicionar conteúdo com marca",
+    "UsesSourceProjects_Title": "Adicionar conteúdo com marca",
     "AddBrandedContentTitle": "Adicionar conteúdo com marca ao projeto",
     "AddToProject": "Adicionar ao projeto",
     "BrandRulesLabel": "Regras da Marca",
@@ -6353,6 +6464,7 @@
     "IncompatibleChange_Cancel": "Cancelar",
     "ConfirmAdd_Confirm": "Confirmar",
     "MatchExternalBrand": "O conteúdo referenciado por este projeto já usa {0}, portanto, este projeto também precisa usá-lo.",
+    "ExternalContentHasNoBrand_Message": "O conteúdo referenciado por este projeto não tem marca, e um projeto com marca só pode usar conteúdo com a mesma marca.  Remova as referências a esse conteúdo e tente novamente.",
     "IncompatibleChange_Continue": "Continuar",
     "DeveloperRulesLabel": "Regras para desenvolvedores",
     "RevenueShareChanged_Dismiss": "Dispensar",
@@ -6361,26 +6473,22 @@
     "RevenueShareChanged_LearnMore": "Saiba mais",
     "LinkText": "Link",
     "ExternalContentBrandsDisagree_Ok": "OK",
+    "ExternalContentHasNoBrand_Ok": "OK",
     "IncompatibleChange_Ok": "OK",
     "MainProjectHasUnreadableExternalContent_Ok": "OK",
     "RequiredBrandUnavailable_Ok": "OK",
-    "SourceDependencyHasBrand_Ok": "OK",
-    "SourceDependencyHasUnreadableExternalContent_Ok": "OK",
-    "SourceDependencyReferencesExternalContentWithBrand_Ok": "OK",
+    "UsesSourceProjects_Ok": "OK",
     "CreationAccessPrompt_CreateRestricted": "Projetos criados com conteúdo de {0} têm diretrizes de conteúdo específicas, bem como regras diferentes para o possível pagamento por engajamento.\n\nPara acessar esse conteúdo, você deve ter se inscrito no Programa Criadores de Ilhas e concordado com os termos e condições que envolvem o uso dessa marca.",
     "SearchBrandsHint": "Pesquisar marcas...",
     "NoBrandSelected": "Selecione uma marca para ver o que ela inclui.",
-    "SourceDependencyHasUnreadableExternalContent_Message": "O conteúdo referenciado por esses projetos não pôde ser verificado quanto à marca:\n{0}\n\nAdicionar uma marca agora pode causar conflito com uma que já está em uso.Reabra o projeto para que o conteúdo referenciado termine de carregar e tente novamente.",
     "ExternalContentBrandsDisagree_Message": "O conteúdo referenciado por este projeto usa mais de uma marca:\n{0}\n\nUm projeto só pode usar uma marca, então não há marca que funcione com todas elas.Remova uma dessas referências e tente novamente.",
     "RequiredBrandUnavailable_Message": "O conteúdo referenciado por este projeto usa a marca {0}, então este projeto também teria que usar essa marca.Essa marca não pode ser adicionada a um projeto aqui.\n\nRemova a referência a esse conteúdo e tente novamente.",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Several": "Esses projetos referenciam conteúdo de marca própria, então cada um precisa de uma marca também:\n{0}\n\nAdicionar uma marca a mais de um projeto por vez ainda não é compatível.Abra cada um deles separadamente e adicione a marca lá, depois reabra este projeto.",
     "MainProjectHasUnreadableExternalContent_Message": "Não foi possível verificar se esses projetos referenciados têm uma marca:\n{0}\n\nAdicionar uma marca agora pode causar conflito com uma que já está sendo usada.Reabra o projeto para que o conteúdo referenciado termine de carregar e tente novamente.",
-    "SourceDependencyHasBrand_Message": "Este projeto depende de projetos que usam a marca {0}:\n{1}\n\nAtualmente, não é possível adicionar uma marca enquanto um projeto de dependência usa uma marca. Resolva essa dependência primeiro e tente novamente.",
     "IncompatibleChange_Unknown": "Este projeto tem uma API pública e não foi possível verificar se ele foi publicado.Se foi, adicionar uma marca pode prejudicar projetos que o referenciem.\n\nDeseja continuar?",
     "IncompatibleChange_Published": "Este projeto foi publicado com uma API pública, portanto, outros projetos podem já referenciá-lo.A adição de uma marca poderia comprometer esses projetos.",
     "RevenueShareChanged_Body": "Este projeto agora inclui ativos com marca. A participação nos lucros foi ajustada.",
-    "RevenueShareChanged_Title": "Sua participação nos lucros está mudando",
-    "SourceDependencyReferencesExternalContentWithBrand_Message_Single": "{0} faz referência ao seu próprio conteúdo de marca, por isso precisa de uma marca também.A adição de uma marca a mais de um projeto por vez ainda não é compatível.\n\nAbra {0} por conta própria e adicione a marca lá, depois reabra este projeto."
+    "UsesSourceProjects_Message": "Este projeto usa estes projetos:\n{0}\n\nUm projeto com marca só pode usar projetos com a mesma marca, e ainda não é possível adicionar uma marca a mais de um projeto ao mesmo tempo. Abra cada um deles separadamente e adicione a marca lá, depois reabra este projeto para trazê-lo para a mesma marca.",
+    "RevenueShareChanged_Title": "Sua participação nos lucros está mudando"
   },
   "ValkyrieFortniteAliasGenerator": {
     "UEFNFolder.AI": "IA",
@@ -6408,8 +6516,12 @@
     "UEFNFolder.Vehicle": "Veículo",
     "GenerateWeaponAliases.DisplayNameWithRarityFmt": "{0} L{1}"
   },
+  "ValkyrieFortniteBrandRules": {
+    "NoBrand": "Fortnite (sem marca)"
+  },
   "ValkyrieFortniteCharacterTemplateDetailCustomization": {
-    "DropdownLockedDuringPIE": "Bloqueio do menu suspenso enquanto o jogo está em sessão, interrompa a sessão para alterar o valor."
+    "Description": "Players spawn as the Fort Player Character, which has a Scene Graph entity you can customize with components and values. Your own fort_player_character entity prefabs also appear in this list.",
+    "DropdownLockedDuringPIE": "The character template used by players in this experience.\nThis setting is locked while a game session is running. End the session to change it."
   },
   "ValkyrieFortniteEditor": {
     "ValkyrieNoBuildIdOverride": "-BuildIdOverride=<Your Unique Number>  É necessário na linha de comando ou definido como um CVaR para inicializar e conectar o cliente local e o servidor!",
@@ -6454,6 +6566,7 @@
     "PrepareProjectSourceDataForUpload.BuildNavigation": "Construindo navegação...",
     "UploadProject.ValidationSession_CheckVerseAssetChanges": "Verificando ativos Verse...",
     "UploadProjects.ValidationSession_Reconnect": "Verificando conexão com a sessão de edição...",
+    "PrepareProjectSourceDataForUpload.UpdateOutdatedLandscapes": "Verificando paisagens...",
     "UploadProjects.ValidationSession_AwaitUpdateCheck": "Verificando serviços...",
     "UploadProjects.ValidationSession_AwaitLaunchSession": "Conectando-se à sessão de edição...",
     "UploadProjects.ConnectionLost": "Conexão com sessão de edição perdida.",
@@ -6476,6 +6589,7 @@
     "PrepareProjectSourceDataForUpload.MapOutsideMainProjectNoDefaultMap": "O mapa {0} não está no projeto principal, que não tem mapa padrão para executar.",
     "PrepareProjectSourceDataForUpload.MapOutsideMainProject": "O mapa {0} não está no projeto principal.Executando {1}.",
     "UploadProjectError.StopGameNotConnected": "Sem conexão com sessão de edição.",
+    "OutdatedLandscapeWarningDialog.Title": "Paisagem desatualizada",
     "PrepareProjectSourceDataForUpload.CleanupLevel": "Preparando nível...",
     "UploadProject.UploadToEditSessionForks": "Enviando para a bifurcação {0}...",
     "UploadProject.ValidationSession_VerseHotReload": "Recarregando código Verse...",
@@ -6486,12 +6600,14 @@
     "UploadProject.ValidationSession_StoreSnapshot": "Armazenando instantâneo do projeto...",
     "UploadProjects.PushChangesRequired": "O novo código Verse exige a preparação do conteúdo para garantir que todos os ativos estejam presentes.",
     "UploadProjects.StopGameTimeout": "Tempo esgotado durante a tentativa de interromper o jogo.",
+    "OutdatedLandscapeWarningDialog.Button": "Atualização",
     "UploadProjectsStart": "Carregando projetos",
     "PrepareProjectSourceDataForUpload.FixMissingGameFeatureData": "Validando dados de funcionalidade de jogo...",
     "PrepareUploadProject.Error.ValidationFailed": "Falha na validação",
     "UploadProject.Error.NoEditSession": "Falha na recarga dinâmica em Verse",
     "UploadProject.Error.VerseHotReloadFailed": "Falha na recarga dinâmica em Verse",
     "UploadProjectError.LoggedOut": "Você foi desconectado",
+    "OutdatedLandscapeWarningDialog.Message": "Seus ativos de paisagem estão desatualizados. Antes de poder atualizar este projeto, você precisa atualizá-lo e salvá-lo.",
     "UploadProject.Error.FailUploadToEditSessionForkWithReason": "{0}\n{1}"
   },
   "ValkyrieFortniteEditorInsightsMenu": {
@@ -6518,6 +6634,7 @@
   "ValkyrieFortniteEditorToolbarMenus": {
     "ValkyrieMemorySamplingInProgress_ToolTip": "Um cálculo de memória já esta em andamento.",
     "FullRecookButtonToolTip": "Uma repreparação completa é uma operação lenta que recompilará seu projeto do zero.",
+    "PushToForkUploadInProgressTooltip": "O upload de um projeto está em andamento. Aguarde o término do carregamento para poder enviar para uma bifurcação.",
     "StopActionToolTipRefreshRequired": "Uma atualização é obrigatória, você deve enviar suas alterações para poder terminar o jogo.",
     "StartActionToolTipRefreshRequired": "Uma atualização é obrigatória, você deve enviar suas alterações para poder iniciar o jogo.",
     "ValkyrieAccountSection.Label": "Conta",
@@ -6544,7 +6661,6 @@
     "GameFeatureSetSettingsToolTip": "As configurações da marca.",
     "BrandedContent": "Conteúdo com marca",
     "MemorySamplingDialog.ConfirmButton": "Calcular memória",
-    "ValkyrieStatusBoxMemorySamplerInProgress": "Calculando memória...",
     "PlayerListCameraBookmarksSectionHeader": "Favoritos da câmera",
     "ValkyrieRelaunchSEWServerLabelBadCmdLine": "Não é possível reinicializar {0} porque o item ainda não foi executado ao menos uma vez para fornecer uma linha de comando.",
     "ValkyrieRelaunchSEWServerLabelBadRunning": "Não é possível reinicializar {0} porque o item já está em execução.",
@@ -6618,7 +6734,7 @@
     "ValkyrieLaunchClientAndServerOnPlay_Tooltip": "Inicializar cliente Fortnite e servidor sempre que você clicar no botão de teste pela primeira vez!",
     "ValkyrieAutoLaunchClient_ToolTip": "Inicializar cliente do Fortnite sempre que você clicar no botão de teste pela primeira vez!",
     "ValkyrieLaunchServers_Tooltip": "Inicializar servidor do Fortnite",
-    "ValkyrieMemorySampler": "Iniciar cálculo de memória",
+    "ValkyrieLaunchMemoryCalculation": "Iniciar cálculo de memória",
     "ValkyrieLaunchServers": "Inicializar servidor",
     "LaunchSessionButtonLabel": "Iniciar sessão",
     "UploadingStatusBox": "Iniciar sessão",
@@ -6634,21 +6750,18 @@
     "LogoutAccount": "Fazer logout ({0})",
     "ManageTeam_ToolTip": "Gerenciar equipe.",
     "ManageTeam": "Gerenciar equipe...",
+    "ValkyrieMemorySampler": "Memória do mapa",
     "MemorySamplingDialog.Title": "Cálculo de memória",
-    "PushChangesButtonToolTip_MemorySamplerInProgress": "Cálculo de memória em andamento.",
-    "StartActionToolTipMemorySamplerInProgress": "Cálculo de memória em andamento.",
-    "MemoryCalculationUploadFailed": "Falha no cálculo de memória: não foi possível enviar o projeto",
-    "MemoryCalculationUploadCanceled": "Cálculo de memória cancelado",
     "MobilePreview_MenuEntry": "Prévia para dispositivos móveis (este PC)",
     "ValkyriePlaySubMenuMonitorPerformance": "Monitorar desempenho",
     "ValkyrieNavmeshPreview": "Pré-visualização de NavMesh",
     "PlayStatusWidget_NoAccountEditorSubsystem": "Nenhum AccountEditorSubsystem encontrado",
     "PlayerListNoConnectedUsers": "Nenhum usuário conectado",
-    "UploadToForkSelectForkTooltip": "No fork is active. Select a fork to be able to push to it.",
+    "PushToForkSelectForkTooltip": "Nenhuma bifurcação está ativa. Selecione uma bifurcação para poder enviar para ela.",
     "NoPlayersConnected.Label": "Nenhum jogador conectado",
     "NoPlayersConnected.Tooltip": "Nenhum jogador conectado ao teletransporte.",
-    "UploadToForkNoProjectNoForkTooltip": "No project is open. Open a project and select a fork to be able to push it.",
-    "UploadToForkNoProjectTooltip": "No project is open. Open a project to be able to push it to the active fork.",
+    "PushToForkNoProjectNoForkTooltip": "Nenhum projeto está aberto. Abra um projeto e selecione uma bifurcação para poder enviá-la.",
+    "PushToForkNoProjectTooltip": "Nenhum projeto está aberto. Abra um projeto para poder enviá-lo para a bifurcação ativa.",
     "ResetProjectBindingsConfirmation.No": "Não, deixe como está.",
     "PlayStatusWidget_NotConnected": "Desconectado",
     "PlayerListNotConnected": "Desconectado da sessão.",
@@ -6659,6 +6772,7 @@
     "OpenEditListOnLaunch": "Abrir lista de edição ao inicializar",
     "EpicDeveloperAssistant_ToolTip": "Abrir Epic Developer Assistant para usar {0}",
     "OpenGameViewButton": "Abrir Visualização de Jogo",
+    "ValkyrieMemorySampler_ToolTip": "Abra a memória do mapa para descobrir quais ativos estão ocupando mais memória.",
     "ValkyrieNeedBrowseCSProject_ToolTip": "Abra um projeto para desbloquear essa ação.",
     "ValkyrieNeedBrowseEpicenterProject_ToolTip": "Abra um projeto para desbloquear essa ação.",
     "LaunchSessionButtonToolTip": "Abrir uma sessão para jogar.",
@@ -6673,7 +6787,6 @@
     "ValkyrieTryPurgeUserScratchStorage_Failed": "A operação falhou com erros; consulte detalhes no Log de Saída.",
     "ValkyriePlaySubMenuRegularOperationsSection": "Operações",
     "ValkyrieProjectSubMenuOptimizationSection": "Otimização",
-    "OutdatedLandscapeWarningDialog.Title": "Paisagem desatualizada",
     "ValkyriePlaySubMenuPerformanceSection": "Desempenho",
     "ValkyriePersistSEWSandboxLabel": "Manter sandbox",
     "ValkyriePlaySubMenuPlatformOptionsSection": "Plataforma",
@@ -6705,7 +6818,7 @@
     "PushChangesButtonToolTip_PushRequired": "Alterações por push são necessárias para visualizar as alterações.",
     "UploadToForkToolbarButton": "Enviar para bifurcação",
     "UploadToFork": "Enviar para bifurcação...",
-    "UploadToForkTooltip": "Enviar {NumProjects}|plural(one=projeto,other=projetos) para a bifurcação ativa",
+    "UploadToForkTooltip": "Enviar {NumProjects}|plural(one=projeto,other=projetos,many=projetos) para a bifurcação ativa",
     "QueryingIslandCode": "Consultando código da ilha...",
     "ValkyrieEnableRestrictionsLabel": "Habilitar restrições novamente",
     "ValkyrieRebindToMatchingOnlineProject_MenuEntry": "Revincule ao projeto correspondente no Portal de Criadores...",
@@ -6766,8 +6879,13 @@
     "TeleportLabel": "Teletransportar",
     "PlayerListConnectedPlayersSubMenuTeleportPlayer": "Teletransportar jogador para...",
     "Teleport.Tooltip": "Teletransporta um jogador conectado para o local clicado.",
+    "ActiveForkLockedByProjectOperation": "A bifurcação ativa não pode ser alterada enquanto uma operação de projeto (criação, abertura, fechamento) estiver em andamento.",
+    "ActiveForkLockedByUpload": "A bifurcação ativa não pode ser alterada enquanto o carregamento de um projeto estiver em andamento. Aguarde o término do carregamento para selecionar uma bifurcação.",
+    "ActiveForkLockedBySession": "A bifurcação ativa não pode ser alterada enquanto uma sessão está em execução. Encerre a sessão para selecionar uma bifurcação.",
     "PushChangesButtonToolTip_VerseAssetsNeedCook": "O novo código Verse exige a preparação do conteúdo para garantir que todos os ativos estejam presentes.",
+    "PushToForkSessionBusyTooltip": "A sessão está carregando conteúdo. Aguarde a conclusão para poder enviar para uma bifurcação.",
     "ExitSession.Confirm": "{0}|plural(one=Existe,other=Existem,many=Existem) mais {0} {0}|plural(one=jogador,other=jogadores,many=de jogadores) na sessão atual. Tem certeza de que quer sair?",
+    "PushToForkForkNotAllowedTooltip": "Esta conta não pode enviar para a bifurcação ativa \"{0}\". Selecione outra bifurcação para poder enviar.",
     "BookmarkNotSet": "Esse espaço de favorito está vazio ou não é um favorito de câmera 3D.",
     "ValkyriePurgeUserScratchStorage_ConfirmationMessage": "Esta operação limpa o cache de arquivos de origem para todos os seus projetos na nuvem.Na próxima vez que você inicializar uma sessão ou enviar alterações para cada um dos seus projetos, o upload do projeto demorará mais enquanto o cache for preenchido novamente.",
     "ChangeBrand_ToolTip_Unbranded": "Este projeto não tem marca para alterar. Adicione uma pelo menu Adicionar do Navegador de Conteúdo, em Conteúdo de marca.",
@@ -6780,7 +6898,6 @@
     "Play.Error.Title": "Não é possível Jogar",
     "Refresh.Error.Title": "Não é possível atualizar",
     "ValkyrieFortniteEditor": "Unreal Editor para Fortnite",
-    "OutdatedLandscapeWarningDialog.Button": "Atualizar",
     "ConfirmProviderChangeDialogTitle": "Atualizar provedor do controle de revisão",
     "ConfirmProviderChangeDialog_UpdateSettingsText": "Atualizar configurações",
     "CreateBuild.UploadButton": "Fazer upload",
@@ -6801,13 +6918,14 @@
     "UtilityMenu_ToolTip": "Ações e widgets de utilitário para acelerar o desenvolvimento.",
     "ValkyrieValidateProject_MenuEntry": "Validar Projeto",
     "ValkyrieValidateProject_MenuEntry_ToolTip": "Valide os projetos abertos.",
+    "RefreshVerse.Unavailable": "As alterações de Verse não podem ser enviadas sozinhas no momento; use Enviar alterações no lugar.",
     "PushVerseChangesButtonToolTip": "As alterações de código do Verse que você fez serão enviadas diretamente para o servidor sem atualizar o serviço de conteúdo",
     "VkCompatibilityChangelistLabel": "VkCompatibilityChangelist",
     "CreateBuild.ToolTip.Error.BuildInProgress": "Aguarde o carregamento atual terminar antes de iniciar outro...",
     "ValkyrieMemorySamplingBuildInProgress_ToolTip": "Aguarde o carregamento atual terminar antes de iniciar outro...",
     "ConfirmProviderChangeDialogMessage": "Aviso: Alterar ou desabilitar o provedor de controle de revisão padrão afetará as configurações globais do projeto e de todos os membros colaboradores. Tem certeza de que deseja atualizar as configurações do provedor?",
     "ResetProjectBindingsConfirmation.Yes": "Sim, alterar o projeto.",
-    "UploadToForkNotLoggedInTooltip": "You are not logged in. Log in to be able to push to a fork.",
+    "PushToForkNotLoggedInTooltip": "Você não está conectado. Faça o login para poder enviar para uma bifurcação.",
     "PushChangesButtonTooltip_LiveEditRefresh": "Você fez {0} {0}|plural(one=alteração que precisa ser confirmada,other=alterações que precisam ser confirmadas,many=alterações que precisam ser confirmadas) para que a sessão seja atualizada. Confira essas alterações na Lista de Edição.",
     "ValkyrieTryPurgeUserScratchStorage_Offline": "É preciso fazer login para realizar essa operação.",
     "CannotShareTooltip": "Você precisa estar logado para compartilhar o projeto com uma equipe",
@@ -6815,7 +6933,6 @@
     "ValkyrieMemorySamplingNeedLogin_ToolTip": "Você deve fazer login para iniciar um cálculo de memória.",
     "ValkyrieNeedProjectPlayAction_ToolTip": "Você precisa criar ou carregar um projeto para poder jogar.",
     "ValkyrieNeedLogin_ToolTip": "Entre em sua conta para jogar.",
-    "OutdatedLandscapeWarningDialog.Message": "Os ativos da paisagem estão desatualizados. Antes de publicar essa ilha no Portal de Criadores, é preciso atualizá-los e salvá-los.",
     "ValkyrieBrowseEpicenterProjectNeedsVersePath_ToolTip": "Seu projeto ainda não tem um caminho em Verse, então o Epicenter não pode encontrá-lo.",
     "PushChangesButtonVerseTooltip": "Sua última compilação em Verse foi efetivada e está pronta para ser confirmada.",
     "ValkyrieFortniteEditorMenuCommon_FailedToCreateSessionError": "{0}\n\nSeu backend é: {1}\nSua compilação é: {2}\nRegião: {3}",
@@ -6841,8 +6958,6 @@
   "ValkyrieFortniteProjectBrandResolver": {
     "BrandSeparator": ", ",
     "NameSeparator": ", ",
-    "UnbrandedAncestorsExplanation": "Um projeto sem marca faz referência a projetos com marca, direta ou indiretamente, por meio de outros projetos.Precisa de uma marca correspondente.",
-    "RoleBrandedUnderBlank": "Um ancestral precisa de uma marca",
     "BrandUnreadable": "Marca desconhecida",
     "ExternalBrandUnknown": "Marca desconhecida",
     "DataLossWarning": "Alterar ou remover uma marca pode impedir que alguns ativos sejam carregados.Salvar enquanto esses ativos estiverem ausentes pode remover permanentemente as referências do seu projeto a eles.",
@@ -6862,9 +6977,6 @@
     "Apply": "Corrigir projeto",
     "OpenWithoutFixesBack": "Voltar",
     "RiskOnNode": "Pode interromper outros projetos",
-    "RoleBlankAboveBranded": "Precisa de uma marca",
-    "BrandNone": "Sem marca",
-    "TargetBrandNone": "Sem marca",
     "NoProjectVersePath": "Nenhum caminho em Verse atribuído",
     "RepairNoContentRemoved": "Nenhum conteúdo removido",
     "RepairPossibleContentLoss": "Possível perda de conteúdo",
@@ -6880,7 +6992,7 @@
     "GraphFitTooltip": "Mostre todo o gráfico.Você também pode clicar duas vezes no gráfico.",
     "SourceBadge": "Fonte",
     "SourceTypeTooltip": "Projeto de origem: seu descritor está disponível para reparo.",
-    "DisagreementExplanation": "Esta hierarquia contém diferentes marcas.Todos os projetos com marca nesta hierarquia devem usar a mesma marca.",
+    "DisagreementExplanation": "Esta hierarquia contém marcas diferentes. Todos os projetos na hierarquia devem usar a mesma marca, e o Fortnite (sem marca) conta como uma marca própria.",
     "CompatibilityPublished": "Essa pode ser uma alteração incompatível com versões anteriores para qualquer elemento que dependa de {Projects}, que {Count}|plural(one=está publicado,other=estão publicados,many=estão publicados) ao vivo atrás de uma API pública.",
     "NoDataLoss": "Esta opção adiciona acesso à marca sem remover o acesso aos ativos que seus projetos já usam.",
     "ResolverHeadline": "Este projeto tem conflitos de marca",
@@ -6895,7 +7007,6 @@
     "GraphFitZoom": "Zoom {0}",
     "ConflictToolTip": "{0}\n\n{1}",
     "RepairToolTip": "{0}\n\n{1}",
-    "UnbrandedAncestorsBody": "{0} {0}|plural(one=projeto sem marca referencia,other=projetos sem marca referenciam,many=projetos sem marca referenciam) projetos com marca",
     "BrandTransition": "{0} → {1}",
     "CompatibilityUnconfirmed": "{Projects} {Count}|plural(one=declara,other=declaram,many=declaram) uma API pública e não pudemos confirmar se {Count}|plural(one=está ativa,other=estão ativas,many=estão ativas), então esta pode ser uma alteração incompatível com versões anteriores."
   },
@@ -6922,7 +7033,7 @@
   "ValkyrieFortniteReferenceBrandCheck": {
     "ProjectName": "'{0}'",
     "ProjectWithBrand": "\"{0}\" ({1})",
-    "ExternalBrandMismatch": "\"{0}\" usa {1}, mas o conteúdo referenciado usa {2}.Um projeto que faz referência a conteúdo de marca deve usar a mesma marca.",
+    "ExternalBrandMismatch": "\"{0}\" usa {1}, mas o conteúdo ao qual faz referência usa {2}. Um projeto deve usar a mesma marca que o conteúdo que ele referencia, e o Fortnite (sem marca) conta como uma marca própria.",
     "BrandSeparator": ", ",
     "NameSeparator": ", ",
     "ChangeBrand": "Alterar marca...",
@@ -6937,10 +7048,8 @@
     "ReopenProject": "Reabrir projeto",
     "ReviewSourceRepairs": "Reabra o projeto para revisar os reparos disponíveis.",
     "UnreadableHierarchy": "Não foi possível ler a hierarquia do projeto.",
-    "SourceBrandsDisagree": "Esses projetos usam marcas diferentes: {0}.Cada projeto com marca deve usar a mesma marca.",
-    "ReferenceMessage": "Você adicionou \"{0}\" a \"{1}\".A hierarquia do projeto tem o seguinte problema de marca:\n\n{2}\n\n{3}\n\nA remoção da referência recém-adicionada não corrigirá conflitos que já estavam presentes.Manter essa referência pode impedir que alguns ativos sejam carregados.A remoção também pode fazer com que ativos que já usam seu conteúdo fiquem ausentes.Salvar enquanto ativos estão ausentes pode remover permanentemente as referências do seu projeto a eles.",
-    "NoBrand": "sem marca",
-    "SourceUnbrandedAncestors": "{0} {1}|plural(one=não tem,other=não têm,many=não têm) marca, mas {1}|plural(one=faz referência a,other=fazem,many=fazem) referência a projetos com marca: {2}. Um projeto sem marca não pode fazer referência a um com marca."
+    "SourceBrandsDisagree": "Estes projetos usam marcas diferentes: {0}.Todos os projetos devem usar a mesma marca, e o Fortnite (sem marca) conta como uma marca própria.",
+    "ReferenceMessage": "Você adicionou \"{0}\" a \"{1}\".A hierarquia do projeto tem o seguinte problema de marca:\n\n{2}\n\n{3}\n\nA remoção da referência recém-adicionada não corrigirá conflitos que já estavam presentes.Manter essa referência pode impedir que alguns ativos sejam carregados.A remoção também pode fazer com que ativos que já usam seu conteúdo fiquem ausentes.Salvar enquanto ativos estão ausentes pode remover permanentemente as referências do seu projeto a eles."
   },
   "ValkyrieFortniteSwitchBrand": {
     "NoBrandToSwitchAdd": "Adicionar conteúdo com marca",
@@ -6955,7 +7064,7 @@
     "IncompatibleChangeTitle": "Alterar marca",
     "InvalidHierarchy_Title": "Alterar marca",
     "NoTargetBrand": "Escolha uma marca de destino para verificar a compatibilidade.",
-    "RequiredByExternalContent": "O conteúdo referenciado por este projeto usa {0}, então este projeto também precisa usá-lo.Para escolher uma marca diferente, obtenha a origem de cada projeto referenciado que usa uma marca, para que possam ser alterados junto com este.",
+    "RequiredByExternalContent": "O conteúdo referenciado por este projeto usa {0}, portanto, este projeto também precisa usá-lo.Para escolher uma marca diferente, obtenha a origem de todos os projetos referenciados, para que possam ser alterados junto com este.",
     "IncompatibleChangeContinue": "Continuar",
     "BrandReloadFailed": "Não foi possível alterar a marca",
     "CompatibilityUnavailable": "Não foi possível verificar a compatibilidade para esta marca. Use \"Atualizar\" para tentar novamente.",
@@ -7379,15 +7488,24 @@
   "ValkyrieProjectDependencies": {
     "AddReferencedContent": "Adicionar conteúdo referenciado",
     "AddReferencedContentToolTip": "Adicionar conteúdo referenciado ao projeto.",
+    "AdvancedSection": "Avançada",
+    "ForceDependencyCancelButton": "Cancelar",
     "CloseReferenceContentSourceProjectLabel": "Fechar conteúdo de origem",
     "CloseReferenceContentSourceProjectToolTip": "Feche o projeto de origem e substitua-o pelo seu conteúdo preparado baixado da bifurcação ativa ou do Live.",
     "CopyVersePathLabel": "Copiar caminho Verse",
     "CopyVersePathToolTip": "Copie o caminho Verse do conteúdo para a área de transferência.",
+    "ForceDependencyConfirmMessage": "As dependências são normalmente detectadas a partir dos ativos e do código Verse que referenciam o conteúdo.\n\nForçar uma dependência faz com que \"{ProjectTitle}\" dependa de \"{ContentTitle}\", mesmo quando nada faz referência a ela. Este é um caso de exceção.\n\nForçar a dependência?",
     "OpenDocsUrlLabel": "Documentação",
     "EditSection": "Editar",
+    "ForceDependencyConfirmButton": "Forçar dependência",
+    "ForceDependencyConfirmTitle": "Forçar dependência",
+    "ForceDependencyLabel": "Forçar dependência",
+    "ForcedDependencyBadge": "Dependência forçada",
+    "ForceDependencyToolTip": "Faça com que este projeto dependa deste conteúdo, mesmo quando nenhum ativo ou código Verse o referenciar.\nAs dependências são normalmente detectadas a partir de referências; force apenas uma para conteúdo que precisa estar presente no tempo de execução sem ser referenciado.",
     "OpenReferenceContentSourceProjectLabel": "Conteúdo de código aberto",
     "OpenDocsUrlToolTip": "Abra a documentação on-line do conteúdo referenciado ({0}).",
     "ProjectSection": "Projeto",
+    "ForcedDependencyBadgeToolTip": "O projeto depende deste conteúdo mesmo quando nada faz referência a ele (consulte Forçar dependência no menu).",
     "RemoveReferencedContentLabel": "Remover conteúdo referenciado",
     "RemoveReferencedContentToolTip": "Remova o conteúdo referenciado do projeto.",
     "OpenReferenceContentSourceProjectToolTip": "Substituir o conteúdo preparado baixado pelo seu conteúdo de origem"
@@ -7481,6 +7599,7 @@
     "VkProjectVersionUpgrade": "A versão do projeto \"{0}\" é {1}, mas a versão da engine é {2}.\n\nVocê pode abrir este projeto, mas a versão do projeto será atualizada se você salvar.\nIsso evitará que ele seja aberto em versões anteriores da engine.\n\nDeseja continuar?",
     "NullProjectDuringPluginLoad": "Um projeto tornou-se inválido durante o carregamento do plugin",
     "ChangeActiveFork.ProjectOperationInProgress": "Um projeto está sendo aberto, fechado ou criado. Tente novamente quando terminar.",
+    "ChangeActiveFork.NoPromptEditSession": "Uma sessão está em andamento. Encerre antes de alterar a bifurcação.",
     "OpenProject.SetActiveFork": "Ativando bifurcação...",
     "MultiProjectSameRevisionControl": "Todos os projetos abertos devem ter as mesmas configurações de controle de revisão",
     "Provision.OptProjectIdConflict": "O ID {0} do projeto fornecido por autor de chamada já está em uso no serviço de conteúdo.",
@@ -7565,11 +7684,13 @@
     "CreateProject.ProvisionContentService": "Reservando projeto no serviço de conteúdo...",
     "OpenProject.ScanningAssets": "Escaneando ativos do projeto...",
     "ShowMessageLogHyperlink": "Mostrar log de saída",
+    "ChangeActiveFork.NoPromptUnsavedAssets": "Alguns ativos têm alterações não salvas. Salve-os ou descarte-os antes de alterar a bifurcação.",
     "ChangeActiveFork.ReloadPrompt": "Algum conteúdo referenciado foi baixado e pode ser diferente de uma bifurcação para outra.\n\nAlterar a bifurcação recarregará \"{0}\" e o conteúdo ao qual faz referência.",
     "SubmitProjectTask": "Enviando projeto \"{0}\"...",
     "CreateProject.SyncWithContentService": "Sincronizando com o serviço de conteúdo...",
     "OpenProject.SyncWithContentService": "Sincronizando com o serviço de conteúdo...",
     "CreatePlugin.TemplatePluginDoesntExist": "O plugin modelo \"{0}\" não existe",
+    "ChangeActiveFork.ReloadSkipped": "O projeto não foi recarregado para a alteração da bifurcação: outra operação de projeto foi iniciada ou o projeto foi fechado primeiro.",
     "Deprecated_VModules": "Este projeto usa o seguinte arquivo vmodule obsoleto{0}:{1}",
     "MissingTemplateProject": "Não é possível ramificar o projeto para {0}. É necessário um projeto modelo para executar a ramificação",
     "ExternalContentUnknownError": "Erro Desconhecido",
@@ -7637,10 +7758,11 @@
     "Error.CookVariantMismatch": "O módulo {0} retornou como artefato {1} onde {2} foi selecionado.",
     "Error.NoCookArtifactsForPlatform": "Não há conteúdo preparado disponível para esta plataforma.",
     "ProjectSizeTabLabel": "Tamanho do projeto",
-    "EngineVersionMismatch": "Tamanho do projeto indisponível: o módulo v. {RootModuleVersion} foi compilado com a engine \"{RootEngineVersion}\", mas a atual é \"{CurrentEngineVersion}\". Inicie uma sessão para atualizar.",
+    "EngineVersionMismatch": "Tamanho do projeto indisponível: o módulo v. {ModuleVersion} foi compilado com a engine \"{ModuleEngineVersion}\", mas a atual é \"{CurrentEngineVersion}\". Inicie uma sessão para atualizar.",
     "Error.ContentServiceNotAvailable": "O serviço de conteúdo não está disponível.",
     "Error.ModuleMissingFromPackage": "O pacote de conteúdo preparado não incluía o módulo {0}.",
     "Error.ModuleNotCooked": "O pacote de conteúdo preparado não apresentou preparação para o módulo {0}.",
+    "Error.NotStaged": "O projeto não foi preparado nesta sessão do editor.",
     "ProjectSizeTabToolTip": "Ver um resumo do tamanho do seu projeto."
   },
   "ValkyrieProjectStagingContext": {
@@ -7777,7 +7899,7 @@
     "UploadComplete": "Módulos enviados {0}",
     "UploadedModules": "{0} de {1} módulos enviados...",
     "UploadingModules": "Enviando {0} módulo(s) para a bifurcação...",
-    "UploadProjectsToFork": "Enviando {0}|plural(one=projeto,other=projetos) para a bifurcação \"{1}\"...",
+    "UploadProjectsToFork": "Enviando {0}|plural(one=projeto,other=projetos,many=projetos) para a bifurcação \"{1}\"...",
     "RetrievingProjectInformationMessage": "Revinculando projeto on-line...",
     "OpenMultiProjectIncompatible.Msg": "O conteúdo referenciado\n{0}\nnão deve usar o plugin do projeto de origem\n{1}\n\nO plugin de origem \"{2}\" não tem o nome do seu ID de módulo ({3}) e, portanto, usá-lo neste contexto pode causar problemas de carregamento e erros de validação.\n\nDeseja carregar o conteúdo original mesmo assim (não recomendado)?",
     "GatherReferencedContentToLoad.MultiProjectIncompatible.Msg": "O conteúdo referenciado\n{0}\nnão deve estar usando o projeto de origem\n{1}\n\nO plugin de origem \"{2}\" não tem o nome do ID do módulo ({3}), por isso, usá-lo neste contexto pode causar problemas de carregamento e erros de validação.\n\nDeseja carregar o conteúdo carregado, carregar o conteúdo de origem (não recomendado) ou cancelar a abertura do projeto?",
@@ -7965,6 +8087,7 @@
     "GettingDownloadLimitFromServerPlaceholder": "Tamanho do download: obtendo limite de download do servidor...",
     "StaleDataPlaceholder": "Tamanho do download: atualizando...",
     "DownloadSizeOtherVersion": "Tamanho do download: indisponível para esta versão",
+    "StagedSizeSourcePlaceholder": "Tamanho do download: indisponível enquanto a ferramenta Tamanho do projeto mostra dados preparados",
     "WaitingForCookPlaceholder": "Tamanho do download: aguardando preparação...",
     "DownloadSizeWithLimitFmt": "Tamanho do download: {CombinedDownloadSize} / {ProjectDownloadSizeLimit} (máx.)",
     "PublishingReport_Experimental": "Funcionalidades experimentais",
@@ -8044,7 +8167,9 @@
     "ValkyrieRequestManagerEditor_StartingUpdateContent": "Enviando atualização do projeto",
     "ValkyrieRequestManagerEditor_StartingUnload": "Iniciando o descarregamento da versão anterior",
     "Reset": "A conexão com o servidor foi perdida. Consulte detalhes no Log de Saída.",
-    "QueryUserSessionIdTokenLoggedOut": "Usuário desconectado"
+    "QueryUserSessionIdTokenLoggedOut": "Usuário desconectado",
+    "RemoteValidationFailedNoReason": "{0} falhou na validação remota ({1})",
+    "RemoteValidationFailed": "{0} falhou na validação remota: {1} ({2})"
   },
   "ValkyrieResizeTextures": {
     "Texture_Resize": "Redimensionar dados de importação de textura",
